@@ -5,7 +5,7 @@ import { site } from '@/lib/site'
 export const metadata = {
   title: 'Datenschutzerklärung',
   description:
-    'Datenschutzerklärung der FT Sicherheitstechnik Mannheim mit Informationen zu Hosting, Kontaktanfragen, Google Tag Manager, Google Analytics, Google Ads und Google Maps.',
+    'Datenschutzerklärung der FT Sicherheitstechnik Mannheim mit Informationen zu Hosting, Kontaktanfragen, Google Analytics, Google Ads und Google Maps.',
   alternates: { canonical: '/datenschutz' },
   robots: { index: false, follow: true },
 }
@@ -123,13 +123,11 @@ export default function Datenschutz() {
             den anwendbaren Fristen länger aufbewahrt werden.
           </p>
 
-          <h2 style={headingStyle}>6. Google Tag Manager, Google Analytics, Google Ads und Conversion-Messung</h2>
+          <h2 style={headingStyle}>6. Google Analytics, Google Ads und Conversion-Messung</h2>
           <p>
-            Nur wenn Sie der Kategorie „Marketing“ zustimmen, laden wir Google Tag Manager,
-            Google Analytics 4 und Google Ads von Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland.
-            Google Tag Manager dient dabei ausschließlich zur Auslieferung und Steuerung der von
-            uns konfigurierten Marketing-Tags; der Dienst setzt nach Angaben von Google selbst
-            keine Cookies. Die Conversion-Messung hilft uns zu erkennen, ob eine Anzeige zu einer
+            Nur wenn Sie der Kategorie „Marketing“ zustimmen, laden wir Google Analytics 4 und
+            Google Ads von Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland.
+            Die Conversion-Messung hilft uns zu erkennen, ob eine Anzeige zu einer
             erfolgreichen Anfrage geführt hat. Dabei können IP-Adresse, Browser- und
             Geräteinformationen, aufgerufene Seiten, Zeitpunkte, Anzeigen- und Cookie-Kennungen
             sowie das Conversion-Ereignis verarbeitet werden. Inhalte Ihrer Formulare werden nicht

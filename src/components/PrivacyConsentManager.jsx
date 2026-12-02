@@ -10,15 +10,15 @@ import {
   readConsent,
   writeConsent,
 } from '@/lib/privacy-consent'
+import { GA4_MEASUREMENT_ID, GOOGLE_ADS_ID, GOOGLE_ADS_WEBSITE_CALL_LABEL } from '@/lib/analytics'
+import { site } from '@/lib/site'
 
-const GOOGLE_TAG_MANAGER_ID = 'GTM-KJCW2GKZ'
-// GA4 property "FT Sicherheitstechnik Website" (properties/564943700) in the
-// nüll tracking account. Loaded next to GTM so the setup lives in this repo.
-const GA4_MEASUREMENT_ID = 'G-WP3LJBNJSM'
+// gtag.js carries GA4 and the Google Ads conversions; the old GTM container
+// (GTM-KJCW2GKZ) was removed on 2026-12-02.
 const emptyPreferences = { marketing: false, externalMedia: false }
 
 function loadGoogleMarketing() {
-  if (document.getElementById('ft-google-tag-manager')) return
+  if (document.getElementById('ft-google-analytics')) return
 
   window.dataLayer = window.dataLayer || []
   window.gtag = window.gtag || function gtag() {
@@ -31,19 +31,16 @@ function loadGoogleMarketing() {
     ad_personalization: 'granted',
   })
 
-  window.dataLayer.push({
-    'gtm.start': new Date().getTime(),
-    event: 'gtm.js',
-  })
-
-  const script = document.createElement('script')
-  script.id = 'ft-google-tag-manager'
-  script.async = true
-  script.src = `https://www.googletagmanager.com/gtm.js?id=${GOOGLE_TAG_MANAGER_ID}`
-  document.head.appendChild(script)
-
   window.gtag('js', new Date())
   window.gtag('config', GA4_MEASUREMENT_ID)
+  // Without its own config, gtag.js drops events sent to the Ads account, so
+  // the form and phone-tap conversions in lib/analytics would never arrive.
+  window.gtag('config', GOOGLE_ADS_ID)
+  // "Call (+49 621 159 647 34)": shows ad visitors a Google forwarding number
+  // so calls dialled from the site count as conversions. GTM did this before.
+  window.gtag('config', `${GOOGLE_ADS_ID}/${GOOGLE_ADS_WEBSITE_CALL_LABEL}`, {
+    phone_conversion_number: site.phone,
+  })
   const analyticsScript = document.createElement('script')
   analyticsScript.id = 'ft-google-analytics'
   analyticsScript.async = true
@@ -170,7 +167,7 @@ export function PrivacyConsentManager() {
             <p className="ft-consent-kicker">Ihre Privatsphäre</p>
             <h2>Sie entscheiden, was geladen wird</h2>
             <p>
-              Notwendige Funktionen laufen immer. Google Tag Manager, Google Analytics, Google Ads und Google Maps
+              Notwendige Funktionen laufen immer. Google Analytics, Google Ads und Google Maps
               laden wir erst nach Ihrer ausdrücklichen Einwilligung. Ihre Auswahl können Sie
               jederzeit ändern.
             </p>
@@ -247,8 +244,8 @@ export function PrivacyConsentManager() {
 
               <label className="ft-consent-service">
                 <span>
-                  <strong>Marketing – Google Tag Manager, Google Analytics und Google Ads</strong>
-                  <small>Lädt unseren Tag-Container, misst Seitenaufrufe und Anfragen mit Google Analytics und misst Anzeigen-Conversions. Anbieter: Google Ireland Limited.</small>
+                  <strong>Marketing – Google Analytics und Google Ads</strong>
+                  <small>Misst Seitenaufrufe und Anfragen mit Google Analytics und misst Anzeigen-Conversions. Anbieter: Google Ireland Limited.</small>
                   {gpc && <small className="ft-consent-gpc">Durch Global Privacy Control deaktiviert.</small>}
                 </span>
                 <input

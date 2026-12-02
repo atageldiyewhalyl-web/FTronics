@@ -53,12 +53,20 @@ function logInteraction(eventType, details = {}) {
   }
 }
 
-const GOOGLE_ADS_ID = 'AW-960863776'
+// GA4 property "FT Sicherheitstechnik Website" (properties/564943700).
+export const GA4_MEASUREMENT_ID = 'G-WP3LJBNJSM'
+export const GOOGLE_ADS_ID = 'AW-960863776'
+/* "Website Clicks To Call" (conversion action 7842111804): a tap on any tel:
+   link. It counts the tap, not whether the call connected or how long it ran. */
+const GOOGLE_ADS_PHONE_CLICK_LABEL = 'K4k1CLzCtJsdEKC8lsoD'
+/* "Call (+49 621 159 647 34)" (conversion action 7841793083): calls to the
+   Google forwarding number shown to ad visitors, counted from 15 seconds. */
+export const GOOGLE_ADS_WEBSITE_CALL_LABEL = 'lECCLuIoZsdEKC8lsoD'
 /* "Formularanfrage Website (bestätigt)" (conversion action 7919573267), the
    primary lead conversion since 2026-11-27. It is sent only here, after the
    lead endpoint confirmed the submission. The older "Website Lead - Contact
-   Form" label is also fired on every page load by a GTM tag we cannot edit, so
-   it was set to secondary in Google Ads and is no longer used by the site. */
+   Form" action was fired on every page load by the old GTM container (removed
+   2026-12-02); it is secondary in Google Ads and not used by the site. */
 const GOOGLE_ADS_LEAD_LABEL = 'nNzbCJOyrMAdEKC8lsoD'
 const GOOGLE_ADS_CONVERSION_LABELS = {
   contact_form: GOOGLE_ADS_LEAD_LABEL,
@@ -80,17 +88,18 @@ export function pushDataLayer(event, parameters = {}) {
   window.gtag = window.gtag || function gtag() {
     window.dataLayer.push(arguments)
   }
+  // send_to keeps these events in GA4. Without it gtag.js also sends them to
+  // every configured Ads destination, and the website-call config would count
+  // each contact_click or configurator step as a "Call" conversion.
   window.gtag('event', event, {
+    send_to: GA4_MEASUREMENT_ID,
     page_path: currentPagePath(),
     ...parameters,
   })
 }
 
-function trackGoogleAdsConversion(leadType, eventId) {
-  if (typeof window === 'undefined' || !hasConsent('marketing')) return
-
-  const conversionLabel = GOOGLE_ADS_CONVERSION_LABELS[leadType]
-  if (!conversionLabel) return
+function sendGoogleAdsConversion(conversionLabel, eventId) {
+  if (typeof window === 'undefined' || !hasConsent('marketing') || !conversionLabel) return
 
   window.dataLayer = window.dataLayer || []
   window.gtag = window.gtag || function gtag() {
@@ -98,8 +107,12 @@ function trackGoogleAdsConversion(leadType, eventId) {
   }
   window.gtag('event', 'conversion', {
     send_to: `${GOOGLE_ADS_ID}/${conversionLabel}`,
-    transaction_id: eventId,
+    ...(eventId ? { transaction_id: eventId } : {}),
   })
+}
+
+function trackGoogleAdsConversion(leadType, eventId) {
+  sendGoogleAdsConversion(GOOGLE_ADS_CONVERSION_LABELS[leadType], eventId)
 }
 
 export function trackLeadGenerated({
@@ -128,6 +141,7 @@ export function trackContactClick(contactMethod) {
   pushDataLayer('contact_click', {
     contact_method: contactMethod,
   })
+  if (contactMethod === 'phone') sendGoogleAdsConversion(GOOGLE_ADS_PHONE_CLICK_LABEL)
 }
 
 export function trackConfiguratorProgress(stage, stepNumber, parameters = {}) {
