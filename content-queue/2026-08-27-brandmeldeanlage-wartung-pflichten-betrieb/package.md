@@ -3,20 +3,20 @@ client: FT Sicherheitstechnik (FTST)
 date: 2026-08-27
 slug: brandmeldeanlage-wartung-pflichten-betrieb
 status: ready
-primary_keyword: brandmeldeanlage wartung intervalle
-secondary_keywords: [brandwarnanlagen, brandmeldeanlage betreiberpflichten, din 14675 wartung, brandwarnanlage unterschied brandmeldeanlage, brandschutz gewerbe mannheim]
+primary_keyword: wartung brandmeldeanlage
+secondary_keywords: [wartung bma, wartung bmz, inspektion brandmeldeanlage, inspektion brandmeldezentrale, din 14675 wartung, betriebsbuch brandmeldeanlage, wartungsvertrag bma, nutzungsdauer brandmelder, brandmeldeanlage wartung intervalle, brandwarnanlage unterschied brandmeldeanlage]
 intent: informational
 languages: [de]
-title_tag: BMA Wartung & Inspektion: Wie oft? Fristen nach DIN 14675
-meta_description: Wie oft muss eine Brandmeldeanlage gewartet werden? Inspektion alle 3 Monate, Wartung jährlich, Betriebsbuch: alle Fristen nach DIN 14675 im Überblick.
+title_tag: BMA Wartung & Inspektion: Fristen, Checkliste, Betriebsbuch
+meta_description: Wartung der Brandmeldeanlage (BMA/BMZ): Inspektion alle 3 Monate, Wartung jährlich nach DIN 14675 und VDE 0833. Mit Checkliste, Betriebsbuch und Nutzungsdauer der Melder.
 author: FT Sicherheitstechnik (Organisation als Autor; Byline "Redaktion FT Sicherheitstechnik")
 category: Brandschutz
-updated: 2026-11-24
+updated: 2026-12-03
 image: /ratgeber/brandmeldeanlage-wartung-pflichten-betrieb.webp
 image_alt: Techniker prüft einen Rauchmelder in einem Bürokorridor mit einem Prüfstab
 ---
 
-# Brandmeldeanlage warten: Wie oft? Inspektion, Wartung und Betriebsbuch nach DIN 14675
+# Wartung der Brandmeldeanlage (BMA): Inspektion, Wartung und Betriebsbuch nach DIN 14675
 
 **Kurz gesagt:** Wer eine Brandmeldeanlage betreibt, trägt die Verantwortung dafür, dass sie geprüft wird — nicht der Errichter und nicht die Versicherung. Der Regelrhythmus: **vierteljährliche Inspektion** durch eine unterwiesene Person, **mindestens jährliche Wartung** durch eine zertifizierte Fachfirma nach DIN 14675 und DIN VDE 0833, dazu je nach Landesbauordnung eine wiederkehrende Prüfung durch einen Sachverständigen. Alles davon gehört lückenlos ins Betriebsbuch. Fehlt die Dokumentation, wird es im Schadensfall teuer — bis hin zum Verlust des Versicherungsschutzes.
 
@@ -24,11 +24,12 @@ image_alt: Techniker prüft einen Rauchmelder in einem Bürokorridor mit einem P
 
 | Was | Wie oft | Wer |
 |---|---|---|
-| Inspektion der BMA/BMZ | vierteljährlich, höchstens drei Monate Abstand | Betreiber oder unterwiesene Person |
-| Wartung | mindestens einmal jährlich | Fachfirma nach DIN 14675 / DIN VDE 0833 |
+| Inspektion der BMA und der Brandmeldezentrale (BMZ) | vierteljährlich, höchstens drei Monate Abstand | Betreiber oder unterwiesene Person |
+| Wartung der BMA | mindestens einmal jährlich | Fachfirma nach DIN 14675 / DIN VDE 0833 |
 | Sachverständigenprüfung | wiederkehrend, meist alle drei Jahre (laut Baugenehmigung und Prüfverordnung des Landes) | anerkannter Sachverständiger |
 | Betriebsbuch | bei jeder Inspektion, Wartung, Störung und Abschaltung | Betreiber |
-| Rauchwarnmelder tauschen | nach zehn Jahren | Fachfirma |
+| Automatische Brandmelder tauschen | nach DIN VDE 0833-2 meist nach fünf bzw. acht Jahren (siehe unten) | Fachfirma |
+| Rauchwarnmelder (Brandwarnanlage) tauschen | nach zehn Jahren | Fachfirma |
 
 [[cta]]
 
@@ -48,6 +49,8 @@ Ein kleines Büro mit vernetzten Rauchwarnmeldern hat eine Brandwarnanlage. Eine
 
 **Wenn Sie nicht sicher sind, welche Kategorie Ihre Anlage hat:** Es steht im Brandschutzkonzept, in der Baugenehmigung oder in der Abnahmedokumentation. Diese Frage vor dem ersten Wartungsvertrag zu klären, spart später Diskussionen mit Behörde und Versicherer.
 
+[SCENE: /ratgeber/scenes/rauchmelder.webp | hell | Begriffe | Die Warnanlage warnt. Die Meldeanlage ruft die Feuerwehr. | Welche Sie haben, steht im Brandschutzkonzept, in der Baugenehmigung oder in der Abnahmedokumentation.]
+
 ## Die Wartungsintervalle im Überblick
 
 ### Vierteljährlich: Inspektion durch den Betreiber
@@ -61,6 +64,8 @@ Vier Mal im Jahr — üblicherweise in Abständen von nicht mehr als drei Monate
 
 Der häufigste Befund in der Praxis ist kein Defekt, sondern eine **bauliche Veränderung**: Ein Hochregal ist gewachsen, eine Trennwand wurde eingezogen, eine Lüftungsanlage nachgerüstet. Melderabdeckung, die im Abnahmeprotokoll korrekt war, stimmt dann nicht mehr.
 
+[SCENE: /ratgeber/scenes/handmelder.webp | dunkel | Fristen | Alle drei Monate schauen, einmal im Jahr warten. | Die Inspektion darf der Betreiber übernehmen. Die Wartung gehört in die Hände einer zertifizierten Fachfirma.]
+
 ### Mindestens jährlich: Wartung durch die Fachfirma
 
 Die Wartung ist mindestens einmal jährlich durchzuführen und gehört zwingend in die Hände einer nach DIN 14675 und DIN VDE 0833 zertifizierten Fachfirma. Sie umfasst unter anderem Funktionsprüfung der Melder, Prüfung der Energieversorgung einschließlich Notstrom, Kontrolle der Übertragungswege, Softwarestand und die Behebung festgestellter Mängel.
@@ -73,9 +78,58 @@ Für baurechtlich geforderte Anlagen sehen die Landesbauordnungen und die zugeh�
 
 Rauchwarnmelder werden nach Herstellerangaben und DIN-Vorgaben nach zehn Jahren getauscht. Modelle mit fest verbauter Zehn-Jahres-Batterie zeigen das Ende der Nutzungsdauer an. Wir erinnern unsere Wartungskunden rechtzeitig an den fälligen Austausch.
 
-## Das Betriebsbuch: die Pflicht, die am häufigsten reißt
+Inspektion und Wartung unterscheiden sich vor allem in der Tiefe: Bei der Inspektion wird **geschaut und dokumentiert**, bei der Wartung wird **ausgelöst, gemessen und instand gesetzt**.
 
-Alle Vorgänge — Wartungen, Inspektionen, Störungen, deren Beseitigung, Abschaltungen und Falschalarme — sind lückenlos zu dokumentieren. Das Betriebsbuch ist bei einer Brandverhütungsschau oder nach einem Schadensfall das erste Dokument, nach dem gefragt wird.
+| | Inspektion | Wartung |
+|---|---|---|
+| Ziel | Ist-Zustand feststellen | Soll-Zustand erhalten oder wiederherstellen |
+| Rhythmus | vierteljährlich | mindestens jährlich |
+| Melder | Sichtprüfung, Freiraum, Beschädigung | Auslösen jedes Melders, Reinigung oder Tausch |
+| Zentrale | Anzeigen, Störungen, Abschaltungen | Software, Ereignisspeicher, Notstrom unter Last |
+| Durchführung | Betreiber, unterwiesene Person oder Fachfirma | Fachfirma nach DIN 14675 |
+
+## Inspektion der Brandmeldeanlage: Checkliste für die Begehung
+
+Bei der vierteljährlichen Inspektion gehen Sie die Anlage einmal vollständig ab. Diese Punkte gehören auf die Liste:
+
+| Prüfpunkt | Worauf Sie achten |
+|---|---|
+| Brandmeldezentrale (BMZ) | Betriebsanzeige an, keine offenen Störungs- oder Abschaltmeldungen, Datum und Uhrzeit stimmen |
+| Feuerwehr-Peripherie | Feuerwehrbedienfeld, Feuerwehr-Anzeigetableau, Schlüsseldepot und Freischaltelement unbeschädigt und zugänglich |
+| Laufkarten | vollständig, aktuell und zum heutigen Grundriss passend |
+| Automatische Melder | nicht abgedeckt, nicht verschmutzt, Freiraum um den Melder eingehalten (nach DIN VDE 0833-2 in der Regel 0,5 m) |
+| Handfeuermelder | sichtbar, frei zugänglich, Scheibe intakt |
+| Signalgeber | Sirenen und Blitzleuchten unbeschädigt und nicht verstellt |
+| Übertragungseinrichtung | keine Störung des Weges zur Feuerwehr bzw. Leitstelle |
+| Bauliche Änderungen | neue Wände, Regale, Decken oder Nutzungen seit der letzten Inspektion |
+| Betriebsbuch | Eintrag mit Datum, Name und Ergebnis |
+
+Fällt bei der Begehung etwas auf, gehört es sofort ins Betriebsbuch und an die Fachfirma. Eine Inspektion, die einen Mangel findet, aber nicht weitergibt, ist im Schadensfall kaum besser als gar keine.
+
+[SCENE: /campaigns/gewerbe/step-begehung.webp | hell | Begehung | Neun Punkte, einmal pro Quartal. | Was dabei auffällt, geht sofort ins Betriebsbuch und an die Fachfirma.]
+
+## Wartungsvertrag für die BMA: worauf Sie achten sollten
+
+Die Wartung vergeben die meisten Betreiber per Vertrag. Prüfen Sie vor der Unterschrift:
+
+1. **Zertifizierung:** Die Fachfirma sollte nach DIN 14675 zertifiziert sein, und zwar für die Phase **Instandhaltung**. Lassen Sie sich das Zertifikat zeigen; es nennt die zertifizierten Leistungsphasen.
+2. **Umfang:** Welche Prüfungen sind enthalten, wie viele Melder werden je Termin ausgelöst, ist die Feuerwehr-Peripherie dabei?
+3. **Material:** Sind Melder- und Akkutausch enthalten oder werden sie extra berechnet?
+4. **Störungsdienst:** Wie schnell ist jemand vor Ort, wenn die Zentrale eine Störung meldet?
+5. **Dokumentation:** Prüfprotokoll nach jedem Termin und Eintrag ins Betriebsbuch.
+6. **Fristen:** Wer erinnert an die Sachverständigenprüfung und an fällige Meldertausche?
+
+## Nutzungsdauer: wann Melder und Akkus getauscht werden
+
+Auch eine gut gewartete Anlage altert. Für **automatische Brandmelder** gibt DIN VDE 0833-2 eine begrenzte Einsatzdauer vor: Melder ohne automatische Verschmutzungskompensation werden in der Regel nach **fünf Jahren** getauscht oder im Werk aufbereitet, Melder mit Kompensation nach **acht Jahren**. Welche Variante bei Ihnen verbaut ist und ob eine Verlängerung möglich ist, steht in den Herstellerangaben und gehört ins Wartungsprotokoll.
+
+Die **Akkus der Notstromversorgung** werden nach Herstellerangabe getauscht, in der Praxis meist nach einigen Jahren. Für die Zentrale selbst gibt es keine feste Frist; entscheidend ist, ob Ersatzteile und Software-Updates noch verfügbar sind. Steht eine Zentrale vor dem Ende ihrer Ersatzteilversorgung, planen Sie den Tausch besser in Ruhe als nach einer Störung.
+
+[SCENE: /ratgeber/scenes/akku.webp | dunkel | Nutzungsdauer | Auch eine gut gewartete Anlage altert. | Automatische Melder werden meist nach fünf oder acht Jahren getauscht, Akkus nach Herstellerangabe.]
+
+## Das Betriebsbuch der Brandmeldeanlage: die Pflicht, die am häufigsten reißt
+
+Alle Vorgänge — Wartungen, Inspektionen, Störungen, deren Beseitigung, Abschaltungen und Falschalarme — sind lückenlos zu dokumentieren. Das Betriebsbuch ist bei einer Brandverhütungsschau oder nach einem Schadensfall das erste Dokument, nach dem gefragt wird. Es liegt in der Regel direkt an der Brandmeldezentrale, damit Feuerwehr, Fachfirma und Sachverständiger es dort vorfinden.
 
 Was hineingehört:
 
@@ -85,8 +139,22 @@ Was hineingehört:
 - Vorübergehende Abschaltungen einzelner Meldergruppen, inklusive Ersatzmaßnahmen
 - Alle Falschalarme mit Ursachenanalyse
 - Bauliche Veränderungen, die die Anlage betreffen
+- Tausch von Meldern, Akkus und anderen Komponenten
+
+So sieht ein sauberer Eintrag aus (Beispiel):
+
+| Datum, Uhrzeit | Ereignis | Bereich / Meldergruppe | Maßnahme | Name |
+|---|---|---|---|---|
+| 14.03., 09:10 | Vierteljährliche Inspektion | gesamte Anlage | ohne Befund | J. Weber |
+| 02.04., 13:45 | Abschaltung wegen Schweißarbeiten | Halle 2, Gruppe 12 | Brandsicherheitswache gestellt | J. Weber |
+| 02.04., 17:30 | Wiedereinschaltung | Halle 2, Gruppe 12 | Funktion geprüft | J. Weber |
+| 19.05., 06:20 | Falschalarm | Kantine, Melder 4/3 | Ursache Wasserdampf, Meldertyp prüfen lassen | Fachfirma |
+
+Vordrucke für das Betriebsbuch bieten Hersteller, Fachfirmen und Verbände an. Ob auf Papier oder digital: Entscheidend ist, dass jeder Eintrag nachvollziehbar ist und nichts nachträglich verschwindet.
 
 Die Konsequenzen fehlender Dokumentation sind nicht theoretisch: Möglich sind der Entzug der Betriebserlaubnis, der Verlust des Versicherungsschutzes im Schadensfall sowie zivil- und strafrechtliche Folgen für die verantwortlichen Personen.
+
+[SCENE: /ratgeber/scenes/betriebsbuch.webp | hell | Betriebsbuch | Was nicht drinsteht, gilt im Zweifel als nicht passiert. | Nach einem Schadensfall ist es das erste Dokument, nach dem gefragt wird.]
 
 ## Die betriebliche Rollenfrage
 
@@ -123,6 +191,15 @@ Eine Übersicht der gewerblichen Gewerke — Alarmanlagen, Videoüberwachung, Zu
 
 **Wie oft muss eine Brandmeldeanlage gewartet werden?**
 Mindestens einmal jährlich durch eine nach DIN 14675 und DIN VDE 0833 zertifizierte Fachfirma. Zusätzlich ist vierteljährlich eine Inspektion durch den Betreiber oder eine unterwiesene Person durchzuführen. Für baurechtlich geforderte Anlagen kommt eine wiederkehrende Sachverständigenprüfung hinzu.
+
+**Wer darf eine Brandmeldeanlage inspizieren?**
+Die vierteljährliche Inspektion darf der Betreiber selbst oder eine von ihm unterwiesene Person übernehmen, alternativ die Fachfirma. Die jährliche Wartung gehört in die Hände einer nach DIN 14675 zertifizierten Fachfirma.
+
+**Was ist das Betriebsbuch einer Brandmeldeanlage?**
+Das Betriebsbuch dokumentiert jede Inspektion, Wartung, Störung, Abschaltung und jeden Falschalarm mit Datum, Ursache, Maßnahme und Namen. Es liegt in der Regel an der Brandmeldezentrale und ist bei Prüfungen und nach einem Schadensfall das zentrale Nachweisdokument.
+
+**Wie lange halten automatische Brandmelder?**
+Nach DIN VDE 0833-2 werden Melder ohne automatische Verschmutzungskompensation in der Regel nach fünf Jahren getauscht oder werkseitig aufbereitet, Melder mit Kompensation nach acht Jahren. Die genauen Vorgaben stehen in den Herstellerangaben.
 
 **Wer ist für die Wartung verantwortlich — Betreiber oder Errichter?**
 Der Betreiber. Er trägt nach DIN 14675 und DIN VDE 0833 die Verantwortung dafür, dass Prüfungen durchgeführt und Fristen eingehalten werden, auch wenn er die Ausführung an eine Fachfirma vergibt.

@@ -1,0 +1,322 @@
+/* Gewerbe overview as a campaign landing page. Builds on the shared FT
+   campaign styles in videoueberwachung-gewerbe/page.module.css; only the parts
+   that page has no pattern for live here: the proof line under the hero lead,
+   the six service tiles and the industry list. */
+.page{background:#fff}
+
+/* ---------- moving strip under the hero ----------
+   A slim band that loops the four promises sideways. The track holds two equal
+   halves and slides by exactly one half, so the loop has no seam. Pauses on
+   hover; stands still (and scrolls by hand) with reduced motion. */
+.ticker{position:relative;overflow:hidden;background:var(--landing-surface);border-block:1px solid var(--landing-border);padding:18px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.tickerTrack{display:flex;width:max-content;animation:ticker 46s linear infinite}
+.ticker:hover .tickerTrack{animation-play-state:paused}
+.tickerList{display:flex;align-items:center;margin:0;padding:0;list-style:none}
+.tickerItem{display:flex;align-items:center;gap:14px;padding:0 34px;position:relative;white-space:nowrap}
+.tickerItem::after{content:'';position:absolute;right:-3px;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:var(--ft-red-brand);opacity:.85}
+.tickerItem img{width:auto;height:58px;max-width:72px;object-fit:contain;flex-shrink:0;filter:drop-shadow(0 8px 8px rgba(15,23,42,.14))}
+.tickerItem span{display:flex;flex-direction:column;gap:2px;font-size:13px;line-height:1.35;color:var(--landing-muted)}
+.tickerItem strong{font-size:15px;font-weight:600;letter-spacing:-.01em;color:var(--landing-text)}
+@keyframes ticker{to{transform:translate3d(-50%,0,0)}}
+@media(prefers-reduced-motion:reduce){.tickerTrack{animation:none}.ticker{overflow-x:auto;-webkit-mask-image:none;mask-image:none}}
+
+/* ---------- object demo video ----------
+   Phones play the 9:16 cut, larger screens the 16:9 cut (ObjektVideo.jsx). */
+.demo{display:flex;flex-direction:column;align-items:center;text-align:center;padding:48px 20px 8px;opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .9s cubic-bezier(.22,1,.36,1)}
+.demo[data-shown]{opacity:1;transform:none}
+.demoKicker{margin:0 0 10px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ft-red-brand)!important}
+.page .demo h2{margin:0 0 22px;font-size:29px;max-width:16ch}
+.demoFrame{position:relative;width:min(100%,380px);aspect-ratio:9/16;border-radius:24px;overflow:hidden;background:#e9ecee;box-shadow:0 24px 48px rgba(15,23,42,.16),0 0 0 1px rgba(29,29,31,.06);isolation:isolate}
+.demoVideo{display:block;width:100%;height:100%;object-fit:cover}
+/* Safari sizes an absolutely positioned <button> to its content even with
+   inset:0, so the overlay gets explicit box, appearance and font resets. */
+.demoPlay{position:absolute;top:0;left:0;width:100%;height:100%;margin:0;padding:0;border:0;border-radius:0;-webkit-appearance:none;appearance:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:radial-gradient(circle at 50% 50%,rgba(15,18,22,.28),rgba(15,18,22,.08) 55%,rgba(15,18,22,0) 80%);color:#fff;font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.demoPlayIcon{display:grid;place-items:center;flex:none;width:76px;height:76px;border-radius:50%;background:#fff;color:var(--ft-red-brand);box-shadow:0 16px 36px rgba(15,23,42,.3),0 0 0 10px rgba(255,255,255,.28);transition:transform .25s cubic-bezier(.22,1,.36,1)}
+.demoPlayIcon svg{display:block;margin-left:4px}
+.demoPlay:active .demoPlayIcon{transform:scale(.94)}
+.demoPlayLabel{display:inline-flex;align-items:center;white-space:nowrap;padding:9px 14px;border-radius:999px;background:rgba(15,18,22,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);font:600 13px/1 var(--font-ui);letter-spacing:.01em}
+.demoSound{position:absolute;top:12px;right:12px;display:inline-flex;align-items:center;gap:7px;min-height:38px;padding:0 13px;border:0;border-radius:999px;background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 6px 18px rgba(15,23,42,.14);color:var(--landing-text);font:600 12px/1 var(--font-ui);cursor:pointer}
+.demoSound svg{color:var(--ft-red-brand)}
+.demoLink{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:16px;font-size:14px;font-weight:600;color:var(--ft-red-brand)!important;text-decoration:none}
+@media(min-width:768px){
+  .demo{padding:96px 32px 24px}
+  .page .demo h2{margin-bottom:34px;font-size:clamp(36px,3.6vw,50px);max-width:none}
+  .demoKicker{font-size:12px;margin-bottom:14px}
+  .demoFrame{width:min(100%,1120px);aspect-ratio:16/9;border-radius:28px;box-shadow:0 34px 80px rgba(15,23,42,.18),0 0 0 1px rgba(29,29,31,.06)}
+  .demoPlayIcon{width:92px;height:92px}
+  .demoPlayIcon svg{width:36px;height:36px}
+  .demoPlayLabel{font-size:14px;padding:10px 16px}
+  .demoSound{top:18px;right:18px;min-height:42px;font-size:13px}
+  .demoLink{margin-top:22px;font-size:15px}
+  .demoFrame:hover .demoPlayIcon{transform:scale(1.06)}
+}
+@media(prefers-reduced-motion:reduce){.demo{opacity:1;transform:none;transition:none}}
+
+/* ---------- hero ---------- */
+/* Two-part badge: a solid red "Gewerbe" tag joined to the service area. */
+.place{display:inline-flex;align-items:center;gap:10px;margin:0 0 24px;padding:4px 14px 4px 4px;border-radius:999px;background:var(--landing-raised);box-shadow:0 0 0 1px rgba(29,29,31,.08),0 6px 18px rgba(15,23,42,.07);line-height:1}
+.placeTag{display:inline-flex;align-items:center;min-height:26px;padding:0 11px;border-radius:999px;background:var(--ft-red-brand);color:#fff;font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.placeArea{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;letter-spacing:-.01em;color:var(--landing-text)}
+.placeArea svg{color:var(--ft-red-brand);flex-shrink:0}
+.hero .title{font-size:clamp(42px,4.3vw,60px);line-height:1.03;letter-spacing:-.05em;max-width:14ch;margin:0 0 20px;text-wrap:balance}
+.lead{font-size:18px;line-height:1.6;max-width:42ch;margin:0 0 28px}
+.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.cta{gap:18px}
+.call{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:0 22px;border:1px solid var(--landing-border);border-radius:999px;background:var(--landing-raised);color:var(--landing-text)!important;font:600 15px/1.2 var(--font-ui);text-decoration:none;transition:border-color .15s}
+.call svg{color:var(--ft-red-brand)}
+.call:hover{border-color:var(--landing-text)}
+.facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;margin:34px 0 0;padding:20px 0 0;border-top:1px solid var(--landing-border)}
+.facts>div{padding:0 26px;border-left:1px solid var(--landing-border)}
+.facts>div:first-child{padding-left:0;border-left:0}
+.facts dt{font-size:20px;font-weight:600;letter-spacing:-.025em;line-height:1.2;color:var(--landing-text)}
+.facts dd{margin:3px 0 0;font-size:13px;color:var(--landing-muted)}
+
+.visual{position:relative}
+.rating{position:absolute;left:22px;bottom:22px;display:grid;grid-template-columns:auto auto;column-gap:12px;align-items:center;padding:12px 18px 12px 14px;border-radius:16px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 14px 36px rgba(15,23,42,.14)}
+.rating svg{grid-row:span 2}
+.rating>span{font-size:15px;color:var(--landing-text);line-height:1.3;display:flex;align-items:center;gap:6px}
+.rating strong{font-weight:700}
+.rating small{font-size:12px;color:var(--landing-muted);line-height:1.3}
+.stars{color:#fbbc04;letter-spacing:1px;font-size:13px;line-height:1}
+.visual .award{position:absolute;top:22px;right:22px;margin:0;padding:9px 14px;border-radius:14px;background:rgba(29,29,31,.9);color:rgba(255,255,255,.72);font-size:11px;line-height:1.3;letter-spacing:.02em;text-align:right}
+.award strong{display:block;color:#fff;font-size:16px;letter-spacing:-.02em}
+
+/* Desktop hero: copy on the left, the form card on the right, and the
+   building photo as a wide band underneath. The form card reaches down over
+   the photo, so the three parts read as one layered composition. */
+@media(min-width:1101px){
+  .hero{grid-template-columns:minmax(0,1fr) 420px;grid-template-rows:auto clamp(540px,44vw,640px);column-gap:80px;row-gap:0;padding-top:58px;padding-bottom:64px;align-items:start}
+  .hero .heroCopy{grid-column:1;grid-row:1;align-self:center;padding:6px 0 60px}
+  .hero .title{font-size:clamp(52px,4.7vw,68px);max-width:13ch;margin-bottom:22px}
+  .lead{font-size:19px;max-width:40ch;margin-bottom:32px}
+  .hero .cta{min-height:56px;padding-inline:26px;font-size:16px}
+  .hero .call{min-height:56px;padding-inline:24px}
+  .hero > :global(#anfrage){grid-column:2;grid-row:1/3;align-self:start;position:relative;z-index:2;background:#fff;border:0;border-radius:26px;box-shadow:0 34px 70px rgba(15,23,42,.18),0 0 0 1px rgba(15,23,42,.05)}
+  .hero .visual{grid-column:1/-1;grid-row:2;margin:0;height:clamp(540px,44vw,640px);border-radius:30px;overflow:hidden;box-shadow:0 24px 60px rgba(15,23,42,.12)}
+  .hero .visual img{width:100%;height:100%;object-fit:cover;object-position:center 22%;border-radius:0}
+  .hero .visual::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,18,22,0) 55%,rgba(15,18,22,.28));pointer-events:none}
+  .visual .award{right:auto;left:26px;top:26px;text-align:left;z-index:1}
+  .rating{left:26px;bottom:26px;z-index:1}
+}
+
+/* ---------- "Was möchten Sie absichern?" ----------
+   Six image tiles. The whole tile is the "Anfragen" link: it preselects the
+   topic in the form and glides there. "Details" (where a page exists) sits
+   above the stretched link. */
+.servicesHead{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;margin-bottom:36px}
+.page .servicesHead h2{margin:0}
+.servicesHead p{margin:0;max-width:36ch;font-size:16px}
+.services{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+/* Photo cards: a generated photo fills the card, a dark fade at the bottom
+   carries the text. The whole card is the link (stretched ::after). */
+.service{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:4/5;display:flex;flex-direction:column;justify-content:flex-end;padding:24px;border-radius:22px;background:#1b1e22;transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s ease}
+.service::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(12,14,18,0) 38%,rgba(12,14,18,.5) 60%,rgba(12,14,18,.9) 100%);pointer-events:none}
+.serviceBg{z-index:-2;object-fit:cover;transition:transform .8s cubic-bezier(.22,1,.36,1)}
+.service:hover{transform:translateY(-3px);box-shadow:0 22px 44px rgba(15,23,42,.18)}
+.service:hover .serviceBg{transform:scale(1.04)}
+.page .service h3{margin:0 0 6px;font-size:22px;letter-spacing:-.02em;color:#fff!important}
+.page .service>p{margin:0 0 18px;font-size:14px;line-height:1.5;color:rgba(255,255,255,.8)!important}
+.serviceActions{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.serviceCta{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border-radius:999px;background:#fff;color:#1d1d1f!important;font-size:13px;font-weight:600;text-decoration:none;transition:background .2s,color .2s}
+.serviceCta span{color:var(--ft-red-brand)}
+.serviceCta::after{content:'';position:absolute;inset:0;border-radius:22px}
+.service:hover .serviceCta{background:var(--ft-red-brand);color:#fff!important}
+.service:hover .serviceCta span{color:#fff}
+.serviceMore{position:relative;z-index:1;font-size:13px;font-weight:500;color:rgba(255,255,255,.78)!important;text-decoration:none;min-height:40px;display:inline-flex;align-items:center}
+.serviceMore:hover{color:#fff!important;text-decoration:underline;text-underline-offset:4px}
+.serviceCta:focus-visible{outline:2px solid var(--ft-red-brand);outline-offset:2px}
+
+.industries{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:56px;align-items:center}
+.industriesVisual{margin:0}
+/* Animated object story (ObjektStory.jsx) */
+.story{position:relative;aspect-ratio:3/2;overflow:hidden;border-radius:20px;background:#eceef0;isolation:isolate;contain:paint}
+.storyCam{position:absolute;inset:0;transform-origin:0 0;will-change:transform}
+.storyCam img{display:block;width:100%;height:100%;object-fit:cover}
+.storyNight{position:absolute;inset:0;background:#16234a;mix-blend-mode:multiply;opacity:0;pointer-events:none}
+.storyFx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.storyFx polygon{mix-blend-mode:normal}
+.storyRing,.storyRingGo{fill:rgba(235,10,22,.12);stroke:#eb0a16;stroke-width:2.5;vector-effect:non-scaling-stroke}
+.storyRingGo{fill:rgba(22,163,74,.14);stroke:#22c55e}
+.storyLabels{position:absolute;left:16px;bottom:16px;right:16px;pointer-events:none}
+.storyLabel{position:absolute;left:0;bottom:0;margin:0;display:inline-flex;align-items:center;gap:10px;padding:9px 14px 9px 10px;border-radius:999px;background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 10px 28px rgba(15,23,42,.16);font-size:14px;font-weight:600;color:var(--landing-text);white-space:nowrap;will-change:opacity,transform}
+.storyLabel span{display:inline-flex;align-items:center;gap:6px;padding:4px 9px;border-radius:999px;background:var(--ft-red-brand);color:#fff;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.industryList{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px 28px}
+.industryList li{font-size:16px;font-weight:500;color:var(--landing-text);padding:14px 0;border-bottom:1px solid var(--landing-border)}
+.industryList span{display:block;font-size:13px;font-weight:400;color:var(--landing-muted);margin-top:3px}
+
+/* "Ein Fachbetrieb aus der Region": bento of proof cards. Real Google mark,
+   the two real award seals, and faded cutouts behind the two fact cards. */
+.trustHead{display:flex;flex-direction:column;align-items:center;text-align:center;margin-bottom:36px}
+.page .trustHead h2{margin:0;text-wrap:balance}
+.trustHead p{margin:14px 0 0;max-width:50ch;font-size:16px;text-wrap:balance}
+.trustGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:auto auto;gap:18px}
+.tCard{position:relative;isolation:isolate;overflow:hidden;border-radius:24px;background:var(--landing-raised);padding:28px;box-shadow:0 1px 0 rgba(15,23,42,.04)}
+.page .tCard h3{margin:0 0 6px;font-size:19px;letter-spacing:-.02em}
+.tCard p{margin:0;font-size:14.5px;line-height:1.55}
+.tGoogle{grid-column:1/3;grid-row:1;display:flex;flex-direction:column;justify-content:flex-end;min-height:280px}
+.tGoogleMark{position:absolute;z-index:-1;right:-70px;top:-60px;opacity:.09}
+.tCard .tSource{position:absolute;top:26px;left:28px;display:flex;align-items:center;gap:10px;font-size:15px;font-weight:600;color:var(--landing-text)}
+.tScoreRow{display:flex;align-items:baseline;gap:14px;margin-bottom:10px}
+.tScore{font-size:76px;line-height:.9;letter-spacing:-.05em;color:var(--landing-text)}
+.tStars{font-size:26px;letter-spacing:3px;color:#fbbc04}
+.tGoogle p{max-width:40ch}
+.tSeal{grid-row:1/3;grid-column:3;display:flex;flex-direction:column;text-align:center;align-items:center}
+.tSealArt{flex:1;display:flex;align-items:center;justify-content:center;width:100%;padding:8px 0 22px}
+.tSealArt img{width:auto;height:210px;max-width:100%;border-radius:10px;box-shadow:0 18px 34px rgba(15,23,42,.16),0 2px 4px rgba(15,23,42,.08)}
+.tSeal+.tSeal{grid-column:4}
+.tSince{grid-column:1;grid-row:2}.tBrand{grid-column:2;grid-row:2}
+.tSince,.tBrand{min-height:300px;display:flex;flex-direction:column;justify-content:flex-end}
+.tBig{display:block;font-size:34px;line-height:1.05;letter-spacing:-.035em;color:var(--landing-text);margin-bottom:8px}
+.tSince p,.tBrand p{max-width:24ch}
+/* Like the Google "G": oversized and bleeding off the card's top-right
+   corner, cropped by the card, fading out towards the text. */
+.tBg{position:absolute;z-index:-1;right:-148px;top:-42px;width:auto;height:126%;opacity:1;-webkit-mask-image:linear-gradient(205deg,#000 42%,transparent 66%);mask-image:linear-gradient(205deg,#000 42%,transparent 66%)}
+.tBgPair{position:absolute;z-index:-1;right:-92px;top:-46px;display:flex;align-items:flex-start;opacity:1;-webkit-mask-image:linear-gradient(215deg,#000 40%,transparent 74%);mask-image:linear-gradient(205deg,#000 44%,transparent 68%)}
+.tBgPair img{width:250px;height:auto}
+.tBgPair img+img{width:170px;margin:96px 0 0 -70px}
+@media(min-width:768px) and (max-width:1100px){.trustGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.tGoogle{grid-column:1/3}.tSeal,.tSeal+.tSeal,.tSince,.tBrand{grid-row:auto;grid-column:auto}.tSealArt img{height:170px}}
+@media(max-width:767px){
+  .trustHead{margin-bottom:22px}.trustHead p{margin-top:12px;font-size:15px}
+  .trustGrid{grid-template-columns:1fr 1fr;gap:10px}
+  .tCard{padding:18px;border-radius:20px}
+  .tGoogle{grid-column:1/3;min-height:236px}
+  .tGoogleMark{right:-60px;top:-50px}.tGoogleMark svg{width:250px;height:250px}
+  .tCard .tSource{top:18px;left:18px;font-size:14px}
+  .tScore{font-size:60px}.tStars{font-size:21px}
+  /* Phones: each seal gets a full-width row (seal left, text right) so the
+     long award names have room. */
+  .tSeal,.tSeal+.tSeal{grid-row:auto;grid-column:1/3;display:grid;grid-template-columns:96px minmax(0,1fr);grid-template-rows:auto auto;column-gap:18px;align-content:center;text-align:left;align-items:start}
+  .tSealArt{grid-row:1/3;flex:none;padding:0;align-self:center}.tSealArt img{height:128px;border-radius:8px}
+  .tSeal h3{align-self:end}
+  .tSeal p{align-self:start}
+  .page .tCard h3{font-size:15px;line-height:1.25}
+  .tCard p{font-size:13px}
+  .tSince,.tBrand{grid-column:1/3;grid-row:auto;min-height:150px}
+  .tBig{font-size:28px}
+  /* Phones: the cutouts sit on the right at near full strength and only fade
+     out towards the text, so they stay clearly visible. */
+  .tSince p,.tBrand p{max-width:21ch}
+  .tBg{top:auto;bottom:-8px;right:-4px;height:96%;opacity:.95;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 38%);mask-image:linear-gradient(90deg,transparent 0,#000 38%)}
+  .tBgPair{top:auto;bottom:10px;right:-10px;opacity:.95;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 34%);mask-image:linear-gradient(90deg,transparent 0,#000 34%)}
+  .tBgPair img{width:118px}.tBgPair img+img{width:84px;margin:44px 0 0 -30px}
+}
+
+.installation{padding-top:76px}
+/* Closing CTA: a dark panel with the building photo fading in from the right. */
+.ctaSection{padding-block:40px 96px}
+.ctaPanel{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:520px;border-radius:32px;background:#121417;color:#fff;box-shadow:0 30px 70px rgba(15,23,42,.22)}
+.ctaPanel::before{content:'';position:absolute;z-index:-1;left:-140px;bottom:-200px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(235,10,22,.32),rgba(235,10,22,0) 68%)}
+.ctaVisual{position:absolute;z-index:-2;top:0;right:0;bottom:0;width:58%}
+.ctaVisual img{width:100%;height:100%;object-fit:cover;object-position:60% center;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 46%);mask-image:linear-gradient(90deg,transparent 0,#000 46%)}
+.ctaVisual::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#121417 0,rgba(18,20,23,.55) 38%,rgba(18,20,23,.05) 70%)}
+.ctaCopy{display:flex;flex-direction:column;justify-content:center;padding:64px 0 64px 64px}
+.ctaKicker{margin:0 0 16px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#ff4a52!important}
+.page .ctaCopy h2{margin:0;color:#fff!important;font-size:clamp(34px,3.6vw,50px);line-height:1.06;letter-spacing:-.035em;max-width:15ch;text-wrap:balance}
+.ctaList{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:12px}
+.ctaList li{display:flex;align-items:center;gap:12px;font-size:16px;color:rgba(255,255,255,.86)}
+.ctaList li::before{content:'';flex:none;width:22px;height:22px;border-radius:50%;background:rgba(235,10,22,.18) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ff4a52' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/13px no-repeat}
+.ctaActions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:34px}
+.ctaPrimary{min-height:56px;padding-inline:26px;font-size:16px;box-shadow:0 14px 30px rgba(235,10,22,.35)}
+.ctaCall{display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 24px;border-radius:999px;border:1px solid rgba(255,255,255,.22);color:#fff!important;font-size:16px;font-weight:600;text-decoration:none;transition:background .2s,border-color .2s}
+.ctaCall:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.4)}
+.ctaCall svg{color:#ff4a52}
+.ctaMeta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-top:30px;padding-top:22px;border-top:1px solid rgba(255,255,255,.1);font-size:14px;color:rgba(255,255,255,.62)}
+.ctaRating{display:inline-flex;align-items:center;gap:8px}
+.ctaRating b{color:#fff;font-weight:700}
+.ctaStars{color:#fbbc04;letter-spacing:1px}
+.ctaMeta address{font-style:normal}
+
+@media(min-width:768px) and (max-width:1100px){
+  .services{grid-template-columns:1fr 1fr}.servicesHead{display:block}.servicesHead p{margin-top:14px}
+  .industries{gap:30px}.industryList{grid-template-columns:1fr}
+  .trust{grid-template-columns:1fr 1fr}
+}
+@media(max-width:767px){
+  /* Mobile hero: one centred column. Pill, headline, lead, actions and facts
+     read as one block; the image card with its rating follows, then the form. */
+  .hero{padding-top:26px}
+  .heroCopy{display:flex;flex-direction:column;align-items:center;text-align:center}
+  .place{margin-bottom:20px;gap:9px;padding-right:13px}.placeTag{min-height:25px;padding:0 10px;font-size:10px}.placeArea{font-size:12.5px}
+  .hero .title{font-size:clamp(32px,9.8vw,40px);line-height:1.04;letter-spacing:-.045em;max-width:13ch;margin:0 auto 14px}
+  .lead{font-size:16px;line-height:1.55;max-width:33ch;margin:0 auto 24px}
+  /* Primary takes the row; the call button turns into a round phone button
+     (the number itself sits in the header). */
+  .actions{display:grid;grid-template-columns:minmax(0,1fr) 52px;gap:10px;width:100%}
+  .cta{justify-content:space-between;min-height:52px;font-size:15px;padding-inline:22px}
+  .call{width:52px;min-height:52px;padding:0}
+  .call svg{width:20px;height:20px}
+  .callLabel{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .facts{grid-template-columns:repeat(3,1fr);width:100%;margin-top:22px;padding-top:18px}
+  .facts>div,.facts>div:first-child{padding:0 4px}
+  .facts dt{font-size:17px}.facts dd{font-size:12px;margin-top:2px}
+  .hero .visual{order:2;align-self:stretch;width:auto;margin:26px 0 0}
+  .hero .visual img{border-radius:20px;aspect-ratio:4/3;object-fit:cover;object-position:42% center}
+  .rating{left:12px;bottom:12px;padding:10px 14px 10px 12px;column-gap:10px;border-radius:14px}
+  .rating>span{font-size:14px}.rating small{font-size:11px}.stars{font-size:12px}
+  .visual .award{top:12px;right:12px;padding:7px 11px;border-radius:12px;font-size:10px}.award strong{font-size:14px}
+  .hero :global(#anfrage){order:3;margin-top:22px}
+  .ticker{padding:14px 0}
+  .tickerTrack{animation-duration:34s}
+  .tickerItem{gap:11px;padding:0 24px}
+  .tickerItem img{height:46px;max-width:58px}
+  .tickerItem span{font-size:12px}.tickerItem strong{font-size:14px}
+  /* Phones: a 2-column grid of compact image tiles; the whole tile asks for that topic. */
+  .servicesHead{display:block;margin-bottom:22px}.servicesHead p{margin-top:12px;font-size:15px}
+  .services{grid-template-columns:1fr 1fr;gap:10px}
+  .service{aspect-ratio:3/4;padding:14px;border-radius:18px}
+  .service::before{background:linear-gradient(180deg,rgba(12,14,18,0) 30%,rgba(12,14,18,.55) 55%,rgba(12,14,18,.92) 100%)}
+  .service:hover{transform:none;box-shadow:none}
+  .service:hover .serviceBg{transform:none}
+  .page .service h3{font-size:16px;line-height:1.2;margin-bottom:4px}
+  .page .service>p{font-size:12px;line-height:1.4;margin-bottom:12px}
+  .serviceMore{display:none}
+  .serviceCta{min-height:34px;padding:0 12px;font-size:12px;gap:6px}
+  .serviceCta::after{border-radius:18px}
+  .service:active{transform:scale(.98)}
+  .industries{grid-template-columns:1fr;gap:24px}.industriesVisual{margin-inline:-20px}.story{border-radius:0}.storyLabels{left:12px;bottom:12px}.storyLabel{font-size:13px;padding:7px 12px 7px 8px;gap:8px}.storyLabel span{font-size:10px;padding:3px 8px}
+  .industryList{grid-template-columns:1fr 1fr;gap:4px 18px;margin-top:20px}.industryList li{font-size:15px;padding:11px 0}
+  .trust{grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}.trust>div{padding:18px}.trust strong{font-size:24px}.trust p{font-size:13px}
+  .installation{padding-top:44px}
+  .ctaSection{padding-block:20px 56px}
+  .ctaPanel{display:block;min-height:0;margin-inline:-8px;border-radius:26px}
+  .ctaVisual{position:relative;width:100%;height:220px}
+  .ctaVisual img{object-position:58% center;-webkit-mask-image:linear-gradient(180deg,#000 45%,transparent 100%);mask-image:linear-gradient(180deg,#000 45%,transparent 100%)}
+  .ctaVisual::after{background:linear-gradient(180deg,rgba(18,20,23,0) 40%,#121417 100%)}
+  .ctaPanel::before{left:auto;right:-160px;bottom:-220px}
+  .ctaCopy{padding:4px 22px 26px}
+  .page .ctaCopy h2{font-size:31px;max-width:16ch}
+  .ctaList{margin-top:22px;gap:10px}.ctaList li{font-size:15px}
+  .ctaActions{display:grid;gap:10px;margin-top:26px}
+  .ctaPrimary,.ctaCall{width:100%;justify-content:space-between;min-height:54px}
+  .ctaCall{justify-content:center}
+  .ctaMeta{margin-top:24px;padding-top:18px;font-size:13px}
+}
+
+/* "So einfach geht's": three illustrated step cards joined by arrows. */
+.processHead{display:flex;flex-direction:column;align-items:center;text-align:center;margin-bottom:36px}
+.page .processHead h2{margin:0;text-wrap:balance}
+.processHead p{margin:14px 0 0;max-width:46ch;font-size:16px;text-wrap:balance}
+.processSteps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;counter-reset:step}
+.processStep{position:relative;display:flex;flex-direction:column;border-radius:24px;background:var(--landing-surface);overflow:visible}
+.processStep:not(:last-child)::after{content:'';position:absolute;z-index:2;top:118px;right:-25px;width:28px;height:28px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23eb0a16' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l6 6-6 6'/%3E%3C/svg%3E") center/16px no-repeat;box-shadow:0 6px 16px rgba(15,23,42,.12)}
+.processArt{position:relative;height:250px;display:flex;align-items:center;justify-content:center;border-radius:24px 24px 0 0;background:radial-gradient(58% 62% at 50% 54%,#fff 0%,rgba(255,255,255,0) 72%)}
+.processArt img{width:auto;height:190px;max-width:78%;object-fit:contain;filter:drop-shadow(0 18px 16px rgba(15,23,42,.16)) drop-shadow(0 3px 3px rgba(15,23,42,.08))}
+.processText{padding:4px 28px 28px}
+.processNo{display:block;color:var(--ft-red-brand);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.page .processStep h3{margin:8px 0 6px;font-size:21px;letter-spacing:-.02em}
+.processStep p{margin:0;font-size:15px;line-height:1.55}
+.processCta{display:flex;justify-content:center;margin-top:34px}
+@media(min-width:768px) and (max-width:1100px){.processArt{height:200px}.processArt img{height:150px}.processText{padding:4px 20px 22px}}
+@media(max-width:767px){
+  .processHead{margin-bottom:22px}.processHead p{margin-top:12px;font-size:15px}
+  .processSteps{grid-template-columns:1fr;gap:14px}
+  .processStep{display:grid;grid-template-columns:118px minmax(0,1fr);align-items:center;border-radius:20px}
+  .processStep:not(:last-child)::after{top:auto;right:auto;bottom:-21px;left:45px;transform:rotate(90deg)}
+  .processArt{height:100%;min-height:132px;border-radius:20px 0 0 20px;background:radial-gradient(70% 60% at 50% 52%,#fff 0%,rgba(255,255,255,0) 75%)}
+  .processArt img{height:92px;max-width:88%}
+  .processText{padding:18px 18px 18px 0}
+  .processNo{font-size:11px}
+  .page .processStep h3{margin:5px 0 4px;font-size:17px}
+  .processStep p{font-size:13.5px;line-height:1.5}
+  .processCta{margin-top:24px}.processCta a{width:100%;justify-content:center}
+}

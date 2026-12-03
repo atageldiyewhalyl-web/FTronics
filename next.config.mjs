@@ -24,8 +24,11 @@ const contentSecurityPolicy = [
   "connect-src 'self' https://*.supabase.co https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://pagead2.googlesyndication.com https://www.google.com https://www.google.de https://*.google-analytics.com https://*.analytics.google.com https://*.doubleclick.net https://*.googleadservices.com",
   "frame-src 'self' https://www.googletagmanager.com https://www.google.com https://*.doubleclick.net",
   "media-src 'self' blob:",
-  'upgrade-insecure-requests',
-].join('; ')
+  /* Dev serves plain http. Browsers exempt localhost, but a phone opening the
+     dev server by LAN IP would have every asset upgraded to an https URL that
+     does not exist and see the page unstyled. */
+  process.env.NODE_ENV === 'production' && 'upgrade-insecure-requests',
+].filter(Boolean).join('; ')
 
 const securityHeaders = [
   { key: 'Content-Security-Policy', value: contentSecurityPolicy },
@@ -39,7 +42,12 @@ const securityHeaders = [
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  // 90 is used for the landing-page photos: they are already compressed
+  // WebP files, and a second pass at the default 75 visibly softens them.
+  images: { qualities: [75, 90] },
   poweredByHeader: false,
+  // Dev only: lets a phone on the same Wi-Fi open `next dev` by the Mac's LAN IP.
+  allowedDevOrigins: ['192.168.*.*', '10.*.*.*'],
 
   /* Legacy .html URLs from the static site this rebuild replaces.
      The map lives in src/lib/redirects.mjs so the Apache variant in

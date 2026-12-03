@@ -3,30 +3,47 @@ client: FT Sicherheitstechnik (FTST)
 date: 2026-08-27
 slug: videoueberwachung-unternehmen-dsgvo
 status: ready
-primary_keyword: videoüberwachung unternehmen dsgvo
-secondary_keywords: [videoüberwachung mannheim, videoüberwachung arbeitsplatz erlaubt, speicherdauer videoüberwachung, kennzeichnungspflicht videoüberwachung, videoüberwachung betriebsrat]
+primary_keyword: videoüberwachung gewerbe rechtslage
+secondary_keywords: [videoüberwachung unternehmen dsgvo, videoüberwachung gewerbe, gewerbliche videoüberwachung, videoüberwachung unternehmen, videoüberwachung firma, videoüberwachung dsgvo, speicherdauer videoüberwachung, kennzeichnungspflicht videoüberwachung, videoüberwachung betriebsrat]
 intent: informational
 languages: [de]
-title_tag: Videoüberwachung im Unternehmen: DSGVO-Regeln 2026
-meta_description: Videoüberwachung im Unternehmen DSGVO-konform: Rechtsgrundlage, erlaubte Bereiche, Speicherdauer, Betriebsrat und Kennzeichnung — praxisnah erklärt.
+title_tag: Videoüberwachung im Gewerbe: Rechtslage nach DSGVO 2026
+meta_description: Rechtslage der Videoüberwachung im Gewerbe: Was Unternehmen nach DSGVO dürfen, welche Bereiche erlaubt sind, Speicherdauer, Hinweisschild, Betriebsrat, Bußgelder.
 author: FT Sicherheitstechnik (Organisation als Autor; Byline "Redaktion FT Sicherheitstechnik")
 category: Recht & Datenschutz
-updated: 2026-11-24
+updated: 2026-12-03
 image: /ratgeber/videoueberwachung-unternehmen-dsgvo.webp
 image_alt: Turret-Kamera an der Ecke eines Bürogebäudes über dem Mitarbeitereingang
 ---
 
-# Videoüberwachung im Unternehmen: Was die DSGVO erlaubt — und was nicht
+# Videoüberwachung im Gewerbe: Die Rechtslage nach DSGVO — was Unternehmen dürfen und was nicht
 
-**Kurz gesagt:** Gewerbliche Videoüberwachung ist zulässig, wenn Sie ein berechtigtes Interesse nachweisen können (Art. 6 Abs. 1 lit. f DSGVO), die Kameras nur das erfassen, was für diesen Zweck nötig ist, die Aufnahmen nach kurzer Zeit automatisch gelöscht werden (Richtwert 48 bis 72 Stunden), Betroffene vor Betreten des Bereichs informiert werden und — sofern ein Betriebsrat existiert — dessen Mitbestimmungsrecht nach § 87 Abs. 1 Nr. 6 BetrVG gewahrt ist. Unzulässig sind dauerhafte Leistungs- und Verhaltenskontrolle, Kameras in Sanitär-, Umkleide- und Pausenräumen sowie Tonaufnahmen.
+**Kurz gesagt:** Die Rechtslage ist klarer, als viele denken: Gewerbliche Videoüberwachung ist zulässig, wenn Sie ein berechtigtes Interesse nachweisen können (Art. 6 Abs. 1 lit. f DSGVO), die Kameras nur das erfassen, was für diesen Zweck nötig ist, die Aufnahmen nach kurzer Zeit automatisch gelöscht werden (Richtwert 48 bis 72 Stunden), Betroffene vor Betreten des Bereichs informiert werden und — sofern ein Betriebsrat existiert — dessen Mitbestimmungsrecht nach § 87 Abs. 1 Nr. 6 BetrVG gewahrt ist. Unzulässig sind dauerhafte Leistungs- und Verhaltenskontrolle, Kameras in Sanitär-, Umkleide- und Pausenräumen sowie Tonaufnahmen.
 
 Der eigentliche Fehler passiert selten im Konzept, sondern bei der Montage: eine Kamera, die zwei Meter zu weit schwenkt und den öffentlichen Gehweg oder den Nachbarhof miterfasst, macht die gesamte Anlage angreifbar.
 
 > Dieser Beitrag beschreibt den Stand der Praxis aus Sicht eines Errichters von Sicherheitstechnik. Er ersetzt keine Rechtsberatung im Einzelfall — insbesondere die Interessenabwägung und die Betriebsvereinbarung gehören in die Hände Ihres Datenschutzbeauftragten oder Ihrer Rechtsberatung.
 
-## 1. Die Rechtsgrundlage: berechtigtes Interesse, nicht Bauchgefühl
+## Die Rechtslage auf einen Blick
 
-Für die Videoüberwachung von Betriebsgeländen und Beschäftigten ist in aller Regel **Art. 6 Abs. 1 lit. f DSGVO** die Grundlage: Die Überwachung ist zulässig, wenn sie zur Wahrung berechtigter Interessen erforderlich ist und die Interessen und Grundrechte der betroffenen Personen nicht überwiegen. Ergänzend kann § 26 Abs. 1 BDSG einschlägig sein, wenn Beschäftigtendaten verarbeitet werden.
+Für Videoüberwachung in Unternehmen gibt es kein eigenes Kameragesetz. Die Rechtslage ergibt sich aus mehreren Vorschriften, die zusammenspielen:
+
+| Vorschrift | Was sie für Ihren Betrieb regelt |
+|---|---|
+| Art. 6 Abs. 1 lit. f DSGVO | Rechtsgrundlage: Überwachung nur bei berechtigtem Interesse und nach Abwägung |
+| Art. 5 DSGVO | Grundsätze: Zweckbindung, Datenminimierung, Speicherbegrenzung |
+| Art. 13 DSGVO | Informationspflicht: Hinweisschild und ausführliche Information |
+| Art. 35 DSGVO | Datenschutz-Folgenabschätzung bei umfangreicher Überwachung öffentlich zugänglicher Bereiche |
+| § 87 Abs. 1 Nr. 6 BetrVG | Mitbestimmung des Betriebsrats, sobald Beschäftigte erfasst werden können |
+| § 201 StGB | Verbot von Tonaufnahmen des nichtöffentlich gesprochenen Wortes |
+| § 201a StGB | Schutz des höchstpersönlichen Lebensbereichs, etwa in Toiletten und Umkleiden |
+| Art. 83 DSGVO | Bußgelder bei Verstößen |
+
+Ein Detail, das oft falsch dargestellt wird: § 4 BDSG zur Überwachung öffentlich zugänglicher Räume ist für private Unternehmen nach einem Urteil des Bundesverwaltungsgerichts von 2019 keine tragfähige Rechtsgrundlage. Maßgeblich ist für Betriebe Art. 6 Abs. 1 lit. f DSGVO.
+
+## 1. Die Rechtsgrundlage für gewerbliche Videoüberwachung: berechtigtes Interesse, nicht Bauchgefühl
+
+Für die Videoüberwachung von Betriebsgeländen und Beschäftigten ist in aller Regel **Art. 6 Abs. 1 lit. f DSGVO** die Grundlage: Die Überwachung ist zulässig, wenn sie zur Wahrung berechtigter Interessen erforderlich ist und die Interessen und Grundrechte der betroffenen Personen nicht überwiegen. Für Beschäftigtendaten wird ergänzend § 26 BDSG herangezogen; seine Reichweite ist seit einem Urteil des Europäischen Gerichtshofs von 2023 allerdings umstritten. Die Abwägung nach Art. 6 DSGVO bleibt in jedem Fall der Maßstab.
 
 Drei Prüfschritte, die Sie schriftlich festhalten sollten:
 
@@ -36,11 +53,13 @@ Drei Prüfschritte, die Sie schriftlich festhalten sollten:
 
 Bei umfangreicher, systematischer Überwachung öffentlich zugänglicher Bereiche kommt zusätzlich eine **Datenschutz-Folgenabschätzung nach Art. 35 DSGVO** in Betracht.
 
-## 2. Welche Bereiche Sie überwachen dürfen
+[SCENE: /ratgeber/scenes/waage.webp | hell | Rechtsgrundlage | Berechtigtes Interesse, sauber abgewogen und aufgeschrieben. | „Allgemeine Sicherheit“ ist kein Zweck. Diebstahlschutz im Lager oder an der Ladezone schon.]
+
+## 2. Welche Bereiche Sie im Gewerbe überwachen dürfen
 
 | Bereich | Zulässig? | Anmerkung |
 |---|---|---|
-| Außenzufahrten, Tore, Ladezonen | Ja | Der Blickwinkel muss am Grundstück enden |
+| Firmengelände, Außenzufahrten, Tore, Ladezonen | Ja | Der Blickwinkel muss am Grundstück enden |
 | Kundenparkplatz, Verkaufsfläche | Ja | Kennzeichnung zwingend |
 | Lager, Warenausgang, Kassenbereich | Ja, punktuell | Zweckbindung dokumentieren |
 | Serverraum, Hochsicherheitsbereich | Ja | Meist unproblematisch, wenige Betroffene |
@@ -50,11 +69,15 @@ Bei umfangreicher, systematischer Überwachung öffentlich zugänglicher Bereich
 
 Der praktische Hebel liegt in der Kameratechnik selbst: Mit **Privatzonenmaskierung** lassen sich Bildbereiche dauerhaft schwärzen — der Gehweg vor dem Tor, das Fenster gegenüber. Bei fest eingestellten Objektiven wird der Ausschnitt bei der Inbetriebnahme festgelegt; bei motorisierten Varifokal-Objektiven wie in der FTronics [FC-8D Zoom](/produkte/fc-8d-zoom) lässt sich der Bildwinkel nach der Montage ohne Umbau an den erlaubten Bereich anpassen. Bei PTZ-Kameras müssen zusätzlich die Schwenkgrenzen begrenzt werden, sonst ist die Maskierung wertlos.
 
+[SCENE: /fb-8a-pro-main.webp | dunkel | Blickwinkel | Die Kamera endet an der Grundstücksgrenze. | Gehweg und Nachbarhof werden maskiert, bei PTZ-Kameras zusätzlich die Schwenkgrenzen gesetzt.]
+
 ## 3. Speicherdauer: 48 bis 72 Stunden als Richtwert
 
 Die DSGVO nennt keine feste Frist. Etabliert und von Aufsichtsbehörden anerkannt ist ein Richtwert von **48 bis 72 Stunden**, danach automatisches Überschreiben. Eine längere Speicherung braucht eine Begründung im Einzelfall — etwa ein konkreter Vorfall, dessen Aufklärung läuft, oder eine längere Betriebsschließung.
 
 Technisch heißt das: Die Löschung darf nicht davon abhängen, dass jemand daran denkt. Im Rekorder wird ein Überschreibzyklus konfiguriert, der zur Kanalzahl, Auflösung und Bitrate passt. Ein 32-Kanal-Rekorder wie der [FN-32](/produkte/fn-32) mit 4K-Streams braucht eine andere Auslegung als eine Anlage mit acht Kameras auf einem [FN-8](/produkte/fn-8) — sonst überschreibt das System entweder zu früh (Vorfall verloren) oder zu spät (Löschkonzept verletzt). Wir rechnen die Speicherzeit vor der Installation aus und dokumentieren die eingestellte Frist.
+
+[SCENE: /campaigns/video-gewerbe/fn-16-cut.webp | hell | Speicherdauer | 48 bis 72 Stunden, dann automatisch gelöscht. | Die Frist wird im Rekorder eingestellt und dokumentiert, nicht von Hand erledigt.]
 
 Zwei häufige Fehlkonfigurationen:
 
@@ -63,7 +86,7 @@ Zwei häufige Fehlkonfigurationen:
 
 [[cta]]
 
-## 4. Kennzeichnung und Information
+## 4. Hinweisschild: Kennzeichnung und Information
 
 Ein Hinweisschild ist Pflicht, und es muss **vor** dem Betreten des überwachten Bereichs sichtbar sein. Die Informationen nach Art. 13 DSGVO müssen erkennbar sein:
 
@@ -76,7 +99,9 @@ Ein Hinweisschild ist Pflicht, und es muss **vor** dem Betreten des überwachten
 
 In der Praxis bewährt sich die zweistufige Lösung: ein kompaktes Schild am Zugang mit den Kerninformationen und ein Verweis auf ein ausführliches Informationsblatt (Aushang, Website, Empfang). Wir stellen unseren Kunden passende Hinweisschilder bereit.
 
-## 5. Beschäftigte, Betriebsrat und Betriebsvereinbarung
+[SCENE: /ratgeber/scenes/schild.webp | dunkel | Hinweisschild | Sichtbar, bevor jemand den Bereich betritt. | Kurz am Zugang, ausführlich im Aushang oder auf der Website.]
+
+## 5. Videoüberwachung von Mitarbeitern: Betriebsrat und Betriebsvereinbarung
 
 Sobald eine Kamera Verhalten oder Leistung von Beschäftigten erfassen **kann** — und das kann praktisch jede Kamera auf dem Betriebsgelände —, greift das Mitbestimmungsrecht des Betriebsrats nach **§ 87 Abs. 1 Nr. 6 BetrVG**. Es handelt sich um ein zwingendes Mitbestimmungsrecht: Ohne Zustimmung darf die Anlage nicht in Betrieb genommen werden.
 
@@ -91,7 +116,7 @@ Was in eine Betriebsvereinbarung gehört:
 
 Kein Ersatz für die Vereinbarung ist eine pauschale Einwilligung der Mitarbeitenden: Im Beschäftigungsverhältnis ist die Freiwilligkeit einer Einwilligung regelmäßig fraglich.
 
-## 6. Kein Ton
+## 6. Kein Ton: Audioaufnahmen sind tabu
 
 Die Rechtsgrundlagen für Videoüberwachung decken **keine Tonaufnahmen**. Bietet die Kamera eine Audiofunktion, muss sie deaktiviert bleiben; das unbefugte Abhören des nichtöffentlich gesprochenen Wortes ist nach § 201 StGB strafbar. Wir deaktivieren die Audiofunktion bei der Installation standardmäßig.
 
@@ -105,7 +130,22 @@ Personen- und Fahrzeugerkennung ist zunächst ein Filter: Sie unterscheidet, ob 
 
 Wichtig ist die Grenze zur **biometrischen Identifikation**. Eine Kamera, die "hier bewegt sich eine Person" erkennt, verarbeitet keine biometrischen Daten im Sinne von Art. 9 DSGVO. Eine Anlage, die Gesichter mit einer Datenbank abgleicht, um Personen zu *identifizieren*, tut es sehr wohl — dafür gelten deutlich strengere Voraussetzungen. Gesichtserkennung als reine Detektionsfunktion (Gesicht im Bild vorhanden) und Gesichtsabgleich zur Identifikation sind zwei verschiedene Dinge, und die Konfiguration entscheidet, welches davon Ihre Anlage tut.
 
-## 8. Checkliste vor der Inbetriebnahme
+## 8. Was bei Verstößen droht
+
+Unzulässige Videoüberwachung ist kein Kavaliersdelikt. Die Datenschutzaufsicht kann nach **Art. 83 DSGVO** Bußgelder verhängen, im Extremfall bis zu 20 Millionen Euro oder 4 % des weltweiten Jahresumsatzes. Das bekannteste Beispiel aus Deutschland: Die niedersächsische Datenschutzbeauftragte verhängte 2021 gegen einen Online-Händler ein Bußgeld von rund 10,4 Millionen Euro, weil Beschäftigte über Jahre ohne ausreichende Rechtsgrundlage per Video überwacht wurden. Das Unternehmen ging dagegen gerichtlich vor; als Warnsignal gilt der Fall trotzdem.
+
+Für kleinere Betriebe sind andere Folgen häufiger:
+
+- **Anordnungen der Aufsicht:** Kameras abbauen, Blickwinkel ändern, Aufnahmen löschen
+- **Unterlassungs- und Schadensersatzansprüche** von Nachbarn, Kundschaft oder Beschäftigten (Art. 82 DSGVO)
+- **Beweisverwertung:** Aufnahmen aus einer unzulässigen Überwachung können im Streitfall an Wert verlieren
+- **Streit mit dem Betriebsrat**, wenn die Anlage ohne Mitbestimmung in Betrieb ging
+
+Die gute Nachricht: Fast alle dieser Risiken lassen sich bei der Planung ausräumen.
+
+[SCENE: /ratgeber/scenes/hammer.webp | hell | Bußgelder | Bis zu 20 Millionen Euro oder 4 % des Jahresumsatzes. | Für kleinere Betriebe häufiger: Anordnungen der Aufsicht und Ansprüche von Betroffenen.]
+
+## 9. Checkliste vor der Inbetriebnahme
 
 - [ ] Zweck je Kamera schriftlich festgehalten
 - [ ] Interessenabwägung dokumentiert
@@ -120,6 +160,12 @@ Wichtig ist die Grenze zur **biometrischen Identifikation**. Eine Kamera, die "h
 - [ ] Auftragsverarbeitungsvertrag mit Dienstleistern, sofern Fernzugriff besteht
 
 ## Häufige Fragen
+
+**Ist Videoüberwachung im Gewerbe erlaubt?**
+Ja, wenn ein berechtigtes Interesse wie Diebstahl- oder Vandalismusschutz besteht, die Kameras nur das Nötige erfassen, die Aufnahmen kurz gespeichert werden, ein Hinweisschild informiert und der Betriebsrat beteiligt ist. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO.
+
+**Welche Strafen drohen bei unzulässiger Videoüberwachung?**
+Die Aufsichtsbehörde kann Bußgelder nach Art. 83 DSGVO verhängen und anordnen, Kameras abzubauen oder Aufnahmen zu löschen. Betroffene können zudem Unterlassung und Schadensersatz verlangen.
 
 **Wie lange darf ich Videoaufnahmen im Unternehmen speichern?**
 Die DSGVO nennt keine feste Frist. In der Praxis gelten 48 bis 72 Stunden mit automatischem Überschreiben als anerkannter Richtwert. Eine längere Speicherung ist nur mit konkreter Begründung im Einzelfall zulässig, etwa zur Aufklärung eines dokumentierten Vorfalls.
@@ -143,7 +189,7 @@ Nein. Die Rechtsgrundlagen für Videoüberwachung umfassen keine Tonaufnahmen. V
 
 Die meisten Beanstandungen betreffen nicht die Entscheidung für eine Kamera, sondern deren Ausrichtung, Speicherfrist und fehlende Dokumentation — alles Punkte, die bei der Planung entschieden werden. Wir planen Kamerapositionen und Löschintervalle so, dass sie zum dokumentierten Zweck passen, und übergeben die Konfiguration schriftlich.
 
-Was das für Ihr Objekt bedeutet, klären wir vor Ort: [Beratung anfragen](/kontakt) oder **+49 621 159 647 34**, Mo–Fr 08:00–17:00. Einen Überblick über die gewerblichen Lösungen finden Sie unter [Sicherheitstechnik für Gewerbe](/loesungen-gewerbe).
+Was das für Ihr Objekt bedeutet, klären wir vor Ort. Mehr zu Planung und Technik auf der Seite [Videoüberwachung für Gewerbe in Mannheim](/videoueberwachung-gewerbe). [Beratung anfragen](/kontakt) oder **+49 621 159 647 34**, Mo–Fr 08:00–17:00. Einen Überblick über die gewerblichen Lösungen finden Sie unter [Sicherheitstechnik für Gewerbe](/loesungen-gewerbe).
 
 ## Schema
 

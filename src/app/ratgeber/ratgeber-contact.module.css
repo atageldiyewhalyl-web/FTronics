@@ -1,0 +1,13 @@
+/* Closing contact block of the Ratgeber pages. */
+.direct{scroll-margin-top:80px;border-top:1px solid rgba(0,0,0,.06);padding:80px 0 clamp(5rem,7vw,8rem);background:#fff;color:#0e0e10}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,480px);gap:56px;align-items:center;width:100%;max-width:1360px;margin-inline:auto;padding-inline:32px}
+.eyebrow{margin:0;font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--ft-red-brand)}
+.direct .title{margin:12px 0 0;max-width:20ch;font-size:clamp(30px,3.6vw,46px);font-weight:700;line-height:1.02;letter-spacing:-.055em;color:#0e0e10;background:none;-webkit-text-fill-color:currentColor}
+.title span{color:var(--ft-red-brand)}
+.text{margin:16px 0 0;max-width:52ch;font-size:16.5px;font-weight:500;line-height:1.5;color:#424245}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.call{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 22px;border-radius:999px;background:#0e0e10;color:#fff;font-size:15px;font-weight:700;text-decoration:none;transition:background .2s ease}
+.call:hover{background:#2a2a2e}
+.call svg{color:#ff4a52}
+@media (max-width:1024px){.grid{grid-template-columns:1fr}}
+@media (max-width:767px){.grid{padding-inline:16px}.direct{padding-top:56px}}

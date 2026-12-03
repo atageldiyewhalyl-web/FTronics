@@ -1,334 +1,319 @@
-import Link from 'next/link'
-import { Button, SectionHead } from '@/components/ui'
-import { TrustMarks } from '@/components/trust-marks'
-import { Plan } from '@/components/plan'
-import { breadcrumbJsonLd, cta, jsonLd, servicesJsonLd } from '@/lib/site'
+import Image from 'next/image'
+import { site, jsonLd, breadcrumbJsonLd, servicesJsonLd } from '@/lib/site'
+import { GoogleLogo } from '@/components/GoogleLogo'
+import { InquiryForm } from '../videoueberwachung-gewerbe/InquiryForm'
+import { MobileContact } from '../videoueberwachung-gewerbe/MobileContact'
+import { ObjektVideo } from './ObjektVideo'
+import { ObjektStory } from './ObjektStory'
+import shared from '../videoueberwachung-gewerbe/page.module.css'
+import styles from './page.module.css'
+
+/* Landing page of the Google Ads ad group "Sicherheitstechnik Mannheim"
+   (ad 832496625019). The hero repeats what that ad promises: free on-site
+   visit, reply within 24 hours, since 2013, 5.0 on Google, own technicians.
+   Keep the two in step when either changes. */
+const route = '/loesungen-gewerbe'
+const title = 'Sicherheitstechnik für Gewerbe in Mannheim'
+const description = 'Alarmanlagen, Videoüberwachung, Zutrittskontrolle und Brandwarnung für Betriebe in Mannheim und 50 km Umkreis. Kostenlose Begehung vor Ort, eigene Techniker, seit 2013. Jetzt anfragen.'
 
 export const metadata = {
   /* `absolute` because the root layout's title template would otherwise
-     append a second " | FT Sicherheitstechnik" to the verified title. */
-  title: { absolute: 'Sicherheitstechnik für Gewerbe in Mannheim' },
-  description:
-    'Gewerbliche Sicherheitslösungen in Mannheim: Alarmanlagen, Videoüberwachung, Zutrittskontrolle & Zeiterfassung. DSGVO-konform, persönliche Beratung vor Ort. Jetzt anfragen!',
-  alternates: { canonical: '/loesungen-gewerbe' },
+     append a second " | FT Sicherheitstechnik". */
+  title: { absolute: title },
+  description,
+  alternates: { canonical: route },
+  openGraph: {
+    title, description, url: route, type: 'website', locale: 'de_DE', siteName: site.name,
+    images: [{ url: '/campaigns/gewerbe/hero-begehung.webp', width: 1536, height: 1024, alt: 'Kostenlose Begehung: Techniker und Betriebsinhaber vor einem Gewerbeobjekt' }],
+  },
+  twitter: { card: 'summary_large_image', title, description, images: ['/campaigns/gewerbe/hero-begehung.webp'] },
 }
 
-const breadcrumb = breadcrumbJsonLd([
-  { name: 'Startseite', href: '/' },
-  { name: 'Gewerbekunden', href: '/loesungen-gewerbe' },
-])
+const topics = ['Alarmanlage', 'Videoüberwachung', 'Zutrittskontrolle', 'Brandwarnanlage', 'Zeiterfassung', 'NSL-Aufschaltung', 'Mehrere Themen / Sicherheitskonzept']
 
-/* ---------------- section data ---------------- */
-
-/** The six commercial disciplines. They live on the plan now: each is a mark
-    on the building, and its card carries the list and the link. */
-const loesungen = [
+const services = [
   {
-    title: 'Alarmanlagen',
-    items: [
-      'Hybride Ajax-Systeme für Gewerbeobjekte',
-      'Push-Alarmierung auf Smartphones aller Mitarbeiter',
-      'Mehrzonen-Absicherung',
-      'Fernzugriff & Benachrichtigungen',
-      'Integration mit bestehender Infrastruktur',
-    ],
-    link: { label: 'Alarmanlagen für Gewerbe →', href: '/alarmanlagen-gewerbe' },
+    topic: 'Alarmanlage',
+    img: 'bg-alarm',
+    h: 'Alarmanlagen',
+    p: 'Einbruchschutz für Büro, Geschäft und Lager.',
+    li: ['Hybride Ajax-Systeme, Funk oder verkabelt', 'Getrennte Bereiche, z. B. Lager scharf, Büro offen', 'Alarm per App an die richtigen Personen'],
+    href: '/alarmanlagen-gewerbe',
   },
   {
-    title: 'Videoüberwachung',
-    items: [
-      '4K-Kameras mit KI-Videoanalyse',
-      'Personen-/Fahrzeugerkennung',
-      'Zentrale Verwaltung mehrerer Standorte',
-      'DSGVO-konforme Speicherung',
-      'Skalierbar von 4 bis 128+ Kameras',
-    ],
-    link: { label: 'Videoüberwachung für Gewerbe →', href: '/videoueberwachung-gewerbe' },
+    topic: 'Videoüberwachung',
+    img: 'bg-video',
+    h: 'Videoüberwachung',
+    p: 'Gelände, Eingänge und Warenbereiche im Blick.',
+    li: ['4K-Kameras mit Personen- und Fahrzeugerkennung', 'Zugriff per App, auch für mehrere Standorte', 'Datenschutzgerecht geplant und dokumentiert'],
+    href: '/videoueberwachung-gewerbe',
   },
   {
-    title: 'Zutrittskontrolle',
-    items: [
-      'Fingerprint, RFID, PIN, App-basiert',
-      'Zeit- und zonenbasierte Berechtigungen',
-      'Protokollierung aller Zutritte',
-      'Besucher-Management',
-      'Integration mit Zeiterfassung',
-    ],
-    link: { label: 'Zutrittskontrolle für Gewerbe →', href: '/zutrittskontrolle-gewerbe' },
+    topic: 'Zutrittskontrolle',
+    img: 'bg-zutritt',
+    h: 'Zutrittskontrolle',
+    p: 'Wer darf wann wohin. Ohne Schlüsselchaos.',
+    li: ['Chip, PIN, Fingerprint oder App', 'Berechtigungen nach Zeit und Bereich', 'Kombinierbar mit der Zeiterfassung'],
+    href: '/zutrittskontrolle-gewerbe',
   },
   {
-    title: 'Zeiterfassung',
-    items: [
-      'Digitale Arbeitszeiterfassung',
-      'Gesetzeskonform nach EuGH-Urteil',
-      'Terminal- oder App-basiert',
-      'Export für Lohnbuchhaltung',
-      'Kombination mit Zutrittskontrolle',
-    ],
-    link: { label: 'Angebot anfragen →', href: '/kontakt' },
+    topic: 'Brandwarnanlage',
+    img: 'bg-feuer',
+    h: 'Brandwarnung',
+    p: 'Frühe Warnung für Büro und Betrieb.',
+    li: ['Brandwarnanlagen nach DIN VDE', 'Regelmäßige Wartung und Prüfung', 'Dokumentation für Ihre Versicherung'],
   },
   {
-    title: 'Brandschutz',
-    items: [
-      'Brandwarnanlagen nach DIN VDE',
-      'Aufschaltung auf Feuerwehr',
-      'Regelmäßige Wartung & Prüfung',
-      'Fluchtwegsicherung',
-      'Dokumentation für Versicherung',
-    ],
-    link: { label: 'Angebot anfragen →', href: '/kontakt' },
+    topic: 'Zeiterfassung',
+    img: 'bg-zeit',
+    h: 'Zeiterfassung',
+    p: 'Arbeitszeit digital und nachvollziehbar erfassen.',
+    li: ['Terminal oder App', 'Export für die Lohnbuchhaltung', 'Zusammen mit der Zutrittskontrolle nutzbar'],
   },
   {
-    title: 'NSL-Anbindung',
-    items: [
-      'Vermittlung an Notruf-/Serviceleitstellen (NSL)',
-      'Technische Anbindung Ihrer Anlage',
-      'Optional: Video-Fernüberwachung',
-      'Reduzierung von Fehlalarmen',
-      'Wartung der Übertragungstechnik durch FT',
-    ],
-    link: { label: 'Angebot anfragen →', href: '/kontakt' },
+    topic: 'NSL-Aufschaltung',
+    img: 'bg-nsl',
+    h: 'Leitstellen-Aufschaltung',
+    p: 'Wenn nachts jemand reagieren muss.',
+    li: ['Vermittlung an eine Notruf- und Serviceleitstelle', 'Technische Anbindung Ihrer Anlage', 'Optional mit Video-Fernüberwachung'],
   },
 ]
 
-/* Service schema for the six disciplines, derived from the same card copy
-   rather than written twice — the first bullet of each card is a real,
-   specific sentence about what the service covers, so it doubles as the
-   Service description. */
-const services = servicesJsonLd(
-  loesungen.map((l) => ({ name: l.title, description: l.items[0], href: l.link.href }))
-)
-
-/* The six disciplines again, as marks on the plan: where on the render each
-   one's hardware actually sits, as a percentage of the picture. flipPop opens a
-   card inward for a mark near the right edge. Positions were read off the plate
-   itself, device by device. */
-const planMarks = {
-  'Alarmanlagen': { at: [45.3, 65.7] },
-  'Videoüberwachung': { at: [88.6, 39.8], flipPop: true },
-  'Zutrittskontrolle': { at: [45.7, 76.3] },
-  'Zeiterfassung': { at: [38.9, 71.5] },
-  'Brandschutz': { at: [58.6, 41.7] },
-  'NSL-Anbindung': { at: [76.6, 35], flipPop: true },
-}
-
-/* The plan takes the shape the Privatkunden page uses, so the six cards are
-   built from the discipline data rather than written out twice. */
-const planSystems = loesungen.map((l) => ({
-  h: l.title,
-  li: l.items,
-  label: l.link.label.replace(' \u2192', ''),
-  href: l.link.href,
-  ...planMarks[l.title],
-}))
-
-/* Each advantage is a picture with its claim under it. The renders are the
-   site's own isometric language — white matte objects on a light ground — so
-   they sit with the plan above rather than reading as stock icons. Decorative
-   by definition: the heading beneath each one says what it shows. */
-const vorteile = [
-  {
-    img: '/vorteil-compliance.webp',
-    h: 'Compliance',
-    p: 'Alle Systeme DSGVO-konform geplant und dokumentiert, wichtig für Versicherungsanforderungen.',
-  },
-  {
-    img: '/vorteil-versicherung.webp',
-    h: 'Versicherungsvorteile',
-    p: 'Bis zu 30% Ersparnis bei der Versicherungsprämie durch zertifizierte Sicherheitstechnik.',
-  },
-  {
-    img: '/vorteil-fernzugriff.webp',
-    h: 'Fernzugriff',
-    p: 'Alle Standorte jederzeit im Blick: per App, Browser oder Leitstelle.',
-  },
-  {
-    img: '/vorteil-skalierbarkeit.webp',
-    h: 'Skalierbarkeit',
-    p: 'Von einem Büro bis zum Multi-Standort-Unternehmen: unsere Systeme wachsen mit.',
-  },
+/* The four promises under the hero. Each has a photographed cutout object
+   (generated, keyed out of a magenta background): public/campaigns/gewerbe. */
+const promises = [
+  { img: 'begehung', w: 700, h2: 679, h: 'Kostenlose Begehung', p: 'Wir sehen uns Ihr Objekt vor Ort an. Unverbindlich.' },
+  { img: 'techniker', w: 700, h2: 671, h: 'Eigene Techniker', p: 'Montage, Test und Einweisung durch unser Team.' },
+  { img: 'systeme', w: 700, h2: 601, h: 'Alles aus einer Hand', p: 'Alarm, Video, Zutritt und Brandwarnung. Ein Ansprechpartner.' },
+  { img: 'mannheim', w: 700, h2: 547, h: 'Betreuung aus Mannheim', p: 'Service und Wartung aus der Hafenbahnstraße.' },
 ]
 
-/* Page-scoped CSS. The opener's ground is the render's own studio grey,
-   sampled off the plate itself (#b8b8b8 across its field), so the picture has
-   no edge to show. That grey is dark enough to cost two things their contrast:
-   the lead at --fg-secondary measures 2.95:1 on it, under AA, and the eyebrow
-   chip's 3.5%-ink fill has nothing to sit against. The lead drops to
-   --ft-ink-grad-end (5.2:1 here) and the chip goes near-solid white. */
-const css = `
-.ft-gewerbe-ground{background:#b8b8b8;overflow-x:clip}
-.ft-gewerbe-ground .ft-hero-lead{color:var(--ft-ink-grad-end)}
-.ft-gewerbe-ground .ft-eyebrow{background:rgba(255,255,255,.74);color:var(--ft-ink-text)}
-.ft-gewerbe-ground .ft-spec,
-.ft-gewerbe-ground .ft-spec svg,
-.ft-gewerbe-ground .ft-quiet-link{color:var(--ft-ink-grad-end)}
-.ft-gewerbe-ground .ft-quiet-link:hover{color:var(--ft-ink-text)}
-/* Keep the interactive building in its own visual row. This is especially
-   important during client-side navigation from Privatkunden, where the image
-   could otherwise paint alongside the incoming hero copy. */
-.ft-gewerbe-ground .ft-plan{clear:both;display:block;margin-top:clamp(5rem,9vw,8rem)}
-/* The ground matches the plate, but the plate carries its own soft floor
-   shadow and that stops dead where the file does — a faint edge all the way
-   round it. Faded out on every side, over the empty margin the building never
-   reaches, so there is nothing left to see. Two gradients intersected: one
-   pair of edges each. */
-.ft-gewerbe-ground .ft-plan-img{
-  -webkit-mask-image:
-    linear-gradient(to right,rgba(0,0,0,0) 0,#000 7%,#000 93%,rgba(0,0,0,0) 100%),
-    linear-gradient(to bottom,rgba(0,0,0,0) 0,#000 6%,#000 94%,rgba(0,0,0,0) 100%);
-  mask-image:
-    linear-gradient(to right,rgba(0,0,0,0) 0,#000 7%,#000 93%,rgba(0,0,0,0) 100%),
-    linear-gradient(to bottom,rgba(0,0,0,0) 0,#000 6%,#000 94%,rgba(0,0,0,0) 100%);
-  -webkit-mask-composite:source-in;
-  mask-composite:intersect;
-}
-/* Ihre Vorteile: a row of tall panels, each holding its claim, with the
-   sentence that qualifies it set underneath as a caption. The panel is the
-   page's own paper-96 on the raised white ground, so it reads as a plane
-   rather than as a bordered card — there is nothing to fence off. */
-.ft-vorteile{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));
-  gap:clamp(1rem,2vw,1.5rem);margin-top:clamp(2.5rem,5vw,3.5rem);
-}
-.ft-vorteil{margin:0;display:flex;flex-direction:column;gap:var(--sp-4)}
-.ft-vorteil-tile{
-  background:var(--ft-paper-96);border-radius:var(--r-xl);
-  aspect-ratio:3 / 4;overflow:hidden;
-}
-.ft-vorteil-tile img{display:block;width:100%;height:100%;object-fit:cover}
-.ft-vorteil-cap{margin:0;display:grid;gap:4px}
-.ft-vorteil-h{margin:0;font:600 var(--t-h4)/1.2 var(--font-display);letter-spacing:-0.004em;color:var(--fg)}
-.ft-vorteil-p{margin:0;font-size:var(--t-body-sm);line-height:1.6;color:var(--fg-secondary)}
-/* A rail on a phone: four tall pictures stacked two-up is most of a screen
-   each, and they are a set to look through rather than a list to read down.
-   Bled to the screen edges so the next one peeks past the gutter. */
-@media(max-width:760px){
-  .ft-vorteile{
-    display:flex;grid-template-columns:none;
-    overflow-x:auto;overflow-y:hidden;
-    scroll-snap-type:x mandatory;scrollbar-width:none;
-    margin-inline:calc(var(--gutter) * -1);
-    padding-inline:var(--gutter);
-    scroll-padding-inline:var(--gutter);
-    gap:var(--sp-4);
-  }
-  .ft-vorteile::-webkit-scrollbar{display:none}
-  .ft-vorteil{flex:0 0 72%;scroll-snap-align:start}
-  /* Inside a rail the cards fade in place — a reveal's vertical offset is
-     scrollable overflow the rail would otherwise have to hide. */
-  .ft-vorteile [data-rev]{transform:none}
+const industries = [
+  ['Büro & Verwaltung', 'Eingänge, Serverraum, Archiv'],
+  ['Lager & Logistik', 'Tore, Rampen, Außengelände'],
+  ['Juwelier & Uhren', 'Vitrinen, Tresor, Schaufenster'],
+  ['Praxis & Kanzlei', 'Empfang, Akten, Medikamente'],
+  ['Gastronomie & Hotel', 'Eingänge, Lager, Kasse'],
+  ['Produktion & Werkstatt', 'Maschinen, Material, Gelände'],
+]
+
+/* "So einfach geht's": one photographed cutout per step (generated, keyed
+   out of a magenta background). */
+const processSteps = [
+  { img: 'step-anfrage', ih: 607, h: 'Anfrage senden', p: 'Formular oder Anruf. Wir melden uns innerhalb von 24 Stunden.' },
+  { img: 'step-begehung', ih: 588, h: 'Kostenlose Begehung', p: 'Wir sehen uns Ihr Objekt an und besprechen, was Sie schützen möchten.' },
+  { img: 'step-montage', ih: 571, h: 'Angebot und Montage', p: 'Sie erhalten ein klares Angebot. Unsere Techniker montieren, testen und weisen Ihr Team ein.' },
+]
+
+function AdviceLink({ label = 'Kostenlose Begehung anfragen' }) {
+  return <a href="#anfrage" className={shared.primary}>{label} <span aria-hidden="true">↗</span></a>
 }
 
-/* Less overhang than the shared rule gives: this plan's rightmost mark is the
-   facade camera at 88.6%, further out than anything on the house, and at the
-   full 122% its ring is cut by the screen edge on a 375px phone. */
-@media(max-width:760px){
-  .ft-gewerbe-ground .ft-plan-frame{width:100%;margin-left:0}
-}
-`
-
-/* ---------------- page ---------------- */
-
-export default function LoesungenGewerbe() {
+function PinIcon() {
   return (
-    <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(breadcrumb)} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(services)} />
-      <style href="loesungen-gewerbe" precedence="default">{css}</style>
+    <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false" fill="currentColor">
+      <path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z" />
+    </svg>
+  )
+}
 
-      {/* 9.1 Hero — the claim first, centred, and the site it protects under
-          it. The Privatkunden page sets its house beside the words; here the
-          building is wide and low, so it reads better full width below them. */}
-      <section className="ft-gewerbe-ground" style={{ padding: 'clamp(4rem,6vw,6.5rem) 0 clamp(3rem,5vw,4.5rem)' }}>
-        <div className="ft-shell">
-          <div className="ft-center" data-rev-group>
-            <p className="ft-eyebrow" data-rev>Gewerbekunden</p>
-            <h1 data-rev style={{ maxWidth: '20ch', marginInline: 'auto' }}>
-              Professionelle Sicherheit für Ihr Unternehmen
-            </h1>
-            <p
-              data-rev
-              className="ft-hero-lead"
-              style={{
-                fontSize: 'var(--t-lead)', lineHeight: 'var(--t-lead-lh)',
-                maxWidth: 680, margin: '1rem auto 1.5rem',
-              }}
-            >
-              Skalierbare Sicherheitslösungen für Büros, Lagerhallen, Einzelhandel und Industrie,
-              DSGVO-konform und versicherungsoptimiert.
-            </p>
-            <TrustMarks data-rev />
-            <div data-rev style={{ display: 'flex', gap: 12, flexWrap: 'wrap', marginTop: '1.75rem' }}>
-              <Button href="/kontakt">{cta.start}</Button>
-            </div>
-            {/* A link, not a second button — the way out to the other audience's
-                page, which is not a second call to action. */}
-            <div data-rev style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginTop: '.85rem' }}>
-              <Link className="ft-quiet-link" href="/loesungen-privat">
-                Für Privatkunden →
-              </Link>
-            </div>
+function PhoneIcon() {
+  return (
+    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z" />
+    </svg>
+  )
+}
+
+function Scene({ src, alt, sizes = '(max-width: 767px) 100vw, 50vw', eager = false, className }) {
+  return <Image quality={90} src={src} alt={alt} width={1536} height={1024} sizes={sizes} className={className} loading={eager ? 'eager' : 'lazy'} fetchPriority={eager ? 'high' : undefined} />
+}
+
+export default function CommercialSolutionsPage() {
+  return (
+    <div className={`${shared.page} ${styles.page}`}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(breadcrumbJsonLd([{ name: 'Startseite', href: '/' }, { name: 'Gewerbekunden', href: route }]))} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(servicesJsonLd(services.map(s => ({ name: `${s.h} für Gewerbe`, description: s.p, href: s.href }))))} />
+
+      <section className={`${shared.hero} ${shared.shell} ${styles.hero}`} aria-labelledby="page-title">
+        <div className={`${shared.heroCopy} ${styles.heroCopy}`}>
+          <p className={styles.place}><span className={styles.placeTag}>Gewerbe</span><span className={styles.placeArea}><PinIcon />Mannheim + 50 km Umkreis</span></p>
+          <h1 id="page-title" tabIndex={-1} className={styles.title}>Sicherheitstechnik für Ihren Betrieb in Mannheim.</h1>
+          <p className={styles.lead}>Alarm, Video, Zutritt und Brandwarnung aus einer Hand. Mit kostenloser Begehung vor Ort und eigenen Technikern.</p>
+          <div id="hero-actions" className={styles.actions}>
+            <a href="#anfrage" className={`${shared.primary} ${styles.cta}`}>Kostenlose Begehung <span aria-hidden="true">↗</span></a>
+            <a href={site.phoneHref} className={styles.call} aria-label={`Anrufen: ${site.phone}`}><PhoneIcon /><span className={styles.callLabel}>Anrufen</span></a>
           </div>
+          <dl className={styles.facts}>
+            <div><dt>Seit 2013</dt><dd>in Mannheim</dd></div>
+            <div><dt>24 h</dt><dd>Rückmeldung</dd></div>
+            <div><dt>Eigene</dt><dd>Techniker</dd></div>
+          </dl>
+        </div>
+        <InquiryForm
+          subject="Sicherheitstechnik für Gewerbe"
+          formName="Landingpage Sicherheitstechnik Gewerbe"
+          defaultMessage="Bitte melden Sie sich für eine kostenlose Begehung vor Ort."
+          heading="Kostenlose Begehung anfragen"
+          intro="Wir melden uns innerhalb von 24 Stunden bei Ihnen."
+          topics={topics}
+        />
+        <figure className={`${shared.heroVisual} ${styles.visual}`}>
+          <Scene src="/campaigns/gewerbe/hero-begehung.webp" alt="Techniker mit Tablet und Betriebsinhaber prüfen bei einer Begehung die Kamera an einer Lagerhalle, daneben der gesicherte Büroeingang" sizes="(max-width: 767px) 100vw, (max-width: 1100px) 55vw, 720px" eager />
+          <figcaption className={styles.rating}>
+            <GoogleLogo size={22} />
+            <span><span className={styles.stars} aria-hidden="true">★★★★★</span><strong>{site.rating.value.replace('.', ',')}</strong> bei Google</span>
+            <small>{site.rating.count} Bewertungen</small>
+          </figcaption>
+          <p className={styles.award}>Plus X Award 2026<strong>Top 100</strong></p>
+        </figure>
+      </section>
 
-          {/* One site, cut open, with the six disciplines marked where their
-              hardware sits. The marks are annotations on a picture the alt text
-              already describes; each card carries the discipline itself. */}
-          <Plan
-            systems={planSystems}
-            src="/loesungen-gewerbe-werk.webp"
-            alt="Isometrischer Schnitt durch ein Gewerbeobjekt mit Lagerhalle und Bürotrakt: Alarmzentrale, Außenkamera, Drehkreuz mit Zutrittsleser, Zeiterfassungsterminal, Brandmelderzentrale und Technikschrank für die NSL-Anbindung."
-          />
+      {/* Moving strip: the promises loop sideways. Two identical halves, each
+          holding the list twice, so the loop is seamless on wide screens too.
+          The second half is hidden from screen readers. */}
+      <section className={styles.ticker} aria-label="Unsere Zusagen">
+        <div className={styles.tickerTrack}>
+          {[0, 1].map(half => (
+            <ul key={half} className={styles.tickerList} aria-hidden={half === 1 || undefined}>
+              {[...promises, ...promises].map((p, i) => (
+                <li key={`${p.img}-${i}`} className={styles.tickerItem}>
+                  <Image quality={90} src={`/campaigns/gewerbe/${p.img}.webp`} alt="" width={p.w} height={p.h2} sizes="80px" />
+                  <span><strong>{p.h}</strong>{p.p}</span>
+                </li>
+              ))}
+            </ul>
+          ))}
         </div>
       </section>
 
-      {/* 9.3 Ihre Vorteile */}
-      {/* No margin above it: the grey opener ends and this section's own white
-          begins, and a gap between them was a strip of page ground showing
-          through as a third colour. */}
-      <section className="ft-section ft-section--raised">
-        <div className="ft-shell">
-          <SectionHead eyebrow="Ihre Vorteile" title="Warum Unternehmen uns vertrauen" />
-          {/* Picture in the panel, the claim under it and the sentence that
-              qualifies it under that — the caption reads as a caption instead
-              of as more card. */}
-          <div data-rev-group className="ft-vorteile">
-            {vorteile.map((v) => (
-              <figure data-rev className="ft-vorteil" key={v.h}>
-                <div className="ft-vorteil-tile">
-                  <img src={v.img} alt="" loading="lazy" decoding="async" />
-                </div>
-                <figcaption className="ft-vorteil-cap">
-                  <p className="ft-vorteil-h">{v.h}</p>
-                  <p className="ft-vorteil-p">{v.p}</p>
-                </figcaption>
-              </figure>
-            ))}
+      <ObjektVideo />
+
+      <section id="leistungen" className={`${shared.section} ${shared.shell}`} aria-labelledby="services-heading">
+        <div className={styles.servicesHead}>
+          <h2 id="services-heading">Was möchten Sie absichern?</h2>
+          <p>Tippen Sie auf ein Thema. Wir tragen es im Formular für Sie ein und planen auch mehrere Systeme zusammen.</p>
+        </div>
+        <ul className={styles.services}>
+          {services.map(s => (
+            <li key={s.h} className={styles.service}>
+              <Image quality={90} src={`/campaigns/gewerbe/${s.img}.webp`} alt="" fill className={styles.serviceBg} sizes="(max-width: 767px) 50vw, (max-width: 1100px) 50vw, 380px" />
+              <h3>{s.h}</h3>
+              <p>{s.p}</p>
+              <div className={styles.serviceActions}>
+                <a href="#anfrage" data-topic={s.topic} className={styles.serviceCta} aria-label={`${s.h} anfragen`}>Anfragen <span aria-hidden="true">↗</span></a>
+                {s.href && <a href={s.href} className={styles.serviceMore}>Details</a>}
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className={shared.tinted} aria-labelledby="industries-heading">
+        <div className={`${shared.section} ${shared.shell} ${styles.industries}`}>
+          <figure className={styles.industriesVisual}>
+            <ObjektStory />
+          </figure>
+          <div>
+            <h2 id="industries-heading">Für Betriebe jeder Größe.</h2>
+            <ul className={styles.industryList}>
+              {industries.map(([name, detail]) => <li key={name}>{name}<span>{detail}</span></li>)}
+            </ul>
           </div>
         </div>
       </section>
 
-      {/* 9.4 Closing CTA panel */}
-      <section className="ft-section">
-        <div className="ft-shell">
-          <div
-            data-rev
-            style={{
-              background: 'var(--bg-card)', border: '1px solid var(--border)',
-              borderRadius: 'var(--r-xl)', padding: 'clamp(2rem,5vw,4rem)',
-              display: 'flex', flexWrap: 'wrap', gap: '1.5rem',
-              alignItems: 'center', justifyContent: 'space-between',
-            }}
-          >
-            <div style={{ maxWidth: 560 }}>
-              <h3 style={{ marginBottom: '.4em' }}>Individuelle Gewerbelösung anfragen</h3>
-              <p style={{ margin: 0, color: 'var(--fg-secondary)' }}>
-                Wir erstellen Ihnen ein maßgeschneidertes Sicherheitskonzept für Ihr Unternehmen.
-              </p>
-            </div>
-            <Button href="/kontakt">Angebot anfragen</Button>
+      <section className={`${shared.section} ${shared.shell} ${styles.process}`} aria-labelledby="process-heading">
+        <div className={styles.processHead}>
+          <h2 id="process-heading">So einfach geht’s.</h2>
+          <p>Drei Schritte bis zur fertigen Anlage. Ein Ansprechpartner von der Anfrage bis zur Einweisung.</p>
+        </div>
+        <ol className={styles.processSteps}>
+          {processSteps.map((step, i) => (
+            <li key={step.h} className={styles.processStep}>
+              <div className={styles.processArt}>
+                <Image quality={90} src={`/campaigns/gewerbe/${step.img}.webp`} alt="" width={640} height={step.ih} sizes="(max-width: 767px) 110px, 260px" />
+              </div>
+              <div className={styles.processText}>
+                <span className={styles.processNo}>Schritt {i + 1}</span>
+                <h3>{step.h}</h3>
+                <p>{step.p}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+        <div className={styles.processCta}><AdviceLink /></div>
+      </section>
+
+      <section className={shared.tinted} aria-labelledby="trust-heading">
+        <div className={`${shared.section} ${shared.shell}`}>
+          <div className={styles.trustHead}>
+            <h2 id="trust-heading">Ein Fachbetrieb aus der Region.</h2>
+            <p>Gut bewertet, unabhängig ausgezeichnet und seit 2013 für Betriebe in Mannheim und Rhein-Neckar im Einsatz.</p>
+          </div>
+          <div className={styles.trustGrid}>
+            <article className={`${styles.tCard} ${styles.tGoogle}`}>
+              <span className={styles.tGoogleMark} aria-hidden="true"><GoogleLogo size={340} /></span>
+              <p className={styles.tSource}><GoogleLogo size={26} /><span>Google Bewertungen</span></p>
+              <div className={styles.tScoreRow}>
+                <strong className={styles.tScore}>{site.rating.value.replace('.', ',')}</strong>
+                <span className={styles.tStars} role="img" aria-label={`${site.rating.value.replace('.', ',')} von 5 Sternen`}>★★★★★</span>
+              </div>
+              <h3>Aus {site.rating.count} Bewertungen</h3>
+              <p>Kunden aus Mannheim und der Region bewerten unsere Beratung, Montage und den Service.</p>
+            </article>
+            <article className={`${styles.tCard} ${styles.tSeal}`}>
+              <div className={styles.tSealArt}><Image quality={90} src="/plus-x-award-2026.webp" alt="Siegel Plus X Award: Top 100 Sicherheitstechnikfirmen Deutschlands, ausgezeichnet 2026" width={680} height={1080} sizes="(max-width: 767px) 30vw, 150px" /></div>
+              <h3>Plus X Award 2026</h3>
+              <p>Eine der Top 100 Sicherheitstechnikfirmen Deutschlands.</p>
+            </article>
+            <article className={`${styles.tCard} ${styles.tSeal}`}>
+              <div className={styles.tSealArt}><Image quality={90} src="/campaigns/gewerbe/dipmb-2024.webp" alt="Siegel des Deutschen Instituts für Produkt und Marktbewertung: Hohe Kundenzufriedenheit 2024, Handwerksbetriebe Deutschlands" width={778} height={1080} sizes="(max-width: 767px) 30vw, 150px" /></div>
+              <h3>Hohe Kundenzufriedenheit 2024</h3>
+              <p>Ausgezeichnet vom Deutschen Institut für Produkt und Marktbewertung.</p>
+            </article>
+            <article className={`${styles.tCard} ${styles.tSince}`}>
+              <Image quality={90} className={styles.tBg} src="/campaigns/gewerbe/wasserturm.webp" alt="" width={700} height={693} sizes="260px" />
+              <strong className={styles.tBig}>Seit 2013</strong>
+              <p>Sicherheitstechnik für Betriebe in Mannheim und im Umkreis von 50 km.</p>
+            </article>
+            <article className={`${styles.tCard} ${styles.tBrand}`}>
+              <span className={styles.tBgPair} aria-hidden="true">
+                <Image quality={90} src="/fb-8a-pro-main.webp" alt="" width={600} height={600} sizes="200px" />
+                <Image quality={90} src="/fc-6z-mini-main.webp" alt="" width={2000} height={2000} sizes="160px" />
+              </span>
+              <strong className={styles.tBig}>FTronics</strong>
+              <p>Eigene Kameramarke. Planung, Montage und Service aus einer Hand.</p>
+            </article>
           </div>
         </div>
       </section>
-    </>
+
+      <section className={`${shared.shell} ${styles.ctaSection}`} aria-labelledby="final-heading">
+        <div className={styles.ctaPanel}>
+          <div className={styles.ctaVisual} aria-hidden="true">
+            <Image quality={90} src="/campaigns/gewerbe/hero.webp" alt="" width={1536} height={1024} sizes="(max-width: 767px) 100vw, 640px" />
+          </div>
+          <div className={styles.ctaCopy}>
+            <p className={styles.ctaKicker}>Kostenlose Begehung</p>
+            <h2 id="final-heading">Sicherheit für Ihren Betrieb beginnt mit einer Begehung.</h2>
+            <ul className={styles.ctaList}>
+              <li>Unverbindlich und kostenlos vor Ort</li>
+              <li>Rückmeldung innerhalb von 24 Stunden</li>
+              <li>Eigene Techniker aus Mannheim</li>
+            </ul>
+            <div id="final-actions" className={styles.ctaActions}>
+              <a href="#anfrage" className={`${shared.primary} ${styles.ctaPrimary}`}>Begehung anfragen <span aria-hidden="true">↗</span></a>
+              <a href={site.phoneHref} className={styles.ctaCall}><PhoneIcon />{site.phone}</a>
+            </div>
+            <div className={styles.ctaMeta}>
+              <span className={styles.ctaRating}><GoogleLogo size={18} /><b>{site.rating.value.replace('.', ',')}</b><span className={styles.ctaStars} aria-hidden="true">★★★★★</span>{site.rating.count} Bewertungen</span>
+              <address>{site.street}, {site.postalCode} {site.city}</address>
+            </div>
+          </div>
+        </div>
+      </section>
+      <MobileContact primaryLabel="Kostenlose Begehung" />
+    </div>
   )
 }

@@ -1,11 +1,14 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { Button, CtaFlatlay } from '@/components/ui'
 import { jsonLd, breadcrumbJsonLd, site } from '@/lib/site'
-import { CtaAnfrageForm } from '../CtaAnfrageForm'
-import { WhatsAppButton } from '@/components/WhatsAppButton'
 import { GoogleLogo } from '@/components/GoogleLogo'
-import { getAllPosts, headingId } from '@/lib/ratgeber-posts'
+import { getAllPosts } from '@/lib/ratgeber-posts'
+import styles from './page.module.css'
+import { PostCard, tagFor, fmtStamp } from './PostCard'
+import { RatgeberContact, PhoneIcon } from './RatgeberContact'
+// The dark advice panel is the same one the Gewerbe landing pages close with.
+import landing from '../loesungen-gewerbe/page.module.css'
+import shared from '../videoueberwachung-gewerbe/page.module.css'
 
 export const metadata = {
   title: 'Ratgeber Sicherheitstechnik',
@@ -14,64 +17,45 @@ export const metadata = {
   alternates: { canonical: '/ratgeber' },
 }
 
-const categoryOrder = [
-  'Alarmanlagen & Einbruchschutz',
-  'Videoüberwachung',
-  'Zutrittskontrolle',
-  'Brandschutz',
-  'Recht & Datenschutz',
-  'Sicherheitstechnik',
-]
+/* The Ratgeber overview, built like the nüll. blog overview: a centred
+   intro, one curated article as a wide card, then every other article in a
+   three-column grid, newest first. A consultation panel sits after the first
+   six articles, so readers meet it before they scroll the whole archive. */
 
-const categoryIntro = {
-  'Alarmanlagen & Einbruchschutz': 'Planung, Kosten, Normklassen, Aufschaltung und Wartung von Einbruchmeldeanlagen.',
-  'Videoüberwachung': 'Kameratypen, KI-Erkennung, Kosten und Datenschutz für Gelände, Lager und Baustelle.',
-  'Zutrittskontrolle': 'Chip statt Schlüssel, Zeiterfassung, Sprechanlagen und Zufahrten sauber gelöst.',
-  'Brandschutz': 'Pflichten, Fristen und die richtige Technik für Büro, Halle und Betrieb.',
-  'Recht & Datenschutz': 'DSGVO, Speicherfristen und Betriebsrat: was bei Sicherheitstechnik gilt.',
-  'Sicherheitstechnik': 'Region, Statistik, Sicherheitskonzept und die Wahl des richtigen Partners.',
-}
+const FEATURED_SLUG = 'sicherheitskonzept-unternehmen-checkliste'
+const FIRST_ROWS = 6
 
-function shorten(text, max = 150) {
-  return text.length > max ? `${text.slice(0, max - 3).replace(/\s+\S*$/, '')} …` : text
-}
+// Most recently published or updated first, so fresh work leads the page.
+const byLatest = (a, b) => (b.updated || b.date).localeCompare(a.updated || a.date) || b.date.localeCompare(a.date)
 
-function TeaserCard({ a, priority }) {
+function ArrowRight() {
   return (
-    <Link href={a.path} className="ft-rg-card">
-      <span className="ft-rg-card-img">
-        <Image
-          src={a.image.src}
-          alt={a.image.alt}
-          width={a.image.width}
-          height={a.image.height}
-          sizes="(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 360px"
-          priority={priority}
-        />
-      </span>
-      <span className="ft-rg-card-body">
-        <span className="ft-rg-meta">{a.readingMinutes} Min. Lesezeit</span>
-        <span className="ft-rg-card-title">{a.title}</span>
-        <span className="ft-rg-card-text">{shorten(a.excerpt)}</span>
-        <span className="ft-rg-card-more">Weiterlesen →</span>
-      </span>
-    </Link>
+    <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M5 12h14M13 6l6 6-6 6" />
+    </svg>
   )
 }
 
-/* ---------------- page ---------------- */
+function PostGrid({ posts, priorityCount = 0 }) {
+  return (
+    <div className={styles.grid} data-rev-group>
+      {posts.map((post, i) => (
+        <div key={post.slug} data-rev>
+          <PostCard post={post} priority={i < priorityCount} />
+        </div>
+      ))}
+    </div>
+  )
+}
 
 export default function Ratgeber() {
-  const articles = getAllPosts()
-  const groups = categoryOrder
-    .map((name) => ({ name, id: headingId(name), posts: articles.filter((a) => a.category === name) }))
-    .filter((g) => g.posts.length)
-  const other = articles.filter((a) => !categoryOrder.includes(a.category))
-  if (other.length) groups.push({ name: 'Weitere Themen', id: 'weitere-themen', posts: other })
-  const featured = articles.find((a) => a.slug === 'sicherheitskonzept-unternehmen-checkliste') || articles[0]
+  const all = [...getAllPosts()].sort(byLatest)
+  // The featured card is curated (the security-concept checklist); the rest run by latest publish or update.
+  const featured = all.find((p) => p.slug === FEATURED_SLUG) || all[0]
+  const rest = all.filter((p) => p !== featured)
 
   return (
-    <>
+    <div className={styles.page}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={jsonLd(
@@ -82,96 +66,75 @@ export default function Ratgeber() {
         )}
       />
 
-      <section className="ft-rg-hero">
-        <div className="ft-shell ft-rg-hero-grid">
-          <div className="ft-rg-hero-copy">
-            <p className="ft-eyebrow">Wissen &amp; Ratgeber</p>
-            <h1>Sicherheit beginnt mit Wissen</h1>
-            <p className="ft-rg-lead">
-              Fachartikel für Betriebe rund um Mannheim: Einbruchschutz, Videoüberwachung,
-              Zutrittskontrolle und Brandschutz. Geschrieben von dem Team, das diese Anlagen seit
-              2013 plant, installiert und wartet.
+      <section className={styles.top}>
+        <div className={styles.shell}>
+          <header className={styles.intro}>
+            <p className={styles.eyebrow}>Ratgeber</p>
+            <h1 className={styles.title}>Sicherheit beginnt mit Wissen<span>.</span></h1>
+            <p className={styles.lead}>
+              Was wir über Einbruchschutz, Videoüberwachung, Zutrittskontrolle und Brandschutz wissen. Für Betriebe rund um Mannheim, verständlich erklärt.
             </p>
-            <ul className="ft-rg-stats">
-              <li><strong>{articles.length}</strong> Fachartikel</li>
-              <li><strong>{groups.length}</strong> Themen</li>
-              <li className="ft-rg-stat-google"><GoogleLogo size={17} /><span><strong>5,0&nbsp;★</strong> bei Google</span></li>
-            </ul>
-          </div>
-          <Link href={featured.path} className="ft-rg-featured">
-            <span className="ft-rg-featured-img">
-              <Image
-                src={featured.image.src}
-                alt={featured.image.alt}
-                width={featured.image.width}
-                height={featured.image.height}
-                sizes="(max-width: 900px) 100vw, 560px"
-                priority
-              />
-            </span>
-            <span className="ft-rg-featured-body">
-              <span className="ft-rg-meta">Empfohlen · {featured.readingMinutes} Min.</span>
-              <span className="ft-rg-featured-title">{featured.title}</span>
-              <span className="ft-rg-card-text">{shorten(featured.excerpt, 170)}</span>
-            </span>
-          </Link>
+            <p className={styles.proof}>
+              <span>{all.length} Fachartikel</span>
+              <span className={styles.proofDot} aria-hidden="true" />
+              <span className={styles.proofGoogle}><GoogleLogo size={16} />{site.rating.value.replace('.', ',')} bei Google</span>
+              <span className={styles.proofDot} aria-hidden="true" />
+              <span>Seit 2013 in Mannheim</span>
+            </p>
+          </header>
+
+          {featured && (
+            <Link href={featured.path} className={styles.featured}>
+              <span className={styles.featuredImg}>
+                <Image src={featured.image.src} alt="" width={featured.image.width} height={featured.image.height} sizes="(max-width: 1024px) 100vw, 720px" quality={90} priority />
+              </span>
+              <span className={styles.featuredBody}>
+                <span className={styles.tag}>Empfohlen · {tagFor[featured.category] || featured.category}</span>
+                <span className={styles.featuredTitle}>{featured.title}</span>
+                <span className={styles.featuredText}>{featured.excerpt}</span>
+                <span className={styles.cardMeta}>{fmtStamp(featured)} · {featured.readingMinutes} Min. Lesezeit</span>
+                <span className={styles.featuredButton}>Artikel lesen <ArrowRight /></span>
+              </span>
+            </Link>
+          )}
+
+          <PostGrid posts={rest.slice(0, FIRST_ROWS)} priorityCount={3} />
         </div>
       </section>
 
-      <nav className="ft-rg-topics" aria-label="Themen">
-        <div className="ft-shell ft-rg-topics-row">
-          {groups.map((g) => (
-            <a key={g.id} href={`#${g.id}`}>
-              {g.name}<span>{g.posts.length}</span>
-            </a>
-          ))}
-        </div>
-      </nav>
-
-      <div className="ft-shell ft-rg-sections">
-        {groups.map((g, gi) => (
-          <section key={g.id} id={g.id} className="ft-rg-section" aria-labelledby={`${g.id}-title`}>
-            <header className="ft-rg-section-head">
-              <h2 id={`${g.id}-title`}>{g.name}</h2>
-              <p>{categoryIntro[g.name] || ''}</p>
-            </header>
-            <div className="ft-rg-grid">
-              {g.posts.map((a, index) => (
-                <TeaserCard key={a.slug} a={a} priority={gi === 0 && index < 3} />
-              ))}
+      {/* Consultation after the first articles, before the archive. */}
+      <section className={`${landing.page} ${styles.advice}`} aria-labelledby="advice-heading">
+        <div className={styles.shell}>
+          <div className={landing.ctaPanel}>
+            <div className={`${landing.ctaVisual} ${styles.adviceVisual}`} aria-hidden="true">
+              <Image src="/campaigns/gewerbe/hero-begehung.webp" alt="" width={1536} height={1024} quality={90} sizes="(max-width: 767px) 100vw, 760px" />
             </div>
-          </section>
-        ))}
-      </div>
-
-      {/* 15.3 Closing CTA */}
-      <section style={{ padding: '0 0 clamp(5rem,7vw,8rem)' }}>
-        <div className="ft-shell">
-          <div
-            data-rev
-            style={{
-              background: 'var(--bg-card)', border: '1px solid var(--border)',
-              borderRadius: 'var(--r-xl)', padding: 'clamp(2rem,5vw,4rem)',
-              display: 'flex', flexWrap: 'wrap', gap: '1.5rem',
-              alignItems: 'center', justifyContent: 'space-between',
-            }}
-          >
-            <div style={{ maxWidth: 560 }}>
-              <h3 style={{ marginBottom: '.4em' }}>Bleiben Sie informiert</h3>
-              <p style={{ margin: 0, color: 'var(--fg-secondary)' }}>
-                Sie haben Fragen zu einem unserer Themen oder wünschen eine persönliche Beratung?
-                Unser Expertenteam steht Ihnen jederzeit zur Verfügung.
-              </p>
-              <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', marginTop: '1.5rem' }}>
-                <Button href={site.phoneHref}>{site.phone}</Button>
-                <WhatsAppButton />
+            <div className={landing.ctaCopy}>
+              <p className={landing.ctaKicker}>Kostenlose Begehung</p>
+              <h2 id="advice-heading">Lieber gleich vor Ort klären?</h2>
+              <ul className={landing.ctaList}>
+                <li>Wir sehen uns Ihre Zugänge und Räume an</li>
+                <li>Rückmeldung innerhalb von 24 Stunden</li>
+                <li>Eigene Techniker aus Mannheim</li>
+              </ul>
+              <div className={landing.ctaActions}>
+                <Link href="/kontakt" className={`${shared.primary} ${landing.ctaPrimary}`}>Beratung anfragen <span aria-hidden="true">↗</span></Link>
+                <a href={site.phoneHref} className={landing.ctaCall}><PhoneIcon />{site.phone}</a>
               </div>
             </div>
-            <CtaAnfrageForm />
           </div>
         </div>
-        <CtaFlatlay />
       </section>
-    </>
+
+      {rest.length > FIRST_ROWS && (
+        <section className={styles.archive} aria-label="Weitere Artikel">
+          <div className={styles.shell}>
+            <PostGrid posts={rest.slice(FIRST_ROWS)} />
+          </div>
+        </section>
+      )}
+
+      <RatgeberContact />
+    </div>
   )
 }

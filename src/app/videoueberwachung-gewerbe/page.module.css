@@ -35,9 +35,17 @@
 .fields textarea{resize:vertical;min-height:90px}
 .fields input:focus-visible,.fields select:focus-visible,.fields textarea:focus-visible{outline:2px solid var(--ft-red-brand);outline-offset:2px}
 .extraFields{font-size:12px;padding:3px 0}
-.extraFields summary{cursor:pointer;min-height:36px;align-content:center}
-.extraFields summary span{color:var(--landing-muted)}
-.extraFields[open]{padding-bottom:5px}
+.extraToggle{display:flex;align-items:center;gap:8px;width:100%;min-height:36px;padding:0;border:0;background:none;color:var(--landing-text);font:500 12px/1.4 var(--font-ui);text-align:left;cursor:pointer}
+.extraToggle span{color:var(--landing-muted);font-weight:400}
+.extraToggle svg{flex-shrink:0;color:var(--landing-muted);transition:transform .4s cubic-bezier(.22,1,.36,1)}
+.extraToggle:focus-visible{outline:2px solid var(--ft-red-brand);outline-offset:2px;border-radius:4px}
+.extraFields[data-open] .extraToggle svg{transform:rotate(90deg)}
+/* Height animates through the grid row (0fr to 1fr); the fields fade and slide in on top. */
+.extraBody{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.22,1,.36,1)}
+.extraFields[data-open] .extraBody{grid-template-rows:1fr}
+.extraInner{min-height:0;overflow:hidden;margin-inline:-4px}
+.extraContent{padding:0 4px 6px;opacity:0;transform:translateY(-8px);transition:opacity .25s ease,transform .45s cubic-bezier(.22,1,.36,1)}
+.extraFields[data-open] .extraContent{opacity:1;transform:none;transition-delay:.05s}
 .extraFields label{margin-top:12px}
 .formPanel :global(.ft-form-privacy-notice){font-size:11px;line-height:1.6;color:var(--landing-muted);margin:12px 0 16px}
 .formPanel :global(.ft-form-privacy-notice a){text-decoration:underline;text-underline-offset:2px}
@@ -56,6 +64,7 @@
 .sectionLead{font-size:17px;max-width:63ch;margin:20px 0 36px}
 .properties{display:grid;grid-template-columns:1fr 1fr;gap:28px}
 .property img{display:block;width:100%;height:auto;border-radius:20px;background:var(--landing-surface)}
+.property .propertyStory{background:var(--landing-surface)}
 .property>div{padding:24px 4px 0}
 .property h3{margin-bottom:12px}
 .property p{font-size:15px;max-width:51ch;margin-bottom:14px}
@@ -74,7 +83,13 @@
 .productSection{padding-bottom:66px;overflow:hidden}
 .productSection .sectionLead{margin-bottom:12px}
 .productRail{--bg-card:var(--landing-raised);--fg:var(--landing-text);--border:var(--landing-border)}
-.productRail :global(.ft-gallery){gap:24px}
+/* The product rail runs edge to edge: cards start and end one gutter from
+   the screen edge instead of at the content column, with the heading centred
+   above them. */
+.productHead{text-align:center}
+.productHead>*{margin-inline:auto}
+.productRail :global(.ft-gallery){gap:20px;padding-inline:28px;scroll-padding-inline:28px}
+.productRail :global(.ft-paddle-row){padding-inline:28px}
 .productRail :global(.ft-paddle){width:46px;height:46px;flex-shrink:0;background:var(--landing-raised);color:var(--landing-text)}
 .productCard{display:flex;flex-direction:column;background:var(--landing-surface);padding:28px;border-radius:20px;text-decoration:none;color:var(--landing-text);transition:box-shadow .2s}
 .productCard:hover{color:var(--landing-text);box-shadow:inset 0 0 0 1px var(--landing-border)}
@@ -127,6 +142,11 @@
 :global(body):has(.page) :global(.ft-consent-kicker){color:var(--ft-red-brand-hover)!important}
 @media(min-width:768px) and (max-width:1100px){.hero{grid-template-columns:minmax(0,1fr) 350px;column-gap:30px;padding-top:45px}.hero h1{font-size:48px}.heroActions{gap:10px}.formPanel{padding:23px}.faqLayout{gap:45px}.assurances>div{gap:16px}.assurances span{font-size:12px}.nightVisual{padding:28px}.benefitCard{padding:20px}.installSection{gap:35px}.quoteCopy{padding:35px;max-width:55%}}
 @media(max-width:767px){
+  .desktopOnly{display:none}
+  /* CTA photo on phones: zoomed into the entrance with the camera over the
+     door, instead of the whole facade with a mostly empty wall. */
+  .ctaZoom{height:250px;overflow:hidden}
+  .ctaZoom img{position:absolute;right:-6%;top:-38px;width:auto!important;height:430px!important;max-width:none}
   .shell{padding-inline:20px}.page h2{font-size:29px;letter-spacing:-.03em;line-height:1.15}.page h3{font-size:21px}
   .hero{display:flex;flex-direction:column;padding-top:28px;padding-bottom:28px;gap:0}.heroCopy{width:100%}.eyebrow{font-size:11px;letter-spacing:0;margin-bottom:14px}
   .hero h1{font-size:clamp(29px,8.6vw,40px);max-width:21ch;margin-bottom:16px;line-height:1.08;scroll-margin-top:90px}.lead{font-size:16px;max-width:40ch;margin-bottom:22px}
@@ -137,17 +157,32 @@
   .formPanel :global(.ft-form-privacy-notice){font-size:12px}.formNote{font-size:12px}.formPanel .primary{min-height:50px}
   .assurances>div{grid-template-columns:1fr 1fr;gap:12px;padding-block:18px}.assurances span{font-size:12px;gap:7px;align-items:flex-start}.assurances span:nth-child(2),.assurances span:nth-child(3){display:none}
   .section{padding-top:44px;padding-bottom:44px}.sectionLead{font-size:15px;margin:16px 0 24px}
-  .propertySection .sectionLead{display:none}.properties{grid-template-columns:1fr;gap:28px;margin:24px -20px 0}.property>img{border-radius:0}.property>div{padding:18px 20px 0}.property h3{font-size:19px;margin-bottom:7px}.property p{font-size:14px;margin:0}
-  .benefitGrid{display:block}.nightVisual{display:block;min-height:0;margin-inline:-20px;padding:0;background:var(--landing-raised);border-radius:0;isolation:auto}.nightVisual::after{display:none}.nightPicture{position:static;height:auto;object-position:center}.nightVisual>div{padding:22px 20px}.page .nightVisual h3{font-size:25px;color:var(--landing-text);line-height:1.16}.nightVisual p{font-size:14px;color:var(--landing-muted);margin-top:12px}
-  .benefitCard{padding:22px 0 0;background:none;border-radius:0}.benefitCard>img{display:none}.benefitCard h3{font-size:20px;margin:0 0 7px}.benefitCard p{font-size:14px;max-width:none}
+  .propertySection .sectionLead{display:none}.properties{grid-template-columns:1fr;gap:28px;margin:24px -20px 0}.property>img,.property .propertyStory{border-radius:0}.propertySection>h2{text-align:center}.property>div{padding:18px 20px 0}.property h3{font-size:19px;margin-bottom:7px}.property p{font-size:14px;margin:0}
+  /* "Was kann Ihre Anlage im Alltag?" on phones: centred heading, the night
+     photo as a dark card with the text on it, and the two product cards as
+     rows with their product photo. */
+  .systemSection>h2,.systemSection>.sectionLead{text-align:center;margin-inline:auto}
+  .benefitGrid{display:grid;grid-template-columns:1fr;gap:12px}
+  .nightVisual{display:flex;min-height:440px;margin:0;padding:24px 22px;border-radius:22px}
+  .nightPicture{object-position:64% center}
+  .nightVisual::after{background:linear-gradient(0deg,rgba(9,14,20,.95),rgba(9,14,20,.35) 55%,rgba(9,14,20,0) 80%)}
+  .page .nightVisual h3{font-size:27px;line-height:1.12}
+  .nightVisual p{font-size:14.5px;margin-top:12px}
+  .benefitCard{display:grid;grid-template-columns:96px minmax(0,1fr);column-gap:16px;align-items:center;padding:16px 18px 16px 14px;border-radius:20px}
+  .benefitCard>img{width:96px;height:96px}
+  .benefitCard h3{font-size:18px;margin:0 0 5px}
+  .benefitCard p{font-size:13.5px;line-height:1.5;max-width:none}
   .productSection{padding-bottom:44px}.productSection .eyebrow{font-size:12px}.productRail :global(.ft-gallery){gap:16px;scroll-padding-left:20px;padding-left:20px;padding-right:20px}.productRail :global(.ft-paddle-row){padding-inline:20px}.productCard{padding:22px}.productImage{height:165px;margin-block:8px}.productInfo h3{font-size:24px}.productPurpose{font-size:12px!important}.productInfo p{margin-bottom:14px}
   .installSection{grid-template-columns:1fr;gap:24px;padding-top:0;padding-bottom:44px}.installVisual{margin-inline:-20px}.installVisual img{height:auto;aspect-ratio:3/2;object-position:center;border-radius:0}.installCopy h2{font-size:29px;max-width:19ch}.installSteps{margin-block:24px;gap:20px}.installSteps h3{font-size:19px}.installSteps p{font-size:14px}
   .quoteSection{padding-bottom:44px}.quoteVisual{display:block;min-height:0}.quoteVisual>img,.quoteVisual::after{display:none}.quoteCopy{padding:28px;max-width:100%}.quoteCopy h2{font-size:29px;max-width:15ch}.quoteCopy p{font-size:15px;margin:16px 0 24px}
   .faqLayout{grid-template-columns:1fr;gap:24px}.faqLayout h2{margin-bottom:12px}.faqs summary{font-size:15px;padding-block:19px;gap:20px}.faqs details p{font-size:15px;padding-right:12px}.faqProduct{display:none}.faqLayout>div>p{font-size:14px;margin-bottom:4px}.faqLayout .phoneLink{font-size:23px;margin:8px 0}.faqLayout .small{font-size:12px}
   .finalScene{min-height:0;background:var(--landing-raised)}.finalScene>img,.finalScene::after{display:none}.finalContent{padding-block:44px}.finalContent h2{font-size:32px;max-width:15ch}.finalActions{align-items:flex-start;flex-direction:column;gap:8px;margin-top:24px}.finalContent address{margin-top:18px;font-size:15px}
-  /* Body portal follows the visual viewport, including Safari toolbar changes. */
-  .mobileContact{position:absolute;top:0;left:0;right:0;transform:translate3d(0,calc(var(--contact-bottom, 0px) - 100%),0);z-index:40;display:grid;grid-template-columns:.8fr 1.2fr;gap:12px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:var(--landing-raised);border-top:1px solid var(--landing-border)}
-  .mobileContact[hidden]{display:none}.mobileContact>a{display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:13px;font-weight:600;min-height:46px}.mobileContact .primary{padding:10px 14px;gap:10px}
+  /* Floating glass bar, pinned by CSS. Slides up when shown, down when hidden. */
+  .mobileContact{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:40;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px;padding:6px;border-radius:999px;background:rgba(255,255,255,.82);-webkit-backdrop-filter:blur(18px) saturate(1.6);backdrop-filter:blur(18px) saturate(1.6);box-shadow:0 0 0 1px rgba(29,29,31,.07),0 18px 40px rgba(15,23,42,.18);transform:translate3d(0,calc(100% + 28px),0);opacity:0;pointer-events:none;transition:transform .45s cubic-bezier(.22,1,.36,1),opacity .3s ease;will-change:transform}
+  .mobileContact[data-visible]{transform:none;opacity:1;pointer-events:auto}
+  .mobileCall{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 18px 0 16px;border-radius:999px;background:var(--landing-raised);box-shadow:inset 0 0 0 1px rgba(29,29,31,.1);color:var(--landing-text)!important;font:600 14px/1 var(--font-ui);text-decoration:none}
+  .mobileCall svg{color:var(--ft-red-brand)}
+  .mobileContact .mobilePrimary{min-height:50px;padding:0 20px;justify-content:space-between;gap:10px;font-size:14px}
   :global(body:has(.ft-consent-banner)) .mobileContact,:global(body:has(.ft-consent-overlay)) .mobileContact{display:none}
 }
-@media(prefers-reduced-motion:reduce){.primary{transition:none}.primary:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){.mobileContact{transition:opacity .2s}.primary{transition:none}.primary:hover{transform:none}.extraBody,.extraContent,.extraToggle svg{transition:none}}

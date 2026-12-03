@@ -7,15 +7,16 @@ primary_keyword: alarmanlage wartung
 secondary_keywords: [wartung einbruchmeldeanlage, wartungsvertrag alarmanlage, alarmanlage wartung pflicht, alarmanlage prüfen lassen]
 intent: commercial
 languages: [de]
-title_tag: Alarmanlage warten lassen: Pflicht, Intervall, Umfang
-meta_description: Wie oft muss eine Alarmanlage im Betrieb gewartet werden? Was Versicherung und DIN VDE 0833 verlangen, was zur Wartung gehört und was im Vertrag steht.
+title_tag: Wartung Einbruchmeldeanlage: Pflicht, Intervall, Umfang
+meta_description: Wie oft muss eine Alarmanlage bzw. Einbruchmeldeanlage im Betrieb gewartet werden? Was Versicherung und DIN VDE 0833 verlangen, was zur Wartung gehört und was im Vertrag steht.
 author: Redaktion FT Sicherheitstechnik
 category: Alarmanlagen & Einbruchschutz
+updated: 2026-12-03
 image: /ratgeber/alarmanlage-wartung-gewerbe.webp
 image_alt: Techniker tauscht die Batterie eines Funkmelders, daneben Prüfliste und Messgerät
 ---
 
-# Alarmanlage warten lassen: Wie oft, was gehört dazu und wann ist es Pflicht?
+# Alarmanlage und Einbruchmeldeanlage warten lassen: Wie oft, was gehört dazu und wann ist es Pflicht?
 
 **Kurz gesagt:** Eine gewerbliche Einbruchmeldeanlage sollte **mindestens einmal im Jahr** von einer Fachfirma gewartet werden. Bei Anlagen nach **DIN VDE 0833** oder **VdS** und bei Anlagen, die die **Versicherung** verlangt, ist das in der Regel vorgeschrieben. Die Wartung prüft jeden Melder, die Zentrale, den Notstrom, die Übertragungswege und die Signalgeber, dokumentiert alles und passt die Anlage an bauliche Änderungen an. Ohne Nachweis riskieren Sie im Schadensfall Ärger mit dem Versicherer.
 
@@ -28,6 +29,8 @@ Für viele Betriebe ja, auch wenn kein Gesetz sie direkt vorschreibt. Die Pflich
 - **Herstellervorgaben:** Viele Hersteller knüpfen Gewährleistung und Updates an fachgerechte Wartung.
 
 Und ganz praktisch: Eine Anlage, die drei Jahre nicht geprüft wurde, hat oft schwache Batterien, verstellte Melder und einen Übertragungsweg, der seit dem Wechsel des Internetanbieters nicht mehr funktioniert.
+
+[SCENE: /ratgeber/scenes/police.webp | hell | Versicherung | Ohne Wartungsnachweis wird es im Schadensfall eng. | Fordert die Police eine Anlage, verlangt sie fast immer auch deren regelmäßige Wartung durch eine Fachfirma.]
 
 ## Was in eine gute Wartung gehört
 
@@ -56,6 +59,8 @@ Zwischen den Wartungen sollten Sie selbst ein Auge auf die Anlage haben:
 
 > **Praxis-Tipp:** Legen Sie fest, wer im Betrieb für die Alarmanlage verantwortlich ist, und tragen Sie Auffälligkeiten in ein einfaches Betriebsbuch ein. Bei der nächsten Wartung spart das Suchzeit – und im Schadensfall zeigt es, dass Sie sich gekümmert haben.
 
+[SCENE: /campaigns/alarm-gewerbe/a-app.webp | dunkel | Zwischendurch | Störungen sieht man zuerst in der App. | Schwache Batterien, verdeckte Melder, ein gestörter Übertragungsweg: Ein kurzer Blick pro Woche reicht.]
+
 ## Der Wartungsvertrag: was drinstehen sollte
 
 Ein guter Wartungsvertrag regelt:
@@ -68,6 +73,8 @@ Ein guter Wartungsvertrag regelt:
 6. **Dokumentation:** Prüfprotokoll nach jeder Wartung
 
 Wir erinnern unsere Wartungskunden rechtzeitig an fällige Termine und passen die Anlage an, wenn sich im Betrieb etwas ändert.
+
+[SCENE: /ratgeber/scenes/messgeraet.webp | hell | Wartung | Einmal im Jahr wird jeder Melder ausgelöst. | Dazu Notstrom unter Last, jeder Übertragungsweg, die Sirene und ein Protokoll für Ihre Versicherung.]
 
 ## Fremde Anlage übernehmen: geht das?
 
@@ -86,6 +93,8 @@ Bei sehr alten Anlagen prüfen wir, ob eine Wartung noch sinnvoll ist oder ob ei
 Wer mehrere Systeme hat, spart mit einem gemeinsamen Termin Zeit: Alarmanlage, Videoüberwachung, Zutrittskontrolle und Brandwarntechnik werden in einem Durchgang geprüft. Für Brandmeldeanlagen gelten eigene Fristen, die im Ratgeber [Brandmeldeanlage warten](/ratgeber/brandmeldeanlage-wartung-pflichten-betrieb) stehen.
 
 Wir warten Anlagen im Umkreis von 50 km um Mannheim. Mehr zu unseren Leistungen auf der Seite [Alarmanlagen für Gewerbe](/alarmanlagen-gewerbe).
+
+[SCENE: /campaigns/gewerbe/step-montage.webp | dunkel | Ein Termin | Alarmanlage, Kameras und Zutritt in einem Durchgang. | Ein gemeinsamer Wartungstermin spart Zeit im Betrieb. Für Brandmeldeanlagen gelten eigene Fristen.]
 
 ## Häufige Fragen
 
