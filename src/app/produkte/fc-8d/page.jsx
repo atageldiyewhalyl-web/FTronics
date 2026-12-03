@@ -446,6 +446,14 @@ export default function ProduktFC8D() {
             ))}
           </div>
 
+          <div data-rev style={{ ...panel, marginTop: '1.25rem', display: 'flex', flexWrap: 'wrap', gap: '1rem', alignItems: 'center', justifyContent: 'space-between' }}>
+            <div style={{ maxWidth: 560 }}>
+              <h4 style={{ marginBottom: '.3em' }}>Technisches Datenblatt auf Anfrage.</h4>
+              <p style={{ margin: 0, color: 'var(--fg-secondary)', fontSize: 'var(--t-body-sm)' }}>Wir senden Ihnen die Produktdokumentation zur FC-8D gern zu.</p>
+            </div>
+            <Button variant="secondary" href="/kontakt">Datenblatt anfragen</Button>
+          </div>
+
           <ul className="ft-notes" data-rev>{footnotes.map((note) => <li key={note}>{note}</li>)}</ul>
         </div>
       </section>

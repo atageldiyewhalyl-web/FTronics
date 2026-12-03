@@ -21,15 +21,9 @@ const filters = [
   ['zubehoer', 'Zubehör'],
 ]
 
-/** 18 SKUs — order, copy and spec chips verbatim from the artboard. */
+/** 17 SKUs. FC-8D Pro was removed on FT's request (revision 04, 2026-12-02):
+    FT does not sell that model. */
 const products = [
-  {
-    sku: 'fc-8d-pro', cat: 'kamera', kind: 'Dome IP', name: 'FC-8D Pro',
-    desc: 'Kompakte Dome-Kamera mit 4K Auflösung und KI-Personenerkennung. Sony IMX415 Sensor.',
-    chips: ['4K 8MP', 'IP67', 'KI-Analyse', 'PoE'],
-    img: '/fc-8d-pro-main.webp',
-    href: '/produkte/fc-8d-pro', link: `${cta.details} →`,
-  },
   {
     sku: 'fc-8d', cat: 'kamera', kind: 'Dome IP', name: 'FC-8D',
     desc: '4K Dome-Kamera mit Sony IMX415 Sensor und Personen-/Fahrzeugerkennung für Innen und Außen.',
@@ -60,7 +54,7 @@ const products = [
   },
   {
     sku: 'fb-8a-max', cat: 'kamera', kind: 'Bullet IP', name: 'FB-8A Max',
-    desc: 'Premium Bullet mit aktiver Abschreckung (Rot/Blau LEDs), Gesichtserkennung und Dual-Light.',
+    desc: 'Premium Bullet mit aktiver Warnung (Rot/Blau-LEDs und Warnton), Gesichtsdetektion und Dual-Light.',
     chips: ['4K 8MP', 'IP67', 'Dual-Light', '100dB WDR'],
     img: '/fb-8a-max-main.webp',
     href: '/produkte/fb-8a-max', link: `${cta.details} →`,
@@ -82,7 +76,7 @@ const products = [
   {
     sku: 'ft-8p-dual', cat: 'kamera', kind: '180° Panorama Turret', name: 'FT-8P Dual',
     desc: 'Dual-Objektiv Panoramakamera mit 180° Weitwinkel, aktiver Abschreckung und Zweiwege-Audio.',
-    chips: ['16MP 180°', 'IP67', 'Dual-Light', '2-Wege Audio'],
+    chips: ['16 MP (2 × 8 MP)', '180°', 'IP67 · IK10', '2-Wege Audio'],
     img: '/ft-8p-dual-main.webp',
     href: '/produkte/ft-8p-dual', link: `${cta.details} →`,
   },
@@ -103,7 +97,7 @@ const products = [
   {
     sku: 'fe-6l', cat: 'kamera', kind: 'Aufzugkamera', name: 'FE-6L',
     desc: 'Kompakte Aufzugkamera mit 6MP Auflösung und KI-Erkennung, speziell für Fahrstühle und enge Räume.',
-    chips: ['6MP', 'IP65', 'PoE', 'Sony CMOS'],
+    chips: ['6MP', '2,8 mm', 'PoE', 'Sony CMOS'],
     img: '/fe-6l-main.webp',
     href: '/produkte/fe-6l', link: `${cta.details} →`,
   },

@@ -288,7 +288,7 @@ export default function Startseite() {
       {/* 6.3 FC-8D Pro — scroll-scrubbed teardown; see components/teardown.jsx */}
       <Teardown
         captions={captions}
-        ctaHref="/produkte/fc-8d-pro"
+        ctaHref="/produkte/fc-8d-zoom"
         ctaLabel="Details ansehen →"
         head={{
           eyebrow: 'Sicherheit im Detail',
@@ -598,12 +598,6 @@ export default function Startseite() {
                   spec text by markFor, so the copy stays the single source and
                   no card carries a hand-picked icon key that can drift from it. */}
               {[
-                {
-                  kind: 'Dome IP-Kamera', name: 'FC-8D Pro', href: '/produkte/fc-8d-pro',
-                  img: '/fc-8d-pro-main.webp',
-                  desc: 'Kompakte Dome-Kamera mit 4K Auflösung und intelligenter Personenerkennung.',
-                  specs: ['4K 8MP', 'IP67', 'KI-Analyse', 'PoE', 'Sony IMX415'],
-                },
                 {
                   kind: 'Dome IP-Kamera', name: 'FC-8D Zoom', href: '/produkte/fc-8d-zoom',
                   img: '/fc-8d-zoom-main.webp',

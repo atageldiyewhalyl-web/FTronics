@@ -9,7 +9,6 @@ const routes = [
   ['/alarmanlagen-gewerbe', 0.85, 'monthly'],
   ['/zutrittskontrolle-gewerbe', 0.85, 'monthly'],
   ['/produkte', 0.85, 'weekly'],
-  ['/produkte/fc-8d-pro', 0.8, 'weekly'],
   ['/produkte/fc-8d', 0.8, 'weekly'],
   ['/produkte/fc-8d-zoom', 0.8, 'weekly'],
   ['/produkte/fc-6z-mini', 0.8, 'weekly'],

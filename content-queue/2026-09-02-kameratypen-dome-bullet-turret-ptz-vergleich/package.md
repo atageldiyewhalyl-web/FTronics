@@ -64,7 +64,7 @@ Faustregel: Alles, was eine Person vom Boden oder von einer Ladefläche aus mit 
 
 **Wo sie hingehört:** Innenräume mit Deckenmontage – Verkaufsflächen, Lager-Innengänge, Flure, Kassenzonen, Aufzugsvorräume. Außen nur unter Dach oder in Durchfahrten.
 
-**FTronics-Modelle:** die kompakte [FC-8D Pro](/produkte/fc-8d-pro/) mit 4K und KI-Personenerkennung, die FC-8D als Basisvariante für Innen und Außen, sowie die FC-8D Zoom mit motorisiertem 2,8–8-mm-Objektiv und Gesichtserkennung, wenn eine Fläche flexibel eingestellt werden soll. Den gesamten Überblick gibt der [FTronics-Produktkatalog](/produkte/).
+**FTronics-Modelle:** die [FC-8D](/produkte/fc-8d/) mit 4K für Innen und Außen sowie die FC-8D Zoom mit motorisiertem 2,8–8-mm-Objektiv und Gesichtserkennung, wenn eine Fläche flexibel eingestellt werden soll. Den gesamten Überblick gibt der [FTronics-Produktkatalog](/produkte/).
 
 [[cta]]
 
@@ -146,7 +146,7 @@ Faustregel: Alles, was eine Person vom Boden oder von einer Ladefläche aus mit 
 | Vandalismusschutz (max.) | IK10 | IK08–IK10 | IK10 | Gehäuseabhängig |
 | Bewegliche Teile / Verschleiß | nein | nein | nein | ja |
 | Braucht Leitstand oder KI-Steuerung | nein | nein | nein | ja (empfohlen) |
-| FTronics-Beispiel | FC-8D Pro | FB-8A Pro / Max | FT-8C Pro / FT-8P Dual | FP-8T 20X / FP-8S 25X |
+| FTronics-Beispiel | FC-8D / FC-8D Zoom | FB-8A Pro / Max | FT-8C Pro / FT-8P Dual | FP-8T 20X / FP-8S 25X |
 
 ## Nicht die Bauform zuerst wählen – die Aufgabe
 
@@ -269,7 +269,7 @@ FT Sicherheitstechnik plant, installiert und wartet Videoüberwachung im Umkreis
 
 **Outbound (in body, already placed above):**
 - FTronics-Produktkatalog / FN-8 → /produkte/ and /produkte (verified route exists)
-- FC-8D Pro → /produkte/fc-8d-pro/ (verified: src/app/produkte/fc-8d-pro/page.jsx)
+- FC-8D → /produkte/fc-8d/ (verified: src/app/produkte/fc-8d/page.jsx; FC-8D Pro removed 2026-12-03, FT does not sell it)
 - FB-8A Pro → /produkte/fb-8a-pro/ (verified: src/app/produkte/fb-8a-pro/page.jsx)
 - FT-8C Pro → /produkte/ft-8c-pro/ (verified: src/app/produkte/ft-8c-pro/page.jsx)
 - FT-8P Dual → /produkte/ft-8p-dual/ (verified: src/app/produkte/ft-8p-dual/page.jsx)
@@ -281,7 +281,7 @@ FT Sicherheitstechnik plant, installiert und wartet Videoüberwachung im Umkreis
 
 **Inbound (implementer must add these):**
 - On /produkte (ProductCatalogue), add a "Ratgeber: Welcher Kameratyp passt?" link → this post (helps the 20 product pages get feeder context)
-- On each of the linked product detail pages (fc-8d-pro, fb-8a-pro, ft-8c-pro, ft-8p-dual, fp-8t-20x, fr-8x), in a "Mehr erfahren" / related block: link "Dome, Bullet, Turret, PTZ im Vergleich" → this post
+- On each of the linked product detail pages (fc-8d, fb-8a-pro, ft-8c-pro, ft-8p-dual, fp-8t-20x, fr-8x), in a "Mehr erfahren" / related block: link "Dome, Bullet, Turret, PTZ im Vergleich" → this post
 - On /loesungen-gewerbe, in the Videoüberwachung section: link "Welcher Kameratyp gehört an welchen Punkt?" → this post
 - On /ratgeber/videoueberwachung-unternehmen-dsgvo/ (sibling), related block: link back to this post
 - On the /ratgeber listing: this replaces / fulfils the existing hardcoded teaser "Kameratypen: Dome, Bullet, Turret, PTZ im Vergleich" (per topic-backlog note: teaser already promised on /ratgeber)

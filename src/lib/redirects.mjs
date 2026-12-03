@@ -64,7 +64,9 @@ const samePathProducts = [
     FC-8D and is handled in samePathProducts above. Do not merge these. */
 const irregularProducts = {
   'produkt-detail-fb8a': 'fb-8a-pro',
-  'produkt-detail-fc8d': 'fc-8d-pro',
+  // FC-8D Pro was taken off the range on 2026-12-03 (FT revision 04);
+  // Halyl treats it as the same camera as the FC-8D Zoom.
+  'produkt-detail-fc8d': 'fc-8d-zoom',
 }
 
 /** Legacy pages with no equivalent in the rebuild.
@@ -93,6 +95,9 @@ const orphanedPages = {
 }
 
 export const legacyRedirects = [
+  /* Removed product pages → the camera that replaces them. */
+  { source: '/produkte/fc-8d-pro', destination: '/produkte/fc-8d-zoom', permanent: true },
+
   /* The old index. Answers 200 today, so it is a real duplicate. */
   { source: '/index.html', destination: '/', permanent: true },
 

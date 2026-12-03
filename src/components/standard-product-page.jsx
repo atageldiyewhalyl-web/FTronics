@@ -80,7 +80,8 @@ export function StandardProductPage({ product }) {
     '@context': 'https://schema.org',
     '@type': 'Product',
     name: `FTronics ${product.name}`,
-    sku: product.name,
+    sku: product.model || product.name,
+    ...(product.model ? { mpn: product.model, model: product.model } : {}),
     category: product.category,
     description: product.metaDescription,
     brand: { '@type': 'Brand', name: site.brand },
@@ -112,6 +113,7 @@ export function StandardProductPage({ product }) {
           <div className="ft-phero-copy" data-rev-group>
             <p className="ft-eyebrow" data-rev>FTronics · {product.category}</p>
             <h1 data-rev>{product.name}</h1>
+            {product.model && <p data-rev style={{ margin: '.35rem 0 0', color: 'var(--fg-secondary)', fontSize: 'var(--t-body-sm)', letterSpacing: '.02em' }}>Modell: {product.model}</p>}
             <p className="ft-lead" data-rev style={{ margin: '.8rem 0 0' }}>{product.promise}</p>
             <p data-rev style={{ color: 'var(--fg-tertiary)', fontSize: 'var(--t-body-sm)', margin: '1rem 0 1.6rem' }}>
               Für Profis entwickelt. Made for FT.
@@ -255,15 +257,25 @@ export function StandardProductPage({ product }) {
         <div className="ft-shell">
           <SectionHead eyebrow="Spezifikationen" title="Technische Daten" />
           <SpecCard groups={product.specGroups} />
-          {product.datasheet && (
-            <div data-rev style={{ ...panel, marginTop: '1.25rem', display: 'flex', flexWrap: 'wrap', gap: '1rem', alignItems: 'center', justifyContent: 'space-between' }}>
-              <div style={{ maxWidth: 560 }}>
-                <h4 style={{ marginBottom: '.3em' }}>Datenblatt für Ihre Unterlagen.</h4>
-                <p style={{ margin: 0, color: 'var(--fg-secondary)', fontSize: 'var(--t-body-sm)' }}>Offizielle Produktdokumentation mit den vollständigen technischen Parametern.</p>
-              </div>
-              <Button variant="secondary" href={product.datasheet} external target="_blank" rel="noopener">{product.name} Datenblatt (PDF)</Button>
-            </div>
-          )}
+          <div data-rev style={{ ...panel, marginTop: '1.25rem', display: 'flex', flexWrap: 'wrap', gap: '1rem', alignItems: 'center', justifyContent: 'space-between' }}>
+            {product.datasheet ? (
+              <>
+                <div style={{ maxWidth: 560 }}>
+                  <h4 style={{ marginBottom: '.3em' }}>Datenblatt für Ihre Unterlagen.</h4>
+                  <p style={{ margin: 0, color: 'var(--fg-secondary)', fontSize: 'var(--t-body-sm)' }}>Offizielle Produktdokumentation mit den vollständigen technischen Parametern{product.model ? ` · Modell ${product.model}` : ''}.</p>
+                </div>
+                <Button variant="secondary" href={product.datasheet} external target="_blank" rel="noopener">{product.name} Datenblatt (PDF)</Button>
+              </>
+            ) : (
+              <>
+                <div style={{ maxWidth: 560 }}>
+                  <h4 style={{ marginBottom: '.3em' }}>Technisches Datenblatt auf Anfrage.</h4>
+                  <p style={{ margin: 0, color: 'var(--fg-secondary)', fontSize: 'var(--t-body-sm)' }}>Wir senden Ihnen die Produktdokumentation zur {product.name} gern zu.</p>
+                </div>
+                <Button variant="secondary" href="/kontakt">Datenblatt anfragen</Button>
+              </>
+            )}
+          </div>
           <ul className="ft-notes" data-rev>{product.footnotes.map((note) => <li key={note}>{note}</li>)}</ul>
         </div>
       </section>
