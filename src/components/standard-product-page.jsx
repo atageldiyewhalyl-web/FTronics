@@ -112,7 +112,7 @@ export function StandardProductPage({ product }) {
         <div className="ft-shell ft-phero-inner">
           <div className="ft-phero-copy" data-rev-group>
             <p className="ft-eyebrow" data-rev>FTronics · {product.category}</p>
-            <h1 data-rev>{product.name}</h1>
+            <h1 data-rev style={product.displayName ? { hyphens: 'manual', WebkitHyphens: 'manual' } : undefined}>{product.displayName || product.name}</h1>
             {product.model && <p data-rev style={{ margin: '.35rem 0 0', color: 'var(--fg-secondary)', fontSize: 'var(--t-body-sm)', letterSpacing: '.02em' }}>Modell: {product.model}</p>}
             <p className="ft-lead" data-rev style={{ margin: '.8rem 0 0' }}>{product.promise}</p>
             <p data-rev style={{ color: 'var(--fg-tertiary)', fontSize: 'var(--t-body-sm)', margin: '1rem 0 1.6rem' }}>
@@ -282,7 +282,7 @@ export function StandardProductPage({ product }) {
 
       <section style={{ padding: 'clamp(5rem,7vw,8rem) 0' }}>
         <div className="ft-shell" style={{ textAlign: 'center', display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
-          <h2 data-rev style={{ maxWidth: '16ch', marginLeft: 'auto', marginRight: 'auto' }}>Passt die {product.name} zu Ihrem Objekt?</h2>
+          <h2 data-rev style={{ maxWidth: '16ch', marginLeft: 'auto', marginRight: 'auto' }}>{product.ctaTitle || `Passt die ${product.name} zu Ihrem Objekt?`}</h2>
           <p data-rev style={{ fontSize: 'var(--t-lead)', lineHeight: 'var(--t-lead-lh)', color: 'var(--fg-secondary)', maxWidth: 620, margin: '1rem auto 2rem' }}>{product.cta}</p>
           <div data-rev style={{ display: 'flex', gap: 12, flexWrap: 'wrap', justifyContent: 'center' }}>
             <Button href="/kontakt">{cta.advice}</Button>

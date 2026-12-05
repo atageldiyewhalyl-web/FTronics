@@ -21,8 +21,9 @@ const filters = [
   ['zubehoer', 'Zubehör'],
 ]
 
-/** 17 SKUs. FC-8D Pro was removed on FT's request (revision 04, 2026-12-02):
-    FT does not sell that model. */
+/** 20 SKUs. FC-8D Pro was removed on FT's request (revision 04, 2026-12-02):
+    FT does not sell that model. Kennzeichenkamera, Fisheye-Kamera and the
+    4-channel PoE NVR were added from the same revision (2026-12-05). */
 const products = [
   {
     sku: 'fc-8d', cat: 'kamera', kind: 'Dome IP', name: 'FC-8D',
@@ -100,6 +101,27 @@ const products = [
     chips: ['6MP', '2,8 mm', 'PoE', 'Sony CMOS'],
     img: '/fe-6l-main.webp',
     href: '/produkte/fe-6l', link: `${cta.details} →`,
+  },
+  {
+    sku: 'kennzeichenkamera', cat: 'kamera', kind: 'Bullet IP', name: 'Kennzeichenkamera',
+    desc: 'Liest Kennzeichen vorbeifahrender Fahrzeuge an Zufahrten und Toren, mit motorisierter 8–32-mm-Optik.',
+    chips: ['4 MP', '8–32 mm', 'IP67 · IK10', 'NDAA'],
+    img: '/kennzeichenkamera-main.webp',
+    href: '/produkte/kennzeichenkamera', link: `${cta.details} →`,
+  },
+  {
+    sku: 'fisheye-kamera', cat: 'kamera', kind: '360° Fisheye', name: 'Fisheye-Kamera',
+    desc: '4K-Rundumsicht mit 0,98-mm-Optik für ganze Räume, mit Personenerkennung und Zwei-Wege-Audio.',
+    chips: ['4K 8MP', '360°', 'IP65', 'Sony IMX415'],
+    img: '/fisheye-kamera-main.webp',
+    href: '/produkte/fisheye-kamera', link: `${cta.details} →`,
+  },
+  {
+    sku: 'poe-nvr-4-kanal', cat: 'nvr', kind: '4-Kanal PoE NVR', name: '4-Kanal-PoE-NVR',
+    desc: 'Kompakter Rekorder für bis zu vier IP-Kameras mit integrierten PoE-Ausgängen und 4K-HDMI.',
+    chips: ['12 MP', '4 Kanäle', 'PoE', '1x SATA 10TB'],
+    img: '/poe-nvr-4-kanal-main.webp',
+    href: '/produkte/poe-nvr-4-kanal', link: `${cta.details} →`,
   },
   {
     sku: 'fn-8', cat: 'nvr', kind: '8-Kanal 4K NVR', name: 'FN-8',

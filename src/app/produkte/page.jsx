@@ -50,7 +50,7 @@ export default function Produkte() {
               }}
             >
               Professionelle 4K-Kameras, NVR-Rekorder und Zubehör mit modernster KI-Technologie,
-              17 Produkte.
+              20 Produkte.
             </p>
             <p data-rev style={{ margin: '1rem 0 0', color: 'var(--fg-tertiary)', fontSize: 'var(--t-body-sm)' }}>
               Für Profis entwickelt. Made for FT.
@@ -59,7 +59,7 @@ export default function Produkte() {
         </div>
       </section>
 
-      {/* Sticky filter bar + 17-SKU grid (client — filter state) */}
+      {/* Sticky filter bar + 20-SKU grid (client — filter state) */}
       <ProductCatalogue />
 
       {/* Closing CTA */}
