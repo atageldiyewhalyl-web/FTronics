@@ -7,18 +7,18 @@ primary_keyword: vds alarmanlage
 secondary_keywords: [vds zertifizierte alarmanlage, vds einbruchmeldeanlage, alarmanlage vds, vds anerkannte alarmanlage, vds klassen, einbruchmeldeanlage grad 2, einbruchmeldeanlage vds, din en 50131, einbruchmeldeanlage versicherung]
 intent: commercial
 languages: [de]
-title_tag: VdS-Alarmanlage: Klassen A, B, C und Grad 2/3 erklärt
-meta_description: Was eine VdS-Alarmanlage ausmacht, wann die Versicherung sie verlangt und wie VdS-Klassen A, B, C zu Grad 2 und 3 nach DIN EN 50131 passen. Für Betriebe erklärt.
+title_tag: VdS-Alarmanlage: Klassen A, B, C, Grad 2/3 und Versicherung
+meta_description: Eine VdS-Alarmanlage ist keine gesetzliche Pflicht, aber oft Auflage der Versicherung. Was die Klassen A, B, C bedeuten und wie sie zu Grad 2 und 3 passen.
 author: Redaktion FT Sicherheitstechnik
 category: Alarmanlagen & Einbruchschutz
-updated: 2026-12-03
+updated: 2026-12-07
 image: /ratgeber/einbruchmeldeanlage-vds-grad-2-3.webp
 image_alt: Geöffnete Zentrale einer Einbruchmeldeanlage mit sauber verlegten Kabeln und Akku
 ---
 
 # VdS-Alarmanlage im Betrieb: Klassen A, B, C und Grad 2 oder 3 nach DIN EN 50131
 
-**Kurz gesagt:** Eine **VdS-Alarmanlage** ist mehr als eine Anlage mit VdS-geprüften Geräten: Komponenten, Planung, Einbau und Wartung folgen den Richtlinien der VdS Schadenverhütung, errichtet wird sie von einem **VdS-anerkannten Errichter**, und sie erhält ein **Attest**. Gesetzlich vorgeschrieben ist das nicht; verlangt wird es von der **Sachversicherung**, meist ab höheren Versicherungssummen oder bei riskanter Ware. Die VdS-Klassen **A, B und C** entsprechen grob den **Graden 2 und 3 der DIN EN 50131**. Für die meisten Büros, Praxen und Werkstätten reicht Grad 2, wenn die Police nichts anderes fordert. Was Sie brauchen, klären Sie deshalb zuerst mit Ihrem Versicherer, und zwar schriftlich.
+**Kurz gesagt:** Eine **VdS-Alarmanlage** ist eine Einbruchmeldeanlage, die nach den Richtlinien der VdS Schadenverhütung geplant, von einem **VdS-anerkannten Errichter** eingebaut und mit einem **Attest** bestätigt wird. VdS-geprüfte Geräte allein machen noch keine VdS-Anlage. Gesetzlich vorgeschrieben ist sie nicht; verlangt wird sie von der **Sachversicherung**, meist ab höheren Versicherungssummen oder bei riskanter Ware. Die VdS-Klassen **A, B und C** entsprechen grob den **Graden 2 und 3 der DIN EN 50131**. Für die meisten Büros, Praxen und Werkstätten reicht Grad 2, wenn die Police nichts anderes fordert. Was Sie brauchen, klären Sie deshalb zuerst mit Ihrem Versicherer, und zwar schriftlich.
 
 ## Was ist eine VdS-Alarmanlage?
 
