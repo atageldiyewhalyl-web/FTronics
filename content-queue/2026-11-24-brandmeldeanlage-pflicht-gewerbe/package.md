@@ -55,7 +55,7 @@ Wenn eine BMA baurechtlich gefordert ist, gilt ein festes Regelwerk:
 - **Abnahme** durch einen Sachverständigen
 - **Inspektion, Wartung und wiederkehrende Prüfung** in festen Intervallen
 
-Die Fristen im Detail stehen im Ratgeber [BMA Wartung und Inspektion](/ratgeber/brandmeldeanlage-wartung-pflichten-betrieb).
+Die Fristen im Detail stehen im Ratgeber [Brandmeldeanlage warten und inspizieren](/ratgeber/brandmeldeanlage-wartung-pflichten-betrieb).
 
 > **Praxis-Tipp:** Holen Sie vor jedem Umbau – neue Trennwand, Hochregal, Nutzungsänderung – die Brandschutzplanung ins Boot. Bauliche Änderungen machen eine einmal abgenommene BMA schnell lückenhaft, und das fällt oft erst bei der nächsten Prüfung auf.
 

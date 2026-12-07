@@ -258,11 +258,15 @@ const ctaByCategory = {
     label: 'Zutrittskontrolle für Gewerbe',
     kicker: 'Zutrittskontrolle',
   },
+  /* No dedicated fire page exists yet, so the link lands on the Brandwarnung
+     card of the Gewerbe page (id set in loesungen-gewerbe/page.jsx). The copy
+     stays within what the site states: Brandwarnanlagen nach DIN VDE, regular
+     maintenance and documentation for the insurer. */
   'Brandschutz': {
-    title: 'Brandschutz im Betrieb prüfen lassen',
-    text: 'Wir klären, welche Technik Ihr Objekt braucht, und stimmen Planung und Wartung mit Ihnen ab.',
-    href: '/loesungen-gewerbe',
-    label: 'Lösungen für Gewerbe',
+    title: 'Brandwarnanlage planen, warten und prüfen lassen',
+    text: 'Wir klären, welche Technik Ihr Objekt braucht, warten Ihre Brandwarnanlage regelmäßig und dokumentieren die Ergebnisse für Ihre Versicherung.',
+    href: '/loesungen-gewerbe#brandwarnung',
+    label: 'Brandwarnung für Gewerbe',
     kicker: 'Brandschutz',
   },
 }

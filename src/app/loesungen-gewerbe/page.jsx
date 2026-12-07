@@ -58,6 +58,8 @@ const services = [
   },
   {
     topic: 'Brandwarnanlage',
+    // Anchor target of the Brandschutz articles' service link (/loesungen-gewerbe#brandwarnung).
+    id: 'brandwarnung',
     img: 'bg-feuer',
     h: 'Brandwarnung',
     p: 'Frühe Warnung für Büro und Betrieb.',
@@ -196,7 +198,7 @@ export default function CommercialSolutionsPage() {
         </div>
         <ul className={styles.services}>
           {services.map(s => (
-            <li key={s.h} className={styles.service}>
+            <li key={s.h} id={s.id} className={styles.service}>
               <Image quality={90} src={`/campaigns/gewerbe/${s.img}.webp`} alt="" fill className={styles.serviceBg} sizes="(max-width: 767px) 50vw, (max-width: 1100px) 50vw, 380px" />
               <h3>{s.h}</h3>
               <p>{s.p}</p>

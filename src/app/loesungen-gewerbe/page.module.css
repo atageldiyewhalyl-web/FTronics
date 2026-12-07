@@ -109,7 +109,7 @@
 .services{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 /* Photo cards: a generated photo fills the card, a dark fade at the bottom
    carries the text. The whole card is the link (stretched ::after). */
-.service{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:4/5;display:flex;flex-direction:column;justify-content:flex-end;padding:24px;border-radius:22px;background:#1b1e22;transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s ease}
+.service{position:relative;isolation:isolate;scroll-margin-top:95px;overflow:hidden;aspect-ratio:4/5;display:flex;flex-direction:column;justify-content:flex-end;padding:24px;border-radius:22px;background:#1b1e22;transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s ease}
 .service::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(12,14,18,0) 38%,rgba(12,14,18,.5) 60%,rgba(12,14,18,.9) 100%);pointer-events:none}
 .serviceBg{z-index:-2;object-fit:cover;transition:transform .8s cubic-bezier(.22,1,.36,1)}
 .service:hover{transform:translateY(-3px);box-shadow:0 22px 44px rgba(15,23,42,.18)}

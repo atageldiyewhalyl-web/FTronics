@@ -71,7 +71,7 @@ Den Unterschied zwischen Brandwarnanlage und Brandmeldeanlage erklärt der Ratge
 - **Austausch** nach zehn Jahren
 - **Nach Umbauten** prüfen, ob die Abdeckung noch stimmt
 
-Wir übernehmen die Wartung zusammen mit Alarmanlage und Kameras in einem Termin. Mehr im Ratgeber [Alarmanlage warten lassen](/ratgeber/alarmanlage-wartung-gewerbe).
+Wir übernehmen die Wartung zusammen mit Alarmanlage und Kameras in einem Termin. Mehr im Ratgeber [Alarmanlage warten lassen](/ratgeber/alarmanlage-wartung-gewerbe). Ist in Ihrem Objekt eine Brandmeldeanlage verbaut, gelten strengere Fristen: vierteljährliche Inspektion und mindestens jährliche Wartung, siehe [Brandmeldeanlage: Wartung und Inspektion](/ratgeber/brandmeldeanlage-wartung-pflichten-betrieb).
 
 [[cta]]
 
