@@ -34,7 +34,7 @@ image_alt: Firmenzufahrt mit Schranke und Kamera, die auf ein ankommendes Auto a
 4. **Aktion:** Bei Treffer schaltet ein Relais die Schranke oder das Tor. Bei Nichttreffer meldet das System oder die Person klingelt an der Sprechanlage.
 5. **Protokoll:** Ein- und Ausfahrten werden mit Zeit und Bild gespeichert – so lange wie nötig, so kurz wie möglich.
 
-Rekorder wie der [FTronics FN-64 Pro](/produkte/fn-64-pro) bringen Kennzeichenerkennung bereits mit.
+Rekorder wie der [FTronics FN-64 Pro](/produkte/fn-64-pro) bringen Kennzeichenerkennung bereits mit. Für den Erfassungspunkt selbst gibt es die [FTRONICS Kennzeichenkamera](/produkte/kennzeichenkamera) mit motorisierter 8–32-mm-Optik, 120 dB WDR und Gehäuse nach IP67 und IK10.
 
 [[cta]]
 
@@ -86,7 +86,7 @@ Oft ist die Kombination am besten: Kennzeichen für Mitarbeitende, Sprechanlage 
 4. **Einrichtung** der Freigabelisten und Speicherfristen.
 5. **Testphase** mit Auswertung der Erkennungsrate bei Tag, Nacht und Regen.
 
-Wir arbeiten im Umkreis von 50 km um Mannheim. Mehr zur Zutrittstechnik auf der Seite [Zutrittskontrolle für Gewerbe](/zutrittskontrolle-gewerbe).
+Wir arbeiten im Umkreis von 50 km um Mannheim. Mehr zur Zutrittstechnik auf der Seite [Zutrittskontrolle für Gewerbe](/zutrittskontrolle-gewerbe), mehr zu Kameras für Zufahrt und Gelände auf der Seite [Videoüberwachung für Gewerbe](/videoueberwachung-gewerbe).
 
 ## Häufige Fragen
 

@@ -64,7 +64,7 @@ Faustregel: Alles, was eine Person vom Boden oder von einer Ladefläche aus mit 
 
 **Wo sie hingehört:** Innenräume mit Deckenmontage – Verkaufsflächen, Lager-Innengänge, Flure, Kassenzonen, Aufzugsvorräume. Außen nur unter Dach oder in Durchfahrten.
 
-**FTronics-Modelle:** die [FC-8D](/produkte/fc-8d/) mit 4K für Innen und Außen sowie die FC-8D Zoom mit motorisiertem 2,8–8-mm-Objektiv und Gesichtserkennung, wenn eine Fläche flexibel eingestellt werden soll. Den gesamten Überblick gibt der [FTronics-Produktkatalog](/produkte/).
+**FTronics-Modelle:** die [FC-8D](/produkte/fc-8d) mit 4K für Innen und Außen sowie die [FC-8D Zoom](/produkte/fc-8d-zoom) mit motorisiertem 2,8–8-mm-Objektiv und Gesichtserkennung, wenn eine Fläche flexibel eingestellt werden soll. Soll eine einzige Kamera einen ganzen Raum von der Decke aus erfassen, ist die [Fisheye-Kamera](/produkte/fisheye-kamera) mit 360°-Rundumsicht die Alternative. Den gesamten Überblick gibt der [FTronics-Produktkatalog](/produkte).
 
 [[cta]]
 
@@ -87,7 +87,7 @@ Faustregel: Alles, was eine Person vom Boden oder von einer Ladefläche aus mit 
 
 **Wo sie hingehört:** Perimeter und lange Sichtachsen – Zufahrten, Parkplätze, Fassadenfluchten, Laderampen aus der Distanz, Zaun- und Geländekanten.
 
-**FTronics-Modelle:** die [FB-8A Pro](/produkte/fb-8a-pro/) mit vollständiger VCA-KI-Suite inklusive Gesichts-, Personen-, Fahrzeug- und Tiererkennung; die FB-8A Max zusätzlich mit aktiver Abschreckung über Rot/Blau-LEDs und Dual-Light für Farbnachtsicht; die FB-8B mit 30 fps für bewegungsintensive Szenen.
+**FTronics-Modelle:** die [FB-8A Pro](/produkte/fb-8a-pro) mit vollständiger VCA-KI-Suite inklusive Gesichts-, Personen-, Fahrzeug- und Tiererkennung; die [FB-8A Max](/produkte/fb-8a-max) zusätzlich mit aktiver Abschreckung über Rot/Blau-LEDs und Dual-Light für Farbnachtsicht; die [FB-8B](/produkte/fb-8b) mit 30 fps für bewegungsintensive Szenen. An Zufahrten und Toren liest die [Kennzeichenkamera](/produkte/kennzeichenkamera) mit motorisierter 8–32-mm-Optik Fahrzeugkennzeichen.
 
 ## Turret-Kameras (Eyeball / Mini-Ball)
 
@@ -108,7 +108,7 @@ Faustregel: Alles, was eine Person vom Boden oder von einer Ladefläche aus mit 
 
 **Wo sie hingehört:** der Allrounder für 70–80 % aller Punkte – Eingänge, Hallentore von innen und außen, Hofflächen mittlerer Größe, Wege, Fluchttüren, Übergänge, Treppenhäuser. Wenn kein zwingender Grund für Dome oder Bullet spricht, ist die Turret die richtige Wahl.
 
-**FTronics-Modelle:** die [FT-8C Pro](/produkte/ft-8c-pro/) mit 24/7-Farbbildgebung, F1.0-Blende und Gesichtserkennung für beste Nachtsicht; die [FT-8P Dual](/produkte/ft-8p-dual/) als 180°-Panorama-Turret mit zwei Objektiven, aktiver Abschreckung und Zweiwege-Audio, wenn eine einzige Kamera eine breite Front lückenlos abdecken soll.
+**FTronics-Modelle:** die [FT-8C Pro](/produkte/ft-8c-pro) mit 24/7-Farbbildgebung, F1.0-Blende und Gesichtserkennung für beste Nachtsicht; die [FT-8P Dual](/produkte/ft-8p-dual) als 180°-Panorama-Turret mit zwei Objektiven, aktiver Abschreckung und Zweiwege-Audio, wenn eine einzige Kamera eine breite Front lückenlos abdecken soll.
 
 ## PTZ-Kameras (Pan-Tilt-Zoom, Speed Dome)
 
@@ -130,7 +130,7 @@ Faustregel: Alles, was eine Person vom Boden oder von einer Ladefläche aus mit 
 
 **Wo sie hingehört:** Betriebsgelände mit großen Freiflächen, Außenläger, Logistik-Höfe, Perimeter mit KI-Auslösung, Veranstaltungsflächen. **Grundregel: PTZ immer nur zusätzlich zu feststehenden Kameras, nie als deren Ersatz.**
 
-**FTronics-Modelle:** die [FP-8T 20X](/produkte/fp-8t-20x/) mit 20-fach-Zoom, Auto-Tracking und Dual-Light (IR 100 m plus Warmlicht 50 m); die FP-8S 25X mit 25-fach-Zoom und 100 m IR für sehr große Flächen. Für den Innenbereich gibt es mit der FC-6Z Mini eine kompakte, vandalismusgeschützte Mini-PTZ mit 3-fach-Zoom.
+**FTronics-Modelle:** die [FP-8T 20X](/produkte/fp-8t-20x) mit 20-fach-Zoom, Auto-Tracking und Dual-Light (IR 100 m plus Warmlicht 50 m); die [FP-8S 25X](/produkte/fp-8s-25x) mit 25-fach-Zoom und 100 m IR für sehr große Flächen. Für den Innenbereich gibt es mit der [FC-6Z Mini](/produkte/fc-6z-mini) eine kompakte, vandalismusgeschützte Mini-PTZ mit 3-fach-Zoom.
 
 [[cta]]
 
@@ -174,16 +174,17 @@ Der NVR muss zur Kamerazahl, zur Auflösung und zur gewünschten Speicherdauer p
 
 | Anlagengröße | FTronics-NVR | Reserve einplanen |
 |---|---|---|
-| bis 8 Kameras | [FN-8](/produkte/) (8-Kanal, 1× SATA) | ja – Betriebe wachsen |
-| bis 16 Kameras | FN-16 (16-Kanal, 2× SATA, ANR) | ja |
-| bis 32 Kameras | FN-32 (32-Kanal, VCA) | ja |
-| große Anlagen, mehrere Gebäude | FN-64 Pro (64-Kanal, RAID, Kennzeichenerkennung) | RAID für Ausfallsicherheit |
+| bis 4 Kameras | [4-Kanal-PoE-NVR](/produkte/poe-nvr-4-kanal) (4 Kanäle, integrierte PoE-Ports) | ja – Betriebe wachsen |
+| bis 8 Kameras | [FN-8](/produkte/fn-8) (8-Kanal, 1× SATA) | ja – Betriebe wachsen |
+| bis 16 Kameras | [FN-16](/produkte/fn-16) (16-Kanal, 2× SATA, ANR) | ja |
+| bis 32 Kameras | [FN-32](/produkte/fn-32) (32-Kanal, VCA) | ja |
+| große Anlagen, mehrere Gebäude | [FN-64 Pro](/produkte/fn-64-pro) (64-Kanal, RAID, Kennzeichenerkennung) | RAID für Ausfallsicherheit |
 
-**ANR** (Automatic Network Replenishment) puffert bei Netzwerkausfall lokal in der Kamera und spielt die Lücke nach – wichtig bei Standorten mit instabiler Anbindung. Die Speicherdauer selbst ist kein technisches, sondern ein Datenschutz-Thema: Sie muss über ein Löschkonzept begründet sein. Das behandeln wir im Ratgeber [Videoüberwachung im Unternehmen DSGVO-konform](/ratgeber/videoueberwachung-unternehmen-dsgvo/).
+**ANR** (Automatic Network Replenishment) puffert bei Netzwerkausfall lokal in der Kamera und spielt die Lücke nach – wichtig bei Standorten mit instabiler Anbindung. Die Speicherdauer selbst ist kein technisches, sondern ein Datenschutz-Thema: Sie muss über ein Löschkonzept begründet sein. Das behandeln wir im Ratgeber [Videoüberwachung im Unternehmen DSGVO-konform](/ratgeber/videoueberwachung-unternehmen-dsgvo).
 
 ## Sonderfall: bestehende Analog-Verkabelung weiternutzen
 
-Nicht jede Nachrüstung braucht neue Kabel. Wo bereits Koaxialleitungen liegen (ältere Anlage, denkmalgeschütztes Gebäude, aufwendige Trassen), kann ein **Hybrid-XVR** analoge Kameras in TVI/AHD/CVI *und* neue IP-Kameras am selben Rekorder betreiben. Das FTronics-Modell dafür ist die [FR-8X](/produkte/fr-8x/) – 8 analoge plus bis zu 16 IP-Kanäle, 4K-HDMI-Ausgang, H.265, KI-Erkennung. So lässt sich ein Standort schrittweise auf 4K umstellen, ohne alles auf einmal zu verkabeln.
+Nicht jede Nachrüstung braucht neue Kabel. Wo bereits Koaxialleitungen liegen (ältere Anlage, denkmalgeschütztes Gebäude, aufwendige Trassen), kann ein **Hybrid-XVR** analoge Kameras in TVI/AHD/CVI *und* neue IP-Kameras am selben Rekorder betreiben. Das FTronics-Modell dafür ist die [FR-8X](/produkte/fr-8x) – 8 analoge plus bis zu 16 IP-Kanäle, 4K-HDMI-Ausgang, H.265, KI-Erkennung. So lässt sich ein Standort schrittweise auf 4K umstellen, ohne alles auf einmal zu verkabeln.
 
 ## Kombination in der Praxis: ein typisches Gewerbeobjekt
 
@@ -197,7 +198,7 @@ Ein mittelständischer Betrieb in der Metropolregion Rhein-Neckar – Halle, Hof
 - **Fassadenflucht / Perimeter:** Bullets mit langer IR-Reichweite entlang der Sichtachse.
 - **Rekorder:** ein NVR mit Kanalreserve, bei mehreren Gebäuden mit RAID.
 
-Welche Kombination für einen konkreten Standort sinnvoll ist, lässt sich am schnellsten über den [Konfigurator](/konfigurator/) eingrenzen oder in einem [Beratungstermin](/kontakt/) vor Ort. FTronics-Kameras sind eine patentierte Eigenmarke von FT Sicherheitstechnik und in anspruchsvollen Umgebungen im Einsatz – unter anderem in Aufträgen für Shell.
+Welche Kombination für einen konkreten Standort sinnvoll ist, lässt sich am schnellsten über den [Konfigurator](/konfigurator) eingrenzen oder in einem [Beratungstermin](/kontakt) vor Ort. FTronics-Kameras sind eine patentierte Eigenmarke von FT Sicherheitstechnik und in anspruchsvollen Umgebungen im Einsatz – unter anderem in Aufträgen für Shell.
 
 ## Häufige Fragen zu Kameratypen
 
@@ -223,7 +224,7 @@ Ja, mit einem Hybrid-XVR wie der FTronics FR-8X. Er betreibt analoge Kameras üb
 
 Dome, Bullet, Turret und PTZ sind keine konkurrierenden Produkte, sondern Werkzeuge für unterschiedliche Aufgaben an einem Objekt. Wer zuerst die Aufgabe je Punkt definiert – Übersicht, Detektion, Identifikation, Kennzeichen – und daraus Brennweite, Höhe und Lichtkonzept ableitet, kommt zu einer Anlage, die im Ernstfall verwertbare Bilder liefert statt nur Aufnahmen.
 
-FT Sicherheitstechnik plant, installiert und wartet Videoüberwachung im Umkreis von 50 km um Mannheim. Grenzen Sie Ihren Bedarf im [Konfigurator](/konfigurator/) ein oder vereinbaren Sie einen Termin über das [Kontaktformular](/kontakt/) – wir melden uns innerhalb von 24 Stunden.
+FT Sicherheitstechnik plant, installiert und wartet Videoüberwachung im Umkreis von 50 km um Mannheim, mehr dazu auf der Seite [Videoüberwachung für Gewerbe](/videoueberwachung-gewerbe). Grenzen Sie Ihren Bedarf im [Konfigurator](/konfigurator) ein oder vereinbaren Sie einen Termin über das [Kontaktformular](/kontakt) – wir melden uns innerhalb von 24 Stunden.
 
 ## Schema
 

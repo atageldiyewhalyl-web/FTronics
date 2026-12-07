@@ -288,6 +288,12 @@ export function StandardProductPage({ product }) {
             <Button href="/kontakt">{cta.advice}</Button>
             <Button variant="secondary" href="/produkte">{cta.products}</Button>
           </div>
+          {/* Crawl path from every product page to the service page that plans
+              and installs these products. */}
+          <p data-rev style={{ margin: '1.5rem 0 0', fontSize: 'var(--t-body-sm)', color: 'var(--fg-secondary)' }}>
+            Planung, Montage und Betreuung aus Mannheim:{' '}
+            <a href="/videoueberwachung-gewerbe" style={{ color: 'var(--fg)', textDecoration: 'underline', textUnderlineOffset: 3 }}>Videoüberwachung für Gewerbe</a>
+          </p>
         </div>
         <CtaFlatlay />
       </section>

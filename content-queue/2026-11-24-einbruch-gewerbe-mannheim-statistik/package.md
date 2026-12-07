@@ -83,7 +83,7 @@ Eine strukturierte Liste bietet der Ratgeber [Sicherheitskonzept für Unternehme
 
 ## Unsere Rolle
 
-FT Sicherheitstechnik sitzt in der Hafenbahnstraße in Mannheim und sichert seit 2013 Betriebe im Umkreis von 50 km. Wir bieten eine kostenlose Begehung, planen Alarmanlagen, Videoüberwachung und Zutrittskontrolle und installieren mit eigenen Technikern. Mehr dazu im Ratgeber [Sicherheitstechnik im Rhein-Neckar-Raum](/ratgeber/sicherheitstechnik-rhein-neckar-einzugsgebiet) und auf der Seite [Lösungen für Gewerbe](/loesungen-gewerbe).
+FT Sicherheitstechnik sitzt in der Hafenbahnstraße in Mannheim und sichert seit 2013 Betriebe im Umkreis von 50 km. Wir bieten eine kostenlose Begehung, planen [Alarmanlagen](/alarmanlagen-gewerbe), [Videoüberwachung](/videoueberwachung-gewerbe) und [Zutrittskontrolle](/zutrittskontrolle-gewerbe) und installieren mit eigenen Technikern. Mehr dazu im Ratgeber [Sicherheitstechnik im Rhein-Neckar-Raum](/ratgeber/sicherheitstechnik-rhein-neckar-einzugsgebiet) und auf der Seite [Lösungen für Gewerbe](/loesungen-gewerbe).
 
 ## Häufige Fragen
 

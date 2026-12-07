@@ -83,7 +83,7 @@ Details in den Ratgebern [Was kostet eine Alarmanlage?](/ratgeber/alarmanlage-ko
 - [ ] Besucherregelung und Videosprechanlage
 - [ ] Kopplung mit Zeiterfassung, wenn gewünscht
 
-Mehr in den Ratgebern [Videoüberwachung im Unternehmen](/ratgeber/videoueberwachung-unternehmen-dsgvo) und [Elektronische Schließanlage](/ratgeber/elektronische-schliessanlage-firma).
+Mehr in den Ratgebern [Videoüberwachung im Unternehmen](/ratgeber/videoueberwachung-unternehmen-dsgvo) und [Elektronische Schließanlage](/ratgeber/elektronische-schliessanlage-firma). Wie wir Kameras und Zutritt für Betriebe planen, zeigen die Seiten [Videoüberwachung für Gewerbe](/videoueberwachung-gewerbe) und [Zutrittskontrolle für Gewerbe](/zutrittskontrolle-gewerbe).
 
 ## Schritt 6: Brandschutz
 
@@ -92,7 +92,7 @@ Mehr in den Ratgebern [Videoüberwachung im Unternehmen](/ratgeber/videoueberwac
 - [ ] Rauch- oder Wärmemelder passend zum Raum
 - [ ] Wartungsfristen im Kalender
 
-Mehr im Ratgeber [Brandwarnanlage oder Brandmeldeanlage?](/ratgeber/brandwarnanlage-oder-brandmeldeanlage).
+Mehr im Ratgeber [Brandwarnanlage oder Brandmeldeanlage?](/ratgeber/brandwarnanlage-oder-brandmeldeanlage). Welche Prüffristen für eine Brandmeldeanlage gelten, steht im Beitrag [Brandmeldeanlage: Wartung und Inspektion](/ratgeber/brandmeldeanlage-wartung-pflichten-betrieb).
 
 ## Schritt 7: Organisation
 

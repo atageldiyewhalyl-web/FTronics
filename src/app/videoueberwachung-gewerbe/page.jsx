@@ -23,7 +23,7 @@ export const metadata = {
   twitter: { card: 'summary_large_image', title, description, images: ['/campaigns/video-gewerbe/site.webp'] },
 }
 
-// The full FTronics camera range plus the three common recorders. Models, image
+// The full FTronics camera range plus the common recorders. Models, image
 // sizes and specs come from the product catalogue (src/app/produkte).
 const products = [
   { name: 'FC-8D', slug: 'fc-8d', purpose: 'Für Flure & Lagerbereiche', kind: 'Dome-Kamera', features: '4K-Auflösung · IP67 · PoE', width: 600, height: 600 },
@@ -37,6 +37,9 @@ const products = [
   { name: 'FP-8T 20X', slug: 'fp-8t-20x', purpose: 'Für große Außenflächen', kind: 'Schwenkbare PTZ-Kamera', features: '20-fach-Zoom · Auto-Tracking', width: 500, height: 500 },
   { name: 'FP-8S 25X', slug: 'fp-8s-25x', purpose: 'Für weitläufige Gelände', kind: 'Schwenkbare PTZ-Kamera', features: '25-fach-Zoom · IR bis 100 m', width: 1080, height: 1080 },
   { name: 'FE-6L', slug: 'fe-6l', purpose: 'Für Aufzüge & enge Räume', kind: 'Aufzugkamera', features: '6 MP · KI-Erkennung · PoE', width: 392, height: 377 },
+  { name: 'Kennzeichenkamera', slug: 'kennzeichenkamera', purpose: 'Für Zufahrten & Schranken', kind: 'Kennzeichen-IP-Kamera', features: '4 MP · 8–32 mm Motorzoom · IP67', width: 606, height: 386 },
+  { name: 'Fisheye-Kamera', slug: 'fisheye-kamera', purpose: 'Für ganze Räume aus einem Punkt', kind: '360°-Fisheye-Kamera', features: '4K · 360° · IP65', width: 924, height: 918 },
+  { name: '4-Kanal-PoE-NVR', slug: 'poe-nvr-4-kanal', purpose: 'Für bis zu vier Kameras', kind: 'Netzwerk-Videorekorder mit PoE', features: '4 Kanäle · PoE · bis 12 MP', width: 1344, height: 764 },
   { name: 'FN-8', slug: 'fn-8', purpose: 'Für kleinere Anlagen', kind: 'Netzwerk-Videorekorder', features: '8 Kanäle · 4K', width: 2283, height: 1714 },
   { name: 'FN-16', slug: 'fn-16', purpose: 'Für Ihre lokale Aufzeichnung', kind: 'Netzwerk-Videorekorder', features: '16 Kanäle · 4K', width: 2283, height: 1714 },
   { name: 'FN-32', slug: 'fn-32', purpose: 'Für große Anlagen', kind: 'Netzwerk-Videorekorder', features: '32 Kanäle · 4K', width: 2283, height: 1714 },
