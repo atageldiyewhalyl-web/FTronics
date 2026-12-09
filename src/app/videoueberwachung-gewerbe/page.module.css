@@ -117,6 +117,7 @@
 .quoteCopy{padding:60px;max-width:53%}
 .quoteCopy h2{max-width:12ch}
 .quoteCopy p{font-size:16px;margin:20px 0 25px;max-width:34ch}
+.quoteCopy p a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .page .small{font-size:13px;line-height:1.7}
 .faqLayout{display:grid;grid-template-columns:.8fr 1.2fr;gap:90px}
 .faqLayout h2{margin-bottom:20px}

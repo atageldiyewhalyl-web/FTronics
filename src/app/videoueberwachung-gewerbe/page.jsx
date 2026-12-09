@@ -3,6 +3,7 @@ import { ScrollGallery } from '@/components/scroll'
 import { site, jsonLd, breadcrumbJsonLd } from '@/lib/site'
 import { GoogleLogo } from '@/components/GoogleLogo'
 import { StoryScene } from '@/components/StoryScene'
+import { ServiceGuide } from '@/components/ServiceGuide'
 import { ObjektVideo } from '../loesungen-gewerbe/ObjektVideo'
 import { InquiryForm } from './InquiryForm'
 import { MobileContact } from './MobileContact'
@@ -12,8 +13,19 @@ import styles from './page.module.css'
 import hero from '../loesungen-gewerbe/page.module.css'
 
 const route = '/videoueberwachung-gewerbe'
-const title = 'Videoüberwachung für Gewerbe in Mannheim'
-const description = 'Videoüberwachung für Lager, Einzelhandel und Betriebsgelände in Mannheim und Rhein-Neckar. Individuelle Planung, Installation und Betreuung. Jetzt Beratung anfragen.'
+const title = 'Videoüberwachung für Firmen in Mannheim'
+const description = 'Überwachungskameras für Firmen in Mannheim installieren lassen. Lager, Einzelhandel und Betriebsgelände, mit eigener Kameramarke FTronics und lokaler Aufzeichnung.'
+
+/* Ratgeber posts on business video surveillance, linked from the guide
+   section so this page is the one Google sees as the Mannheim service page. */
+const guides = [
+  { href: '/ratgeber/ueberwachungskamera-installieren-lassen-firma', label: 'Überwachungskamera installieren lassen: Ablauf' },
+  { href: '/ratgeber/videoueberwachung-kosten-unternehmen', label: 'Was kostet Videoüberwachung im Unternehmen?' },
+  { href: '/ratgeber/videoueberwachung-unternehmen-dsgvo', label: 'Videoüberwachung im Gewerbe und die DSGVO' },
+  { href: '/ratgeber/videoueberwachung-lagerhalle-logistik', label: 'Videoüberwachung für Lager und Logistik' },
+  { href: '/ratgeber/videoueberwachung-baustelle', label: 'Videoüberwachung auf der Baustelle' },
+  { href: '/ratgeber/kameratypen-dome-bullet-turret-ptz-vergleich', label: 'Kameratypen im Vergleich' },
+]
 
 export const metadata = {
   title,
@@ -113,7 +125,7 @@ export default function CommercialVideoPage() {
         <div className={`${styles.heroCopy} ${hero.heroCopy}`}>
           <p className={hero.place}><span className={hero.placeTag}>Gewerbe</span><span className={hero.placeArea}><PinIcon />Mannheim + 50 km Umkreis</span></p>
           <h1 id="page-title" tabIndex={-1} className={hero.title}>Videoüberwachung für Gewerbe in Mannheim.</h1>
-          <p className={hero.lead}>Kameras, Montage und Betreuung aus einer Hand. Persönlich vor Ort geplant, mit unserer eigenen Kameramarke FTronics.</p>
+          <p className={hero.lead}>Überwachungskameras für Lager, Geschäft und Betriebsgelände in Mannheim und Umgebung. Persönlich vor Ort geplant, installiert und betreut, mit unserer eigenen Kameramarke FTronics.</p>
           <div id="hero-actions" className={hero.actions}>
             <a href="#anfrage" className={`${styles.primary} ${hero.cta}`}>Beratung anfragen <span aria-hidden="true">↗</span></a>
             <a href={site.phoneHref} className={hero.call} aria-label={`Anrufen: ${site.phone}`}><PhoneIcon /><span className={hero.callLabel}>Anrufen</span></a>
@@ -228,11 +240,26 @@ export default function CommercialVideoPage() {
         <div className={hero.processCta}><AdviceLink /></div>
       </section>
 
+      <ServiceGuide
+        id="guide-heading"
+        className={`${styles.section} ${styles.shell}`}
+        eyebrow="Videoüberwachung für Firmen in Mannheim"
+        heading="Worauf es bei Ihrer Anlage ankommt."
+        guidesLabel="Ratgeber zur Videoüberwachung für Firmen"
+        guides={guides}
+        items={[
+          { title: 'Kamerapunkte vor Ort geplant', text: 'Wir legen bei einer Begehung fest, welche Bereiche jede Kamera zeigen soll, prüfen Licht, Montagehöhe und Kabelwege und planen nur die Kameras, die Ihr Objekt braucht. In Mannheim, Heidelberg, Ludwigshafen und im Umkreis von 50 km.' },
+          { title: 'Eigene Kameras von FTronics', text: 'Dome-, Bullet- und Panoramakameras bis 4K sowie Netzwerk-Videorekorder aus unserer eigenen Marke, passend für Eingänge, Höfe, Kassen und weite Flächen.' },
+          { title: 'Aufzeichnung vor Ort', text: 'Ihre Aufnahmen können lokal auf einem Rekorder in Ihrem Betrieb gespeichert werden, ohne Cloud-Speicher. Bei Bedarf sehen Sie aus der Ferne nach.' },
+          { title: 'Datenschutz mitgedacht', text: 'Blickwinkel, Hinweisschilder und Speicherdauer planen wir so, dass die Anlage zu den Regeln für Videoüberwachung im Betrieb passt.' },
+        ]}
+      />
+
       {/* Desktop only: on phones the closing CTA below covers it. */}
       <section className={`${styles.quoteSection} ${styles.shell} ${styles.desktopOnly}`} aria-labelledby="cost-heading">
         <div className={styles.quoteVisual}>
           <Image src="/campaigns/video-gewerbe/planning-background.webp" alt="Kameraplanung mit Grundriss und Netzwerktechnik" fill sizes="(max-width: 767px) 100vw, 1200px" />
-          <div className={styles.quoteCopy}><h2 id="cost-heading">Was kostet Ihr System?</h2><p>Fläche, Kameras und Montage bestimmen den Preis. Sie erhalten ein Angebot passend zu Ihrem Objekt.</p><AdviceLink /></div>
+          <div className={styles.quoteCopy}><h2 id="cost-heading">Was kostet Ihr System?</h2><p>Fläche, Kameras und Montage bestimmen den Preis. Sie erhalten ein Angebot passend zu Ihrem Objekt. Die Kostentreiber erklärt der Ratgeber <a href="/ratgeber/videoueberwachung-kosten-unternehmen">Was kostet Videoüberwachung im Unternehmen?</a></p><AdviceLink /></div>
         </div>
       </section>
 

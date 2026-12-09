@@ -1,6 +1,7 @@
 ---
 client: FT Sicherheitstechnik (FTST)
 date: 2026-11-24
+updated: 2026-12-09
 slug: zutrittskontrolle-kosten-unternehmen
 status: ready
 primary_keyword: zutrittskontrolle kosten
@@ -18,6 +19,8 @@ image_alt: Büroeingang mit Glastür, Kartenleser und Türöffner, im Vordergrun
 # Was kostet eine Zutrittskontrolle? Kosten pro Tür, Software und laufende Kosten
 
 **Kurz gesagt:** Die Kosten einer Zutrittskontrolle hängen vor allem von der **Zahl der Türen** und der **Art jeder Tür** ab: Ein elektronischer **Zylinder** an einer Bürotür ist deutlich einfacher als ein **verkabelter Leser mit Türöffner** am Haupteingang mit Fluchttür-Anforderungen. Dazu kommen **Software**, **Medien** (Chips, Karten), **Montage** und gegebenenfalls **laufende Lizenzen**. Wer klein mit den wichtigsten Türen anfängt und ein erweiterbares System wählt, hält die Einstiegskosten niedrig.
+
+> Sie brauchen ein Angebot für Ihre Türen? Alles zu unserer [Zutrittskontrolle für Firmen in Mannheim](/zutrittskontrolle-gewerbe) mit kostenloser Begehung im Umkreis von 50 km.
 
 ## Kostentreiber pro Tür
 

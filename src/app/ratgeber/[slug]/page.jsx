@@ -248,14 +248,14 @@ const ctaByCategory = {
     title: 'Kamerapunkte für Ihr Gelände planen lassen',
     text: 'Wir prüfen Blickwinkel, Licht und Speicherung vor Ort und planen nur die Kameras, die Ihr Objekt wirklich braucht.',
     href: '/videoueberwachung-gewerbe',
-    label: 'Videoüberwachung für Gewerbe',
+    label: 'Videoüberwachung für Firmen in Mannheim',
     kicker: 'Videoüberwachung',
   },
   'Zutrittskontrolle': {
     title: 'Zutritt und Zeiterfassung sauber lösen',
     text: 'Wir planen Türen, Berechtigungen und Terminals so, dass sie zu Ihren Abläufen und zum Datenschutz passen.',
     href: '/zutrittskontrolle-gewerbe',
-    label: 'Zutrittskontrolle für Gewerbe',
+    label: 'Zutrittskontrolle für Firmen in Mannheim',
     kicker: 'Zutrittskontrolle',
   },
   /* No dedicated fire page exists yet, so the link lands on the Brandwarnung

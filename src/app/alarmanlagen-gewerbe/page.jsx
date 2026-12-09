@@ -2,6 +2,7 @@ import Image from 'next/image'
 import { site, jsonLd, breadcrumbJsonLd } from '@/lib/site'
 import { GoogleLogo } from '@/components/GoogleLogo'
 import { StoryScene } from '@/components/StoryScene'
+import { ServiceGuide } from '@/components/ServiceGuide'
 import { ObjektVideo } from '../loesungen-gewerbe/ObjektVideo'
 import { InquiryForm } from '../videoueberwachung-gewerbe/InquiryForm'
 import { MobileContact } from '../videoueberwachung-gewerbe/MobileContact'
@@ -198,24 +199,20 @@ export default function CommercialAlarmPage() {
         </div>
       </section>
 
-      <section className={`${shared.section} ${shared.shell} ${styles.guide}`} aria-labelledby="guide-heading">
-        <p className={shared.eyebrow}>Alarmanlage für Gewerbe in Mannheim</p>
-        <h2 id="guide-heading">Worauf es bei Ihrer Anlage ankommt.</h2>
-        <div className={styles.guideLayout}>
-          <dl className={styles.components}>
-            <div><dt>Planung nach Ihrem Objekt</dt><dd>Wir zählen Türen, Tore und Fenster, legen Zonen nach Ihren Arbeitszeiten fest und planen Funk, Kabel oder Hybrid. Für Betriebe in Mannheim, Heidelberg, Ludwigshafen und im Umkreis von 50 km.</dd></div>
-            <div><dt>Normklasse und Versicherung</dt><dd>Verlangt Ihr Versicherer eine bestimmte Anlage, planen wir nach DIN EN 50131 in Grad 2 oder 3 und dokumentieren alles für den Nachweis.</dd></div>
-            <div><dt>Alarmweg und Aufschaltung</dt><dd>Sirene, Meldung aufs Handy oder Aufschaltung auf eine Notrufleitstelle. Sie legen fest, wer reagiert.</dd></div>
-            <div><dt>Wartung und Service</dt><dd>Regelmäßige Wartung, Erweiterungen und ein fester Ansprechpartner aus der Hafenbahnstraße in Mannheim.</dd></div>
-          </dl>
-          <nav className={styles.guideLinks} aria-label="Ratgeber zu Alarmanlagen für Gewerbe">
-            <p>Mehr im Ratgeber</p>
-            <ul>
-              {guides.map((g) => <li key={g.href}><a href={g.href}>{g.label} <span aria-hidden="true">→</span></a></li>)}
-            </ul>
-          </nav>
-        </div>
-      </section>
+      <ServiceGuide
+        id="guide-heading"
+        className={`${shared.section} ${shared.shell}`}
+        eyebrow="Alarmanlage für Gewerbe in Mannheim"
+        heading="Worauf es bei Ihrer Anlage ankommt."
+        guidesLabel="Ratgeber zu Alarmanlagen für Gewerbe"
+        guides={guides}
+        items={[
+          { title: 'Planung nach Ihrem Objekt', text: 'Wir zählen Türen, Tore und Fenster, legen Zonen nach Ihren Arbeitszeiten fest und planen Funk, Kabel oder Hybrid. Für Betriebe in Mannheim, Heidelberg, Ludwigshafen und im Umkreis von 50 km.' },
+          { title: 'Normklasse und Versicherung', text: 'Verlangt Ihr Versicherer eine bestimmte Anlage, planen wir nach DIN EN 50131 in Grad 2 oder 3 und dokumentieren alles für den Nachweis.' },
+          { title: 'Alarmweg und Aufschaltung', text: 'Sirene, Meldung aufs Handy oder Aufschaltung auf eine Notrufleitstelle. Sie legen fest, wer reagiert.' },
+          { title: 'Wartung und Service', text: 'Regelmäßige Wartung, Erweiterungen und ein fester Ansprechpartner aus der Hafenbahnstraße in Mannheim.' },
+        ]}
+      />
 
       <section className={`${shared.shell} ${styles.costSection} ${shared.desktopOnly}`} aria-labelledby="cost-heading">
         <div className={styles.costPanel}>

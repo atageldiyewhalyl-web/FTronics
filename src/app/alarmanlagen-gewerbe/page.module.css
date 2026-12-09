@@ -19,16 +19,6 @@
 .components dt{font-size:21px;font-weight:600;letter-spacing:-.02em;line-height:1.3}
 .components dd{margin:6px 0 0;font-size:15px;color:var(--landing-muted);line-height:1.65;max-width:42ch}
 
-/* "Worauf es ankommt": text that names the service and city, beside links
-   to the Ratgeber posts on business alarms. */
-.guideLayout{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:56px;align-items:start;margin-top:34px}
-.guide .components dd{max-width:58ch}
-.guideLinks{background:var(--landing-surface);border-radius:20px;padding:28px 30px}
-.guideLinks>p{font-size:12px;font-weight:600;letter-spacing:.045em;text-transform:uppercase;color:var(--ft-red-brand);margin:0 0 12px}
-.guideLinks ul{list-style:none;margin:0;padding:0;display:grid}
-.guideLinks li+li{border-top:1px solid rgba(0,0,0,.08)}
-.guideLinks a{display:flex;justify-content:space-between;gap:16px;padding:13px 0;font-size:15px;font-weight:500;line-height:1.4;text-decoration:none}
-.guideLinks a:hover{color:var(--ft-red-brand)}
 .costPanel p a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 
 .costSection{padding-bottom:76px}
@@ -41,7 +31,6 @@
   .alarmLayout{grid-template-columns:1fr;gap:24px}
   .technology{gap:30px}.components{gap:19px}.components dt{font-size:19px}
   .costPanel{padding:32px;column-gap:30px}
-  .guideLayout{grid-template-columns:1fr;gap:32px}
 }
 @media(max-width:767px){
   .alarmSection>h2,.alarmSection>p,.techSection>h2,.techSection>p{text-align:center;margin-inline:auto}
@@ -53,6 +42,4 @@
   .alarmSteps h3{font-size:16.5px;margin:3px 0 5px}.alarmSteps p{font-size:13.5px}
   .technology{grid-template-columns:1fr;gap:24px}.detailStory{border-radius:18px}
   .components{gap:20px}.components dt{font-size:19px}.components dd{font-size:14px;max-width:none}
-  .guideLayout{grid-template-columns:1fr;gap:26px;margin-top:22px}.guide .components dd{max-width:none}
-  .guideLinks{padding:20px 20px;border-radius:18px}.guideLinks a{font-size:14.5px;padding:12px 0}
 }

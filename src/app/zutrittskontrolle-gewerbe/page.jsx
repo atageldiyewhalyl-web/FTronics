@@ -2,6 +2,7 @@ import Image from 'next/image'
 import { site, jsonLd, breadcrumbJsonLd } from '@/lib/site'
 import { GoogleLogo } from '@/components/GoogleLogo'
 import { StoryScene } from '@/components/StoryScene'
+import { ServiceGuide } from '@/components/ServiceGuide'
 import { ObjektVideo } from '../loesungen-gewerbe/ObjektVideo'
 import { InquiryForm } from '../videoueberwachung-gewerbe/InquiryForm'
 import { MobileContact } from '../videoueberwachung-gewerbe/MobileContact'
@@ -11,8 +12,19 @@ import styles from './page.module.css'
 import hero from '../loesungen-gewerbe/page.module.css'
 
 const route = '/zutrittskontrolle-gewerbe'
-const title = 'Zutrittskontrolle für Gewerbe in Mannheim'
-const description = 'Zutrittskontrolle für Büro, Praxis, Lager und Betriebsgelände in Mannheim und Rhein-Neckar. RFID, PIN und App mit Planung, Montage und Einweisung.'
+const title = 'Zutrittskontrolle für Firmen in Mannheim'
+const description = 'Zutrittskontrollsysteme für Firmen in Mannheim und Rhein-Neckar. Transponder, RFID-Karte, PIN oder App für Büro, Praxis, Lager und Tore, mit Planung, Montage und Einweisung.'
+
+/* Ratgeber posts on business access control, linked from the guide section
+   so this page is the one Google sees as the Mannheim service page. */
+const guides = [
+  { href: '/ratgeber/zutrittskontrolle-kosten-unternehmen', label: 'Was kostet eine Zutrittskontrolle?' },
+  { href: '/ratgeber/zutrittskontrolle-unternehmen-systeme-vergleich', label: 'Zutrittskontrollsysteme im Vergleich' },
+  { href: '/ratgeber/elektronische-schliessanlage-firma', label: 'Elektronische Schließanlage für Firmen' },
+  { href: '/ratgeber/zutrittskontrolle-betriebsrat-dsgvo', label: 'Zutrittskontrolle, Betriebsrat und DSGVO' },
+  { href: '/ratgeber/kennzeichenerkennung-zufahrt-firmengelaende', label: 'Kennzeichenerkennung für die Zufahrt' },
+  { href: '/ratgeber/videosprechanlage-firma', label: 'Videosprechanlage für Firmen' },
+]
 const imageRoot = '/campaigns/access-gewerbe'
 
 export const metadata = {
@@ -114,7 +126,7 @@ export default function CommercialAccessControlPage() {
         <div className={`${shared.heroCopy} ${hero.heroCopy}`}>
           <p className={hero.place}><span className={hero.placeTag}>Gewerbe</span><span className={hero.placeArea}><PinIcon />Mannheim + 50 km Umkreis</span></p>
           <h1 id="page-title" tabIndex={-1} className={hero.title}>Zutrittskontrolle für Gewerbe in Mannheim.</h1>
-          <p className={hero.lead}>Bestimmen Sie, wer wann wohin darf. Individuell geplant, fachgerecht montiert und persönlich betreut.</p>
+          <p className={hero.lead}>Bestimmen Sie, wer wann wohin darf. Mit Transponder, Karte, PIN oder App für Büro, Praxis, Lager und Betriebsgelände in Mannheim und Umgebung.</p>
           <div id="hero-actions" className={hero.actions}>
             <a href="#anfrage" className={`${shared.primary} ${hero.cta}`}>Beratung anfragen <span aria-hidden="true">↗</span></a>
             <a href={site.phoneHref} className={hero.call} aria-label={`Anrufen: ${site.phone}`}><PhoneIcon /><span className={hero.callLabel}>Anrufen</span></a>
@@ -212,10 +224,25 @@ export default function CommercialAccessControlPage() {
         </aside>
       </section>
 
+      <ServiceGuide
+        id="guide-heading"
+        className={`${shared.section} ${shared.shell}`}
+        eyebrow="Zutrittskontrolle für Firmen in Mannheim"
+        heading="Worauf es bei Ihrem System ankommt."
+        guidesLabel="Ratgeber zur Zutrittskontrolle für Firmen"
+        guides={guides}
+        items={[
+          { title: 'Planung an Ihren Türen', text: 'Wir sehen uns jede Tür, jedes Tor und die Abläufe vor Ort an und planen Leser, Türtechnik und Berechtigungen dazu. In Mannheim, Heidelberg, Ludwigshafen und im Umkreis von 50 km.' },
+          { title: 'Das passende Medium', text: 'Transponder, RFID-Karte, PIN oder App. Je nach Tür und Nutzergruppe auch kombiniert, zum Beispiel als elektronische Schließanlage für Innentüren.' },
+          { title: 'Datenschutz und Betriebsrat', text: 'Zweck, Zugriffsrechte und Speicherdauer legen wir vor der Einrichtung fest, damit Datenschutzbeauftragte und Betriebsrat früh mitreden können.' },
+          { title: 'Montage und Einweisung', text: 'Installation durch eigene Techniker, Einweisung der zuständigen Personen und ein fester Ansprechpartner für Änderungen.' },
+        ]}
+      />
+
       <section className={`${shared.shell} ${styles.costSection} ${shared.desktopOnly}`} aria-labelledby="cost-heading">
         <div className={styles.costPanel}>
           <h2 id="cost-heading">Was kostet Ihre Zutrittskontrolle?</h2>
-          <p>Türen, Tore, Nutzergruppen und Identifikationsarten bestimmen den Umfang. Sie erhalten ein individuelles Angebot mit Technik, Montage und Einweisung.</p>
+          <p>Türen, Tore, Nutzergruppen und Identifikationsarten bestimmen den Umfang. Sie erhalten ein individuelles Angebot mit Technik, Montage und Einweisung. Die Kostentreiber erklärt der Ratgeber <a href="/ratgeber/zutrittskontrolle-kosten-unternehmen">Was kostet eine Zutrittskontrolle?</a></p>
           <AdviceLink />
         </div>
       </section>

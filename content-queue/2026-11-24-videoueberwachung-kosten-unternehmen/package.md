@@ -1,6 +1,7 @@
 ---
 client: FT Sicherheitstechnik (FTST)
 date: 2026-11-24
+updated: 2026-12-09
 slug: videoueberwachung-kosten-unternehmen
 status: ready
 primary_keyword: videoüberwachung kosten
@@ -18,6 +19,8 @@ image_alt: Netzwerk-Videorekorder und PoE-Switch mit beschrifteten Kabeln in ein
 # Was kostet Videoüberwachung im Unternehmen? Kostentreiber und faire Angebote
 
 **Kurz gesagt:** Den Preis einer gewerblichen Videoüberwachung bestimmen die **Zahl der Kamerapunkte**, die **Aufgabe** jedes Punkts (Übersicht oder Erkennung), die **Montage** (Höhe, Kabelwege, Außenbereich), der **Rekorder** mit Speicherkapazität und die **Netzwerkintegration**. Laufende Kosten sind gering, wenn lokal aufgezeichnet wird statt in einer Cloud mit Monatsgebühr. Ein seriöses Angebot entsteht erst nach einer Begehung, weil Licht, Abstände und Kabelwege vor Ort entscheiden.
+
+> Sie brauchen ein Angebot für Ihr Objekt? Alles zu unserer [Videoüberwachung für Firmen in Mannheim](/videoueberwachung-gewerbe) mit kostenloser Begehung im Umkreis von 50 km.
 
 ## Die sechs Kostentreiber
 
@@ -84,7 +87,7 @@ Mehr dazu im Ratgeber [Analoge Kameras auf IP umrüsten](/ratgeber/analoge-kamer
 3. **Schriftliches Angebot** mit Speicherdauer, Funktionen und Montageaufwand.
 4. **Installation** durch eigene Techniker, Einrichtung und Einweisung.
 
-Mehr zur Technik auf der Seite [Videoüberwachung für Gewerbe](/videoueberwachung-gewerbe) und im Ratgeber [Kameratypen im Vergleich](/ratgeber/kameratypen-dome-bullet-turret-ptz-vergleich).
+Mehr zur Technik auf der Seite [Videoüberwachung für Firmen in Mannheim](/videoueberwachung-gewerbe) und im Ratgeber [Kameratypen im Vergleich](/ratgeber/kameratypen-dome-bullet-turret-ptz-vergleich).
 
 ## Häufige Fragen
 
