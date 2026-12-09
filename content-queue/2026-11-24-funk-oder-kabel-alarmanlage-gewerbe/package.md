@@ -77,7 +77,7 @@ Bei Funk zahlen Sie mehr für die Komponenten, bei Kabel mehr für die Montageze
 2. **Neubau oder große Halle:** Kabel als Grundgerüst, Funk für Ergänzungen.
 3. **Alte Kabelanlage vorhanden:** prüfen, was weiter genutzt werden kann, und auf eine Hybrid-Zentrale umstellen.
 
-Welche Variante für Ihr Objekt passt, klären wir bei einer kostenlosen Begehung im Umkreis von 50 km um Mannheim – inklusive Funkmessung an kritischen Stellen. Mehr zur Technik auf der Seite [Alarmanlagen für Gewerbe](/alarmanlagen-gewerbe) und im Artikel [Ajax Alarmanlage für Gewerbe](/ratgeber/ajax-alarmanlage-gewerbe).
+Welche Variante für Ihr Objekt passt, klären wir bei einer kostenlosen Begehung im Umkreis von 50 km um Mannheim – inklusive Funkmessung an kritischen Stellen. Mehr zur Technik auf der Seite [Alarmanlage für Gewerbe in Mannheim](/alarmanlagen-gewerbe) und im Artikel [Ajax Alarmanlage für Gewerbe](/ratgeber/ajax-alarmanlage-gewerbe).
 
 ## Häufige Fragen
 

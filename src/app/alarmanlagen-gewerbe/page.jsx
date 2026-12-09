@@ -11,8 +11,19 @@ import styles from './page.module.css'
 import hero from '../loesungen-gewerbe/page.module.css'
 
 const route = '/alarmanlagen-gewerbe'
-const title = 'Alarmanlagen für Gewerbe in Mannheim'
-const description = 'Einbruchschutz für Büro, Geschäft und Lager in Mannheim und Rhein-Neckar. Ajax-Alarmanlagen mit individueller Planung, Montage und Einweisung. Jetzt Beratung anfragen.'
+const title = 'Alarmanlage für Gewerbe in Mannheim'
+const description = 'Alarmanlage für Gewerbe in Mannheim und Rhein-Neckar. Einbruchschutz für Büro, Geschäft, Praxis und Lager, geplant, montiert und gewartet vom Fachbetrieb seit 2013.'
+
+/* Ratgeber posts on business alarms. Linked from the guide section so this
+   page, not the posts, is the one Google sees as the Mannheim service page. */
+const guides = [
+  { href: '/ratgeber/alarmanlage-kosten-gewerbe', label: 'Was kostet eine Alarmanlage für Gewerbe?' },
+  { href: '/ratgeber/funk-oder-kabel-alarmanlage-gewerbe', label: 'Funk oder Kabel: welche Alarmanlage für Betriebe?' },
+  { href: '/ratgeber/alarmanlage-buero-praxis-kanzlei', label: 'Alarmanlage für Büro, Praxis und Kanzlei' },
+  { href: '/ratgeber/einbruchmeldeanlage-vds-grad-2-3', label: 'VdS-Klassen und Grad 2 oder 3 nach DIN EN 50131' },
+  { href: '/ratgeber/alarmanlage-aufschaltung-notrufleitstelle', label: 'Aufschaltung auf eine Notrufleitstelle' },
+  { href: '/ratgeber/alarmanlage-wartung-gewerbe', label: 'Wartung der gewerblichen Alarmanlage' },
+]
 const imageRoot = '/campaigns/alarm-gewerbe'
 
 export const metadata = {
@@ -102,7 +113,7 @@ export default function CommercialAlarmPage() {
         <div className={`${shared.heroCopy} ${hero.heroCopy}`}>
           <p className={hero.place}><span className={hero.placeTag}>Gewerbe</span><span className={hero.placeArea}><PinIcon />Mannheim + 50 km Umkreis</span></p>
           <h1 id="page-title" tabIndex={-1} className={hero.title}>Alarmanlagen für Gewerbe in Mannheim.</h1>
-          <p className={hero.lead}>Einbruchschutz für Ihren Betrieb. Individuell geplant, fachgerecht montiert und persönlich betreut.</p>
+          <p className={hero.lead}>Einbruchschutz für Büro, Geschäft, Praxis und Lager in Mannheim und Umgebung. Individuell geplant, fachgerecht montiert und persönlich betreut.</p>
           <div id="hero-actions" className={hero.actions}>
             <a href="#anfrage" className={`${shared.primary} ${hero.cta}`}>Beratung anfragen <span aria-hidden="true">↗</span></a>
             <a href={site.phoneHref} className={hero.call} aria-label={`Anrufen: ${site.phone}`}><PhoneIcon /><span className={hero.callLabel}>Anrufen</span></a>
@@ -187,10 +198,29 @@ export default function CommercialAlarmPage() {
         </div>
       </section>
 
+      <section className={`${shared.section} ${shared.shell} ${styles.guide}`} aria-labelledby="guide-heading">
+        <p className={shared.eyebrow}>Alarmanlage für Gewerbe in Mannheim</p>
+        <h2 id="guide-heading">Worauf es bei Ihrer Anlage ankommt.</h2>
+        <div className={styles.guideLayout}>
+          <dl className={styles.components}>
+            <div><dt>Planung nach Ihrem Objekt</dt><dd>Wir zählen Türen, Tore und Fenster, legen Zonen nach Ihren Arbeitszeiten fest und planen Funk, Kabel oder Hybrid. Für Betriebe in Mannheim, Heidelberg, Ludwigshafen und im Umkreis von 50 km.</dd></div>
+            <div><dt>Normklasse und Versicherung</dt><dd>Verlangt Ihr Versicherer eine bestimmte Anlage, planen wir nach DIN EN 50131 in Grad 2 oder 3 und dokumentieren alles für den Nachweis.</dd></div>
+            <div><dt>Alarmweg und Aufschaltung</dt><dd>Sirene, Meldung aufs Handy oder Aufschaltung auf eine Notrufleitstelle. Sie legen fest, wer reagiert.</dd></div>
+            <div><dt>Wartung und Service</dt><dd>Regelmäßige Wartung, Erweiterungen und ein fester Ansprechpartner aus der Hafenbahnstraße in Mannheim.</dd></div>
+          </dl>
+          <nav className={styles.guideLinks} aria-label="Ratgeber zu Alarmanlagen für Gewerbe">
+            <p>Mehr im Ratgeber</p>
+            <ul>
+              {guides.map((g) => <li key={g.href}><a href={g.href}>{g.label} <span aria-hidden="true">→</span></a></li>)}
+            </ul>
+          </nav>
+        </div>
+      </section>
+
       <section className={`${shared.shell} ${styles.costSection} ${shared.desktopOnly}`} aria-labelledby="cost-heading">
         <div className={styles.costPanel}>
           <h2 id="cost-heading">Was kostet Ihre Alarmanlage?</h2>
-          <p>Zugänge, Raumaufteilung und Meldewege bestimmen den Umfang. Sie erhalten ein individuelles Angebot mit Technik, Montage und optionalen Folgekosten.</p>
+          <p>Zugänge, Raumaufteilung und Meldewege bestimmen den Umfang. Sie erhalten ein individuelles Angebot mit Technik, Montage und optionalen Folgekosten. Die sieben Kostentreiber erklärt unser Ratgeber <a href="/ratgeber/alarmanlage-kosten-gewerbe">Was kostet eine Alarmanlage für Gewerbe?</a></p>
           <AdviceLink />
         </div>
       </section>

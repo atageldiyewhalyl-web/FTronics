@@ -89,7 +89,7 @@ Funkanlagen sind hier im Vorteil: Sie lassen sich beim Umzug abbauen und in den 
 4. **Einrichtung der App** für alle Nutzer und Einweisung des Teams.
 5. **Wartung** einmal im Jahr, Anpassung bei Personalwechsel.
 
-Mehr zur Technik auf der Seite [Alarmanlagen für Gewerbe](/alarmanlagen-gewerbe). Zur Orientierung beim Budget hilft der Ratgeber [Was kostet eine Alarmanlage für Gewerbe?](/ratgeber/alarmanlage-kosten-gewerbe).
+Mehr zur Technik auf der Seite [Alarmanlage für Gewerbe in Mannheim](/alarmanlagen-gewerbe). Zur Orientierung beim Budget hilft der Ratgeber [Was kostet eine Alarmanlage für Gewerbe?](/ratgeber/alarmanlage-kosten-gewerbe).
 
 ## Häufige Fragen
 

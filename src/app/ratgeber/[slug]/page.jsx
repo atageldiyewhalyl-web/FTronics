@@ -241,7 +241,7 @@ const ctaByCategory = {
     title: 'Alarmanlage für Ihren Betrieb planen lassen',
     text: 'Wir sehen uns Ihr Objekt an, legen Meldergruppen und Alarmweg fest und nennen Ihnen danach einen verbindlichen Preis.',
     href: '/alarmanlagen-gewerbe',
-    label: 'Alarmanlagen für Gewerbe',
+    label: 'Alarmanlagen für Gewerbe in Mannheim',
     kicker: 'Alarmanlagen',
   },
   'Videoüberwachung': {
