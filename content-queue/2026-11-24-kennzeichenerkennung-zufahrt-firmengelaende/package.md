@@ -86,7 +86,7 @@ Oft ist die Kombination am besten: Kennzeichen für Mitarbeitende, Sprechanlage 
 4. **Einrichtung** der Freigabelisten und Speicherfristen.
 5. **Testphase** mit Auswertung der Erkennungsrate bei Tag, Nacht und Regen.
 
-Wir arbeiten im Umkreis von 50 km um Mannheim. Mehr zur Zutrittstechnik auf der Seite [Zutrittskontrolle für Gewerbe](/zutrittskontrolle-gewerbe), mehr zu Kameras für Zufahrt und Gelände auf der Seite [Videoüberwachung für Gewerbe](/videoueberwachung-gewerbe).
+Wir arbeiten im Umkreis von 50 km um Mannheim. Mehr zur Zutrittstechnik auf der Seite [Zutrittskontrolle für Gewerbe](/zutrittskontrolle-gewerbe), mehr zu Kameras für Zufahrt und Gelände auf der Seite [Videoüberwachung für Gewerbe](/videoueberwachung-gewerbe). Die Kennzeichenerkennung sichert den Engpass an der Schranke; für Zaun, Hof und das übrige Betriebsgelände gehört dazu ein abgestimmter [Perimeterschutz für Firmengelände](/ratgeber/perimeterschutz-firmengelaende).
 
 ## Häufige Fragen
 
@@ -108,7 +108,7 @@ Wird beim Build aus `src/lib/ratgeber-posts.js` erzeugt.
 
 ## Internal links
 
-**Outbound:** /produkte/fn-64-pro · /ratgeber/videoueberwachung-unternehmen-dsgvo · /ratgeber/zutrittskontrolle-unternehmen-systeme-vergleich · /zutrittskontrolle-gewerbe
+**Outbound:** /produkte/fn-64-pro · /ratgeber/videoueberwachung-unternehmen-dsgvo · /ratgeber/zutrittskontrolle-unternehmen-systeme-vergleich · /zutrittskontrolle-gewerbe · /ratgeber/perimeterschutz-firmengelaende
 
 ## Images
 

@@ -30,6 +30,8 @@ image_alt: Logistikhof mit Laderampen und Kameras an der Hallenwand über den To
 | Außenlager und Zaun | Perimeter, Einbruch | Bullet mit KI und Linienüberschreitung |
 | Kommissionierung, Versandtisch | Nachweis bei Reklamationen | Dome von oben |
 
+Hof, Außenlager und Zaun gehören zum Außengelände: Wer Zufahrt, Hof und Grundstücksgrenze als zusammenhängenden [Perimeterschutz für Firmengelände](/ratgeber/perimeterschutz-firmengelaende) plant, erkennt unbefugtes Betreten, bevor jemand an Rampe oder Hallentor steht.
+
 ## Schäden und Reklamationen belegen
 
 Ein großer Nutzen im Alltag: **Beweise bei Transportschäden**. Ein Spediteur behauptet, die Palette sei schon beschädigt übergeben worden? Mit einer Kamera über jeder Rampe und einer sauberen Zeitstempelung lässt sich das in Minuten klären.
@@ -100,7 +102,7 @@ Wird beim Build aus `src/lib/ratgeber-posts.js` erzeugt.
 
 ## Internal links
 
-**Outbound:** /ratgeber/ki-videoanalyse-personenerkennung · /ratgeber/alarmanlage-lagerhalle · /produkte/fn-32 · /produkte/fn-64-pro · /ratgeber/videoueberwachung-unternehmen-dsgvo · /videoueberwachung-gewerbe
+**Outbound:** /ratgeber/ki-videoanalyse-personenerkennung · /ratgeber/alarmanlage-lagerhalle · /produkte/fn-32 · /produkte/fn-64-pro · /ratgeber/videoueberwachung-unternehmen-dsgvo · /videoueberwachung-gewerbe · /ratgeber/perimeterschutz-firmengelaende
 
 ## Images
 
