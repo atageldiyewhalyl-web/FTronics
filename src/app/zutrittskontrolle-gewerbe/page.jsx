@@ -22,6 +22,7 @@ const guides = [
   { href: '/ratgeber/zutrittskontrolle-unternehmen-systeme-vergleich', label: 'Zutrittskontrollsysteme im Vergleich' },
   { href: '/ratgeber/elektronische-schliessanlage-firma', label: 'Elektronische Schließanlage für Firmen' },
   { href: '/ratgeber/zutrittskontrolle-betriebsrat-dsgvo', label: 'Zutrittskontrolle, Betriebsrat und DSGVO' },
+  { href: '/ratgeber/fluchttuerterminal-gewerbe', label: 'Fluchttürterminal für Unternehmen' },
   { href: '/ratgeber/kennzeichenerkennung-zufahrt-firmengelaende', label: 'Kennzeichenerkennung für die Zufahrt' },
   { href: '/ratgeber/videosprechanlage-firma', label: 'Videosprechanlage für Firmen' },
 ]

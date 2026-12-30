@@ -143,7 +143,7 @@ Wie das bei uns zusammenspielt, steht auf den Seiten [Zutrittskontrolle für Fir
 
 ## Was bei der Installation zählt
 
-- **Türtechnik prüfen.** Nicht jede Tür trägt jeden Beschlag; Brandschutztüren haben eigene Anforderungen, und Fluchttüren dürfen in Fluchtrichtung nie blockiert sein.
+- **Türtechnik prüfen.** Nicht jede Tür trägt jeden Beschlag; Brandschutztüren haben eigene Anforderungen, und Fluchttüren dürfen in Fluchtrichtung nie blockiert sein. Wie sich Notausgänge elektrisch sichern lassen, ohne die Flucht zu behindern, erklärt der Ratgeber [Fluchttürterminal für Unternehmen](/ratgeber/fluchttuerterminal-gewerbe).
 - **Notfallkonzept.** Was passiert bei Stromausfall? Fail-safe (Tür entriegelt) oder fail-secure (Tür bleibt verriegelt) ist eine Entscheidung pro Tür, nicht pro Gebäude — und sie hat mit Brand- und Fluchtwegkonzept zu tun.
 - **Netzwerk und Redundanz.** Offline-Fähigkeit der Leser stellt sicher, dass bei Netzausfall die zuletzt gültigen Berechtigungen weiter greifen.
 - **Übergabe und Schulung.** Wer Berechtigungen vergeben darf, muss das System bedienen können. Wir übergeben die Anlage mit Dokumentation und Einweisung.
@@ -259,6 +259,7 @@ Ein Berechtigungskonzept entsteht am Grundriss, nicht am Telefon. Wir sehen uns 
 - Sicherheitstechnik für Gewerbe & Industrie → `/loesungen-gewerbe` (verified exists)
 - System-Konfigurator → `/konfigurator` (verified exists)
 - Beratung anfragen → `/kontakt` (verified exists)
+- Fluchttürterminal für Unternehmen → `/ratgeber/fluchttuerterminal-gewerbe`
 
 **Inbound (implementer must add these):**
 - On `/loesungen-gewerbe`, "Zutrittskontrolle" card: link "RFID, PIN, App oder Fingerprint — was passt zu Ihrem Betrieb?" → this post
