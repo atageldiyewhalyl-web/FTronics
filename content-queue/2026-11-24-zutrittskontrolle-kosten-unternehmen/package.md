@@ -33,7 +33,7 @@ image_alt: Büroeingang mit Glastür, Kartenleser und Türöffner, im Vordergrun
 | Tor oder Schranke | Leser, Steuerung, gegebenenfalls Kennzeichenerkennung | mittel bis hoch |
 | Aufzug | Leser in der Kabine, Etagenfreigabe | hoch, mit Aufzugsfirma |
 
-Die **Fluchttür** ist der häufigste Preissprung: Türen in Rettungswegen müssen sich im Notfall immer öffnen lassen. Die Steuerung muss das sicherstellen und oft mit Brandmeldeanlage und Feuerwehr abgestimmt werden.
+Die **Fluchttür** ist der häufigste Preissprung: Türen in Rettungswegen müssen sich im Notfall immer öffnen lassen. Die Steuerung muss das sicherstellen und oft mit Brandmeldeanlage und Feuerwehr abgestimmt werden. Welche Technik dafür an gewerblichen Notausgängen nötig ist, beschreibt der Ratgeber zum [Fluchttürterminal für Unternehmen](/ratgeber/fluchttuerterminal-gewerbe).
 
 [[cta]]
 
@@ -112,7 +112,7 @@ Wird beim Build aus `src/lib/ratgeber-posts.js` erzeugt.
 
 ## Internal links
 
-**Outbound:** /ratgeber/zeiterfassung-terminal-pflicht · /ratgeber/videosprechanlage-firma · /ratgeber/zutrittskontrolle-unternehmen-systeme-vergleich · /zutrittskontrolle-gewerbe
+**Outbound:** /ratgeber/zeiterfassung-terminal-pflicht · /ratgeber/videosprechanlage-firma · /ratgeber/zutrittskontrolle-unternehmen-systeme-vergleich · /zutrittskontrolle-gewerbe · /ratgeber/fluchttuerterminal-gewerbe
 
 ## Images
 
